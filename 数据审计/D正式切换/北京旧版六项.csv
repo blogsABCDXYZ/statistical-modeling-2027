@@ -1,0 +1,7 @@
+﻿设定,province,year,参照数,效率,求解状态,最小相对产出松弛之和,最大可用分母,端点数,软件值
+旧同期,北京,2017,29,,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),2.2699719551924,-0.13498597759621,2,1
+旧同期,北京,2018,29,,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),5.1885663904839,-1.5942831952419,2,1
+旧同期,北京,2019,29,,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),7.6445986131303,-2.8222993065651,2,1
+旧同期,北京,2020,29,,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),9.4948595491287,-3.7474297745644,2,1
+旧同期,北京,2021,29,,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),9.6012659832609,-3.8006329916304,2,1
+旧同期,北京,2022,29,,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),14.146275683448,-6.0731378417239,1,1

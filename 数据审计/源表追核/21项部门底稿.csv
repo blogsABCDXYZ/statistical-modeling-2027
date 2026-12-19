@@ -1,0 +1,988 @@
+﻿province,year,sheet,品种,能源格,排放格,能源部门,排放部门,部门终端,文献分配量,取消第16项特殊规则量,原清单排放Mt
+河南,2013,Henan2013,原煤,B4,B5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",78,78,78,1.2823226693094
+河南,2013,Henan2013,原煤,B5,B6,Coal Mining and Dressing,Coal Mining and Dressing,1252.5458545988,1252.5458545988,1252.5458545988,20.516309106606
+河南,2013,Henan2013,原煤,B6,B7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,3.1812329288009,3.1812329288009,3.1812329288009,0.052107599787873
+河南,2013,Henan2013,原煤,B7,B8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0.46108771970831,0.46108771970831,0.46108771970831,0.0075524725486606
+河南,2013,Henan2013,原煤,B8,B9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0.93106429250321,0.93106429250321,0.93106429250321,0.01525054172906
+河南,2013,Henan2013,原煤,B9,B10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,4.3015169194991,4.3015169194991,4.3015169194991,0.070457500955929
+河南,2013,Henan2013,原煤,B10,B11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,1.2622164671006,1.2622164671006,1.2622164671006,0.02067471071291
+河南,2013,Henan2013,原煤,B11,B12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+河南,2013,Henan2013,原煤,B12,B13,Food Processing,Food Processing,15.533490808753,15.533490808753,15.533490808753,0.24713334240165
+河南,2013,Henan2013,原煤,B13,B14,Food Production,Food Production,15.138953370538,15.138953370538,15.138953370538,0.2408563659635
+河南,2013,Henan2013,原煤,B14,B15,Beverage Production,Beverage Production,14.315922538361,14.315922538361,14.315922538361,0.22776218366027
+河南,2013,Henan2013,原煤,B15,B16,Tobacco Processing,Tobacco Processing,0.27531382243989,0.27531382243989,0.27531382243989,0.0043801632219464
+河南,2013,Henan2013,原煤,B16,B17,Textile Industry,Textile Industry,6.7278098009622,6.7278098009622,6.7278098009622,0.10944892616986
+河南,2013,Henan2013,原煤,B17,B18,Garments and Other Fiber Products,Garments and Other Fiber Products,1.6128667313549,1.6128667313549,1.6128667313549,0.026238335658158
+河南,2013,Henan2013,原煤,B18,B19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",3.4667156841898,3.4667156841898,3.4667156841898,0.056397002917135
+河南,2013,Henan2013,原煤,B19,B20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",3.7119796794017,3.7119796794017,3.7119796794017,0.059056522219759
+河南,2013,Henan2013,原煤,B20,B21,Furniture Manufacturing,Furniture Manufacturing,0.90768994248507,0.90768994248507,0.90768994248507,0.01444108424259
+河南,2013,Henan2013,原煤,B21,B22,Papermaking and Paper Products,Papermaking and Paper Products,30.685675661082,30.685675661082,30.685675661082,0.48820021741042
+河南,2013,Henan2013,原煤,B22,B23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0.94188204684542,0.94188204684542,0.94188204684542,0.014985070725625
+河南,2013,Henan2013,原煤,B23,B24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0.79342667812643,0.79342667812643,0.79342667812643,0.012623188781592
+河南,2013,Henan2013,原煤,B24,B25,Petroleum Processing and Coking,Petroleum Processing and Coking,109.50322010288,109.50322010288,109.50322010288,1.8002366859013
+河南,2013,Henan2013,原煤,B25,B26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,196.65317609925,0,0,0
+河南,2013,Henan2013,原煤,B26,B27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,13.517551729353,0,0,0
+河南,2013,Henan2013,原煤,B27,B28,Chemical Fiber,Chemical Fiber,5.7779385254516,0,0,0
+河南,2013,Henan2013,原煤,B28,B29,Rubber Products,Rubber Products,4.887700536054,0,0,0
+河南,2013,Henan2013,原煤,B29,B30,Plastic Products,Plastic Products,4.887700536054,0,0,0
+河南,2013,Henan2013,原煤,B30,B31,Nonmetal Mineral Products,Nonmetal Mineral Products,162.30427364571,162.30427364571,162.30427364571,2.9087008418649
+河南,2013,Henan2013,原煤,B31,B32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,32.13729685234,32.13729685234,32.13729685234,0.53539060612642
+河南,2013,Henan2013,原煤,B32,B33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,206.7049154604,206.7049154604,206.7049154604,3.4435960960294
+河南,2013,Henan2013,原煤,B33,B34,Metal Products,Metal Products,2.2767177365121,2.2767177365121,2.2767177365121,0.036888070419002
+河南,2013,Henan2013,原煤,B34,B35,Ordinary Machinery,Ordinary Machinery,3.8080310865826,3.8080310865826,3.8080310865826,0.061698873174681
+河南,2013,Henan2013,原煤,B35,B36,Equipment for Special Purpose,Equipment for Special Purposes,3.3509790359398,3.3509790359398,3.3509790359398,0.05429357740223
+河南,2013,Henan2013,原煤,B36,B37,Transportation Equipment,Transportation Equipment,3.7013617173023,3.7013617173023,3.7013617173023,0.059970583741847
+河南,2013,Henan2013,原煤,B37,B38,Electric Equipment and Machinery,Electric Equipment and Machinery,2.1201323001393,2.1201323001393,2.1201323001393,0.034351025746807
+河南,2013,Henan2013,原煤,B38,B39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0.1997749036045,0.1997749036045,0.1997749036045,0.003236813503022
+河南,2013,Henan2013,原煤,B39,B40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0.20594306960426,0.20594306960426,0.20594306960426,0.0033367519969804
+河南,2013,Henan2013,原煤,B40,B41,Other Manufacturing Industry,Other Manufacturing Industry,1.0347169779024,1.0347169779024,1.0347169779024,0.016764797907305
+河南,2013,Henan2013,原煤,B41,B42,Scrap and waste,Scrap and waste,0.15097626356302,0.15097626356302,0.15097626356302,0.0026062957319813
+河南,2013,Henan2013,原煤,B42,B43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",1255.6094431207,11711.799443121,11711.799443121,202.18021152501
+河南,2013,Henan2013,原煤,B43,B44,Gas Production and Supply,Production and Supply of Gas,13.733244459047,13.733244459047,13.733244459047,0.22494624633814
+河南,2013,Henan2013,原煤,B44,B45,Tap Water Production and Supply,Production and Supply of Tap Water,0.060206150656938,0.060206150656938,0.060206150656938,0.00098615790588545
+河南,2013,Henan2013,原煤,B45,B46,Construction,Construction,25.78,25.78,25.78,0.42382408224097
+河南,2013,Henan2013,原煤,B46,B47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",8.66,8.66,8.66,0.1266924995433
+河南,2013,Henan2013,原煤,B47,B48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+河南,2013,Henan2013,原煤,B48,B49,Other,Others,102.44,102.44,102.44,1.4986581585699
+河南,2013,Henan2013,原煤,B49,B50,Urban,Urban,158.2,158.2,158.2,2.3144057075924
+河南,2013,Henan2013,原煤,B50,B51,Rural,Rural,391.8,391.8,391.8,5.7318846791068
+河南,2013,Henan2013,煤制品,E4,E5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+河南,2013,Henan2013,煤制品,E5,E6,Coal Mining and Dressing,Coal Mining and Dressing,9.5620080265528,9.5620080265528,9.5620080265528,0.13331057734732
+河南,2013,Henan2013,煤制品,E6,E7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+河南,2013,Henan2013,煤制品,E7,E8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+河南,2013,Henan2013,煤制品,E8,E9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0.00094420157431503,0.00094420157431503,0.00094420157431503,1.3163768180768e-05
+河南,2013,Henan2013,煤制品,E9,E10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0.14163023614725,0.14163023614725,0.14163023614725,0.0019745652271153
+河南,2013,Henan2013,煤制品,E10,E11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+河南,2013,Henan2013,煤制品,E11,E12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+河南,2013,Henan2013,煤制品,E12,E13,Food Processing,Food Processing,0.2181892471313,0.2181892471313,0.2181892471313,0.0029546464937838
+河南,2013,Henan2013,煤制品,E13,E14,Food Production,Food Production,0,0,0,0
+河南,2013,Henan2013,煤制品,E14,E15,Beverage Production,Beverage Production,0.53040523437147,0.53040523437147,0.53040523437147,0.0071825719490071
+河南,2013,Henan2013,煤制品,E15,E16,Tobacco Processing,Tobacco Processing,0,0,0,0
+河南,2013,Henan2013,煤制品,E16,E17,Textile Industry,Textile Industry,0.57517612568691,0.57517612568691,0.57517612568691,0.0079643173448235
+河南,2013,Henan2013,煤制品,E17,E18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+河南,2013,Henan2013,煤制品,E18,E19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0.0014949858259988,0.0014949858259988,0.0014949858259988,2.0700688037161e-05
+河南,2013,Henan2013,煤制品,E19,E20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+河南,2013,Henan2013,煤制品,E20,E21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+河南,2013,Henan2013,煤制品,E21,E22,Papermaking and Paper Products,Papermaking and Paper Products,0.008733864562414,0.008733864562414,0.008733864562414,0.00011827110018392
+河南,2013,Henan2013,煤制品,E22,E23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+河南,2013,Henan2013,煤制品,E23,E24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0.010779634640097,0.010779634640097,0.010779634640097,0.00014597424076754
+河南,2013,Henan2013,煤制品,E24,E25,Petroleum Processing and Coking,Petroleum Processing and Coking,0,0,0,0
+河南,2013,Henan2013,煤制品,E25,E26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,32.216944550274,32.216944550274,32.216944550274,0.46485447371308
+河南,2013,Henan2013,煤制品,E26,E27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0.017310362195776,0.017310362195776,0.017310362195776,0.00024976916404171
+河南,2013,Henan2013,煤制品,E27,E28,Chemical Fiber,Chemical Fiber,0,0,0,0
+河南,2013,Henan2013,煤制品,E28,E29,Rubber Products,Rubber Products,0,0,0,0
+河南,2013,Henan2013,煤制品,E29,E30,Plastic Products,Plastic Products,0.094026740108872,0.094026740108872,0.094026740108872,0.0013567006864993
+河南,2013,Henan2013,煤制品,E30,E31,Nonmetal Mineral Products,Nonmetal Mineral Products,1.8736106572991,1.8736106572991,1.8736106572991,0.028579745353918
+河南,2013,Henan2013,煤制品,E31,E32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0.32181536991237,0.32181536991237,0.32181536991237,0.004563290220299
+河南,2013,Henan2013,煤制品,E32,E33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,1.9023301218512,1.9023301218512,1.9023301218512,0.026974735368256
+河南,2013,Henan2013,煤制品,E33,E34,Metal Products,Metal Products,0.11456312435022,0.11456312435022,0.11456312435022,0.0015799069232148
+河南,2013,Henan2013,煤制品,E34,E35,Ordinary Machinery,Ordinary Machinery,0.74332268937951,0.74332268937951,0.74332268937951,0.010250948285447
+河南,2013,Henan2013,煤制品,E35,E36,Equipment for Special Purpose,Equipment for Special Purposes,0.023998456680507,0.023998456680507,0.023998456680507,0.00033095577718442
+河南,2013,Henan2013,煤制品,E36,E37,Transportation Equipment,Transportation Equipment,0.2763363274162,0.2763363274162,0.2763363274162,0.0038108743917105
+河南,2013,Henan2013,煤制品,E37,E38,Electric Equipment and Machinery,Electric Equipment and Machinery,0.10283928813581,0.10283928813581,0.10283928813581,0.0014182268878034
+河南,2013,Henan2013,煤制品,E38,E39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+河南,2013,Henan2013,煤制品,E39,E40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+河南,2013,Henan2013,煤制品,E40,E41,Other Manufacturing Industry,Other Manufacturing Industry,0.00078683464526253,0.00078683464526253,0.00078683464526253,1.0851009088014e-05
+河南,2013,Henan2013,煤制品,E41,E42,Scrap and waste,Scrap and waste,0,0,0,0
+河南,2013,Henan2013,煤制品,E42,E43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,226.26,226.26,3.3245487696878
+河南,2013,Henan2013,煤制品,E43,E44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+河南,2013,Henan2013,煤制品,E44,E45,Tap Water Production and Supply,Production and Supply of Tap Water,0.0027539212584188,0.0027539212584188,0.0027539212584188,3.8394323860575e-05
+河南,2013,Henan2013,煤制品,E45,E46,Construction,Construction,0,0,0,0
+河南,2013,Henan2013,煤制品,E46,E47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+河南,2013,Henan2013,煤制品,E47,E48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+河南,2013,Henan2013,煤制品,E48,E49,Other,Others,0,0,0,0
+河南,2013,Henan2013,煤制品,E49,E50,Urban,Urban,0,0,0,0
+河南,2013,Henan2013,煤制品,E50,E51,Rural,Rural,0,0,0,0
+吉林,2013,Jilin2013,天然气,R4,R5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0.02,0.02,0.02,0.0043214579903988
+吉林,2013,Jilin2013,天然气,R5,R6,Coal Mining and Dressing,Coal Mining and Dressing,0,0,0,0
+吉林,2013,Jilin2013,天然气,R6,R7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,5.4113981762918,5.4113981762918,5.4113981762918,1.1692564944083
+吉林,2013,Jilin2013,天然气,R7,R8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+吉林,2013,Jilin2013,天然气,R8,R9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+吉林,2013,Jilin2013,天然气,R9,R10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+吉林,2013,Jilin2013,天然气,R10,R11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,1.1344376899696,1.1344376899696,1.1344376899696,0.24512124099644
+吉林,2013,Jilin2013,天然气,R11,R12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+吉林,2013,Jilin2013,天然气,R12,R13,Food Processing,Food Processing,0,0,0,0
+吉林,2013,Jilin2013,天然气,R13,R14,Food Production,Food Production,0.052158054711246,0.052158054711246,0.052158054711246,0.011269942114779
+吉林,2013,Jilin2013,天然气,R14,R15,Beverage Production,Beverage Production,0.10431610942249,0.10431610942249,0.10431610942249,0.022539884229557
+吉林,2013,Jilin2013,天然气,R15,R16,Tobacco Processing,Tobacco Processing,0.052158054711246,0.052158054711246,0.052158054711246,0.011269942114779
+吉林,2013,Jilin2013,天然气,R16,R17,Textile Industry,Textile Industry,0,0,0,0
+吉林,2013,Jilin2013,天然气,R17,R18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+吉林,2013,Jilin2013,天然气,R18,R19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+吉林,2013,Jilin2013,天然气,R19,R20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+吉林,2013,Jilin2013,天然气,R20,R21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+吉林,2013,Jilin2013,天然气,R21,R22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+吉林,2013,Jilin2013,天然气,R22,R23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+吉林,2013,Jilin2013,天然气,R23,R24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+吉林,2013,Jilin2013,天然气,R24,R25,Petroleum Processing and Coking,Petroleum Processing and Coking,0,0,0,0
+吉林,2013,Jilin2013,天然气,R25,R26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,4.3943161094225,4.0678773629837,4.0678773629837,0.87895805671143
+吉林,2013,Jilin2013,天然气,R26,R27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0.091276595744681,0.084495968964054,0.084495968964054,0.01825728901181
+吉林,2013,Jilin2013,天然气,R27,R28,Chemical Fiber,Chemical Fiber,0,0,0,0
+吉林,2013,Jilin2013,天然气,R28,R29,Rubber Products,Rubber Products,0.04563829787234,0.042247984482027,0.042247984482027,0.009128644505905
+吉林,2013,Jilin2013,天然气,R29,R30,Plastic Products,Plastic Products,0.04563829787234,0.042247984482027,0.042247984482027,0.009128644505905
+吉林,2013,Jilin2013,天然气,R30,R31,Nonmetal Mineral Products,Nonmetal Mineral Products,1.8776899696049,1.8776899696049,1.8776899696049,0.40571791613203
+吉林,2013,Jilin2013,天然气,R31,R32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0,0,0,0
+吉林,2013,Jilin2013,天然气,R32,R33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0.1173556231003,0.1173556231003,0.1173556231003,0.025357369758252
+吉林,2013,Jilin2013,天然气,R33,R34,Metal Products,Metal Products,0.14343465045593,0.14343465045593,0.14343465045593,0.030992340815641
+吉林,2013,Jilin2013,天然气,R34,R35,Ordinary Machinery,Ordinary Machinery,0.026079027355623,0.026079027355623,0.026079027355623,0.0056349710573893
+吉林,2013,Jilin2013,天然气,R35,R36,Equipment for Special Purpose,Equipment for Special Purposes,0.013039513677812,0.013039513677812,0.013039513677812,0.0028174855286947
+吉林,2013,Jilin2013,天然气,R36,R37,Transportation Equipment,Transportation Equipment,3.3511550151976,3.3511550151976,3.3511550151976,0.72409378087453
+吉林,2013,Jilin2013,天然气,R37,R38,Electric Equipment and Machinery,Electric Equipment and Machinery,0,0,0,0
+吉林,2013,Jilin2013,天然气,R38,R39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+吉林,2013,Jilin2013,天然气,R39,R40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+吉林,2013,Jilin2013,天然气,R40,R41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+吉林,2013,Jilin2013,天然气,R41,R42,Scrap and waste,Scrap and waste,0,0,0,0
+吉林,2013,Jilin2013,天然气,R42,R43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,0.8,0.8,0.17285831961595
+吉林,2013,Jilin2013,天然气,R43,R44,Gas Production and Supply,Production and Supply of Gas,0.29990881458967,0.29990881458967,0.29990881458967,0.064802167159977
+吉林,2013,Jilin2013,天然气,R44,R45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+吉林,2013,Jilin2013,天然气,R45,R46,Construction,Construction,0,0,0,0
+吉林,2013,Jilin2013,天然气,R46,R47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0.03,0.03,0.03,0.0064821869855982
+吉林,2013,Jilin2013,天然气,R47,R48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0.12,0.12,0.12,0.025928747942393
+吉林,2013,Jilin2013,天然气,R48,R49,Other,Others,0.04,0.04,0.04,0.0086429159807976
+吉林,2013,Jilin2013,天然气,R49,R50,Urban,Urban,2.15,2.15,2.15,0.46455673396787
+吉林,2013,Jilin2013,天然气,R50,R51,Rural,Rural,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I4,I5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I5,I6,Coal Mining and Dressing,Coal Mining and Dressing,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I6,I7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I7,I8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I8,I9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I9,I10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I10,I11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I11,I12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I12,I13,Food Processing,Food Processing,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I13,I14,Food Production,Food Production,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I14,I15,Beverage Production,Beverage Production,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I15,I16,Tobacco Processing,Tobacco Processing,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I16,I17,Textile Industry,Textile Industry,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I17,I18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I18,I19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I19,I20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I20,I21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I21,I22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I22,I23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I23,I24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I24,I25,Petroleum Processing and Coking,Petroleum Processing and Coking,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I25,I26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I26,I27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I27,I28,Chemical Fiber,Chemical Fiber,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I28,I29,Rubber Products,Rubber Products,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I29,I30,Plastic Products,Plastic Products,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I30,I31,Nonmetal Mineral Products,Nonmetal Mineral Products,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I31,I32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I32,I33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I33,I34,Metal Products,Metal Products,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I34,I35,Ordinary Machinery,Ordinary Machinery,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I35,I36,Equipment for Special Purpose,Equipment for Special Purposes,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I36,I37,Transportation Equipment,Transportation Equipment,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I37,I38,Electric Equipment and Machinery,Electric Equipment and Machinery,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I38,I39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I39,I40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I40,I41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I41,I42,Scrap and waste,Scrap and waste,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I42,I43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I43,I44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I44,I45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I45,I46,Construction,Construction,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I46,I47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I47,I48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I48,I49,Other,Others,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I49,I50,Urban,Urban,0,0,0,0
+安徽,2015,Anhui2015,其他焦化产品,I50,I51,Rural,Rural,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q4,Q5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0.02,0,0.02,0
+新疆,2015,Xinjiang2015,其他石油制品,Q5,Q6,Coal Mining and Dressing,Coal Mining and Dressing,0.13383368696319,0,0.13383368696319,0
+新疆,2015,Xinjiang2015,其他石油制品,Q6,Q7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q7,Q8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q8,Q9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0.0018485315878894,0,0.0018485315878894,0
+新疆,2015,Xinjiang2015,其他石油制品,Q9,Q10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0.0018485315878894,0,0.0018485315878894,0
+新疆,2015,Xinjiang2015,其他石油制品,Q10,Q11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q11,Q12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q12,Q13,Food Processing,Food Processing,0.83997275353695,0,0.83997275353695,0
+新疆,2015,Xinjiang2015,其他石油制品,Q13,Q14,Food Production,Food Production,0.02440061696014,0,0.02440061696014,0
+新疆,2015,Xinjiang2015,其他石油制品,Q14,Q15,Beverage Production,Beverage Production,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q15,Q16,Tobacco Processing,Tobacco Processing,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q16,Q17,Textile Industry,Textile Industry,0.006285007398824,0,0.006285007398824,0
+新疆,2015,Xinjiang2015,其他石油制品,Q17,Q18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q18,Q19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q19,Q20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q20,Q21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q21,Q22,Papermaking and Paper Products,Papermaking and Paper Products,0.011460895844914,0,0.011460895844914,0
+新疆,2015,Xinjiang2015,其他石油制品,Q22,Q23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q23,Q24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q24,Q25,Petroleum Processing and Coking,Petroleum Processing and Coking,83.8438472319,0,83.8438472319,0
+新疆,2015,Xinjiang2015,其他石油制品,Q25,Q26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,1.9587040705276,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q26,Q27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q27,Q28,Chemical Fiber,Chemical Fiber,0.0059153010812461,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q28,Q29,Rubber Products,Rubber Products,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q29,Q30,Plastic Products,Plastic Products,1.1490472350321,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q30,Q31,Nonmetal Mineral Products,Nonmetal Mineral Products,3.7329246885839,0,3.7329246885839,0
+新疆,2015,Xinjiang2015,其他石油制品,Q31,Q32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0.017376196926161,0,0.017376196926161,0
+新疆,2015,Xinjiang2015,其他石油制品,Q32,Q33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q33,Q34,Metal Products,Metal Products,0.0055455947636683,0,0.0055455947636683,0
+新疆,2015,Xinjiang2015,其他石油制品,Q34,Q35,Ordinary Machinery,Ordinary Machinery,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q35,Q36,Equipment for Special Purpose,Equipment for Special Purposes,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q36,Q37,Transportation Equipment,Transportation Equipment,0.0066547137164019,0,0.0066547137164019,0
+新疆,2015,Xinjiang2015,其他石油制品,Q37,Q38,Electric Equipment and Machinery,Electric Equipment and Machinery,2.0703553784361,0,2.0703553784361,0
+新疆,2015,Xinjiang2015,其他石油制品,Q38,Q39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q39,Q40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q40,Q41,Other Manufacturing Industry,Other Manufacturing Industry,0.60077276606406,0,0.60077276606406,0
+新疆,2015,Xinjiang2015,其他石油制品,Q41,Q42,Scrap and waste,Scrap and waste,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q42,Q43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0.029206799088653,0,0.029206799088653,0
+新疆,2015,Xinjiang2015,其他石油制品,Q43,Q44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q44,Q45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+新疆,2015,Xinjiang2015,其他石油制品,Q45,Q46,Construction,Construction,6.46,0,6.46,0
+新疆,2015,Xinjiang2015,其他石油制品,Q46,Q47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0.11,0,0.11,0
+新疆,2015,Xinjiang2015,其他石油制品,Q47,Q48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0.02,0,0.02,0
+新疆,2015,Xinjiang2015,其他石油制品,Q48,Q49,Other,Others,0.02,0,0.02,0
+新疆,2015,Xinjiang2015,其他石油制品,Q49,Q50,Urban,Urban,0.24,0,0.24,0
+新疆,2015,Xinjiang2015,其他石油制品,Q50,Q51,Rural,Rural,0.14,0,0.14,0
+浙江,2015,Zhejiang2015,其他焦化产品,I4,I5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I5,I6,Coal Mining and Dressing,Coal Mining and Dressing,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I6,I7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I7,I8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I8,I9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I9,I10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I10,I11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I11,I12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I12,I13,Food Processing,Food Processing,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I13,I14,Food Production,Food Production,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I14,I15,Beverage Production,Beverage Production,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I15,I16,Tobacco Processing,Tobacco Processing,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I16,I17,Textile Industry,Textile Industry,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I17,I18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I18,I19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I19,I20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I20,I21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I21,I22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I22,I23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I23,I24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I24,I25,Petroleum Processing and Coking,Petroleum Processing and Coking,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I25,I26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,1.4586310813473,1.4586310813473,1.4586310813473,0.036696189947112
+浙江,2015,Zhejiang2015,其他焦化产品,I26,I27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I27,I28,Chemical Fiber,Chemical Fiber,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I28,I29,Rubber Products,Rubber Products,0.87699625763246,0.87699625763246,0.87699625763246,0.022063441307765
+浙江,2015,Zhejiang2015,其他焦化产品,I29,I30,Plastic Products,Plastic Products,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I30,I31,Nonmetal Mineral Products,Nonmetal Mineral Products,4.0896198542446,4.0896198542446,4.0896198542446,0.10288651387041
+浙江,2015,Zhejiang2015,其他焦化产品,I31,I32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I32,I33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0.83912940713019,0.83912940713019,0.83912940713019,0.021110788401558
+浙江,2015,Zhejiang2015,其他焦化产品,I33,I34,Metal Products,Metal Products,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I34,I35,Ordinary Machinery,Ordinary Machinery,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I35,I36,Equipment for Special Purpose,Equipment for Special Purposes,0.14389403190861,0.14389403190861,0.14389403190861,0.0036200810435884
+浙江,2015,Zhejiang2015,其他焦化产品,I36,I37,Transportation Equipment,Transportation Equipment,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I37,I38,Electric Equipment and Machinery,Electric Equipment and Machinery,0.045440220602718,0.045440220602718,0.045440220602718,0.001143183487449
+浙江,2015,Zhejiang2015,其他焦化产品,I38,I39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0.23628914713413,0.23628914713413,0.23628914713413,0.0059445541347347
+浙江,2015,Zhejiang2015,其他焦化产品,I39,I40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I40,I41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I41,I42,Scrap and waste,Scrap and waste,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I42,I43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I43,I44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I44,I45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I45,I46,Construction,Construction,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I46,I47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I47,I48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I48,I49,Other,Others,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I49,I50,Urban,Urban,0,0,0,0
+浙江,2015,Zhejiang2015,其他焦化产品,I50,I51,Rural,Rural,-1,0,0,0
+福建,2019,Fujian2019,炼厂干气,P4,P5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P5,P6,Coal Mining and Dressing,Coal Mining and Dressing,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P6,P7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P7,P8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P8,P9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P9,P10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P10,P11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P11,P12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P12,P13,Food Processing,Food Processing,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P13,P14,Food Production,Food Production,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P14,P15,Beverage Production,Beverage Production,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P15,P16,Tobacco Processing,Tobacco Processing,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P16,P17,Textile Industry,Textile Industry,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P17,P18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P18,P19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P19,P20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P20,P21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P21,P22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P22,P23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P23,P24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P24,P25,Petroleum Processing and Coking,Petroleum Processing and Coking,135.58,135.58,135.58,4.5301827449115
+福建,2019,Fujian2019,炼厂干气,P25,P26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P26,P27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P27,P28,Chemical Fiber,Chemical Fiber,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P28,P29,Rubber Products,Rubber Products,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P29,P30,Plastic Products,Plastic Products,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P30,P31,Nonmetal Mineral Products,Nonmetal Mineral Products,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P31,P32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P32,P33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P33,P34,Metal Products,Metal Products,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P34,P35,Ordinary Machinery,Ordinary Machinery,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P35,P36,Equipment for Special Purpose,Equipment for Special Purposes,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P36,P37,Transportation Equipment,Transportation Equipment,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P37,P38,Electric Equipment and Machinery,Electric Equipment and Machinery,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P38,P39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P39,P40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P40,P41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P41,P42,Scrap and waste,Scrap and waste,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P42,P43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,37.75,37.75,1.2613541718573
+福建,2019,Fujian2019,炼厂干气,P43,P44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P44,P45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P45,P46,Construction,Construction,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P46,P47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P47,P48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P48,P49,Other,Others,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P49,P50,Urban,Urban,0,0,0,0
+福建,2019,Fujian2019,炼厂干气,P50,P51,Rural,Rural,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P4,P5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P5,P6,Coal Mining and Dressing,Coal Mining and Dressing,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P6,P7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P7,P8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P8,P9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P9,P10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P10,P11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P11,P12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P12,P13,Food Processing,Food Processing,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P13,P14,Food Production,Food Production,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P14,P15,Beverage Production,Beverage Production,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P15,P16,Tobacco Processing,Tobacco Processing,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P16,P17,Textile Industry,Textile Industry,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P17,P18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P18,P19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P19,P20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P20,P21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P21,P22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P22,P23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P23,P24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P24,P25,Petroleum Processing and Coking,Petroleum Processing and Coking,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P25,P26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P26,P27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P27,P28,Chemical Fiber,Chemical Fiber,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P28,P29,Rubber Products,Rubber Products,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P29,P30,Plastic Products,Plastic Products,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P30,P31,Nonmetal Mineral Products,Nonmetal Mineral Products,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P31,P32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P32,P33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P33,P34,Metal Products,Metal Products,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P34,P35,Ordinary Machinery,Ordinary Machinery,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P35,P36,Equipment for Special Purpose,Equipment for Special Purposes,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P36,P37,Transportation Equipment,Transportation Equipment,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P37,P38,Electric Equipment and Machinery,Electric Equipment and Machinery,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P38,P39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P39,P40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P40,P41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P41,P42,Scrap and waste,Scrap and waste,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P42,P43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,1.96,1.96,0.065490176869941
+陕西,2022,Shaanxi2022,炼厂干气,P43,P44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P44,P45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P45,P46,Construction,Construction,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P46,P47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P47,P48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P48,P49,Other,Others,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P49,P50,Urban,Urban,0,0,0,0
+陕西,2022,Shaanxi2022,炼厂干气,P50,P51,Rural,Rural,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q4,Q5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q5,Q6,Coal Mining and Dressing,Coal Mining and Dressing,0.46193921666988,0,0.46193921666988,0.018076811594531
+重庆,2023,Chongqing2023,其他石油制品,Q6,Q7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q7,Q8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q8,Q9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q9,Q10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0.003710355153975,0,0.003710355153975,0.00014519527385165
+重庆,2023,Chongqing2023,其他石油制品,Q10,Q11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q11,Q12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q12,Q13,Food Processing,Food Processing,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q13,Q14,Food Production,Food Production,0.046379439424687,0,0.046379439424687,0.0018149409231456
+重庆,2023,Chongqing2023,其他石油制品,Q14,Q15,Beverage Production,Beverage Production,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q15,Q16,Tobacco Processing,Tobacco Processing,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q16,Q17,Textile Industry,Textile Industry,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q17,Q18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q18,Q19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q19,Q20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q20,Q21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q21,Q22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q22,Q23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q23,Q24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q24,Q25,Petroleum Processing and Coking,Petroleum Processing and Coking,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q25,Q26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,0.77546422718077,0,0,0.00015084813749659
+重庆,2023,Chongqing2023,其他石油制品,Q26,Q27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q27,Q28,Chemical Fiber,Chemical Fiber,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q28,Q29,Rubber Products,Rubber Products,0.84967133026027,0,0,0.00016528336596516
+重庆,2023,Chongqing2023,其他石油制品,Q29,Q30,Plastic Products,Plastic Products,0.042669084270712,0,0,8.3002563694296e-06
+重庆,2023,Chongqing2023,其他石油制品,Q30,Q31,Nonmetal Mineral Products,Nonmetal Mineral Products,0.087193346118412,0,0.087193346118412,0.0034120889355138
+重庆,2023,Chongqing2023,其他石油制品,Q31,Q32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,3.2910850215758,0,3.2910850215758,0.12878820790642
+重庆,2023,Chongqing2023,其他石油制品,Q32,Q33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,19.828137942842,0,19.828137942842,0.77592354346323
+重庆,2023,Chongqing2023,其他石油制品,Q33,Q34,Metal Products,Metal Products,1.2782173505444,0,1.2782173505444,0.050019771841894
+重庆,2023,Chongqing2023,其他石油制品,Q34,Q35,Ordinary Machinery,Ordinary Machinery,2.1390197462666,0,2.1390197462666,0.083705075375477
+重庆,2023,Chongqing2023,其他石油制品,Q35,Q36,Equipment for Special Purpose,Equipment for Special Purposes,2.365351410659,0,2.365351410659,0.092561987080428
+重庆,2023,Chongqing2023,其他石油制品,Q36,Q37,Transportation Equipment,Transportation Equipment,8.4540442183319,0,8.4540442183319,0.33082743147099
+重庆,2023,Chongqing2023,其他石油制品,Q37,Q38,Electric Equipment and Machinery,Electric Equipment and Machinery,0.012986243038912,0,0.012986243038912,0.00050818345848078
+重庆,2023,Chongqing2023,其他石油制品,Q38,Q39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q39,Q40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0.064931215194562,0,0.064931215194562,0.0025409172924039
+重庆,2023,Chongqing2023,其他石油制品,Q40,Q41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q41,Q42,Scrap and waste,Scrap and waste,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q42,Q43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0.096469234003349,0,0.096469234003349,0.003775077120143
+重庆,2023,Chongqing2023,其他石油制品,Q43,Q44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q44,Q45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q45,Q46,Construction,Construction,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q46,Q47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q47,Q48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q48,Q49,Other,Others,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q49,Q50,Urban,Urban,0,0,0,0
+重庆,2023,Chongqing2023,其他石油制品,Q50,Q51,Rural,Rural,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I4,I5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I5,I6,Coal Mining and Dressing,Coal Mining and Dressing,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I6,I7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I7,I8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I8,I9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I9,I10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I10,I11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I11,I12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I12,I13,Food Processing,Food Processing,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I13,I14,Food Production,Food Production,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I14,I15,Beverage Production,Beverage Production,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I15,I16,Tobacco Processing,Tobacco Processing,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I16,I17,Textile Industry,Textile Industry,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I17,I18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I18,I19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I19,I20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I20,I21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I21,I22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I22,I23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I23,I24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I24,I25,Petroleum Processing and Coking,Petroleum Processing and Coking,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I25,I26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,40.040176241417,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I26,I27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I27,I28,Chemical Fiber,Chemical Fiber,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I28,I29,Rubber Products,Rubber Products,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I29,I30,Plastic Products,Plastic Products,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I30,I31,Nonmetal Mineral Products,Nonmetal Mineral Products,3.1285786900453,3.1285786900453,3.1285786900453,0.080375668797705
+辽宁,2023,Liaoning2023,其他焦化产品,I31,I32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,35.468937615465,35.468937615465,35.468937615465,0.91122514880577
+辽宁,2023,Liaoning2023,其他焦化产品,I32,I33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I33,I34,Metal Products,Metal Products,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I34,I35,Ordinary Machinery,Ordinary Machinery,0.0063067101023231,0.0063067101023231,0.0063067101023231,0.00016202438634526
+辽宁,2023,Liaoning2023,其他焦化产品,I35,I36,Equipment for Special Purpose,Equipment for Special Purposes,0.0011261982325577,0.0011261982325577,0.0011261982325577,2.8932926133083e-05
+辽宁,2023,Liaoning2023,其他焦化产品,I36,I37,Transportation Equipment,Transportation Equipment,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I37,I38,Electric Equipment and Machinery,Electric Equipment and Machinery,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I38,I39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I39,I40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I40,I41,Other Manufacturing Industry,Other Manufacturing Industry,1.9393133564644,1.9393133564644,1.9393133564644,0.049822498801169
+辽宁,2023,Liaoning2023,其他焦化产品,I41,I42,Scrap and waste,Scrap and waste,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I42,I43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0.0078833876279039,0.0078833876279039,0.0078833876279039,0.00020253048293158
+辽宁,2023,Liaoning2023,其他焦化产品,I43,I44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I44,I45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I45,I46,Construction,Construction,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I46,I47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I47,I48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I48,I49,Other,Others,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I49,I50,Urban,Urban,0,0,0,0
+辽宁,2023,Liaoning2023,其他焦化产品,I50,I51,Rural,Rural,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I4,I5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I5,I6,Coal Mining and Dressing,Coal Mining and Dressing,0.10630133384259,0.10630133384259,0.10630133384259,0.0027309656071214
+宁夏,2023,Ningxia2023,其他焦化产品,I6,I7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I7,I8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I8,I9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I9,I10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I10,I11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I11,I12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I12,I13,Food Processing,Food Processing,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I13,I14,Food Production,Food Production,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I14,I15,Beverage Production,Beverage Production,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I15,I16,Tobacco Processing,Tobacco Processing,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I16,I17,Textile Industry,Textile Industry,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I17,I18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I18,I19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I19,I20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I20,I21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I21,I22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I22,I23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I23,I24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I24,I25,Petroleum Processing and Coking,Petroleum Processing and Coking,2.3479375685426,2.3479375685426,2.3479375685426,0.060320379016624
+宁夏,2023,Ningxia2023,其他焦化产品,I25,I26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,9.5489990926363,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I26,I27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I27,I28,Chemical Fiber,Chemical Fiber,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I28,I29,Rubber Products,Rubber Products,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I29,I30,Plastic Products,Plastic Products,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I30,I31,Nonmetal Mineral Products,Nonmetal Mineral Products,2.0733803528662,2.0733803528662,2.0733803528662,0.053266786309035
+宁夏,2023,Ningxia2023,其他焦化产品,I31,I32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I32,I33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,1.4625591209294,1.4625591209294,1.4625591209294,0.037574304227962
+宁夏,2023,Ningxia2023,其他焦化产品,I33,I34,Metal Products,Metal Products,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I34,I35,Ordinary Machinery,Ordinary Machinery,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I35,I36,Equipment for Special Purpose,Equipment for Special Purposes,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I36,I37,Transportation Equipment,Transportation Equipment,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I37,I38,Electric Equipment and Machinery,Electric Equipment and Machinery,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I38,I39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,2.6330240490161,2.6330240490161,2.6330240490161,0.067644476890892
+宁夏,2023,Ningxia2023,其他焦化产品,I39,I40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I40,I41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I41,I42,Scrap and waste,Scrap and waste,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I42,I43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I43,I44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I44,I45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I45,I46,Construction,Construction,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I46,I47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I47,I48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I48,I49,Other,Others,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I49,I50,Urban,Urban,0,0,0,0
+宁夏,2023,Ningxia2023,其他焦化产品,I50,I51,Rural,Rural,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O4,O5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",1.0719590161418,1.0719590161418,1.0719590161418,0.034356601504096
+陕西,2023,Shaanxi2023,液化石油气,O5,O6,Coal Mining and Dressing,Coal Mining and Dressing,0.056889273866995,0.056889273866995,0.056889273866995,0.0018233179465576
+陕西,2023,Shaanxi2023,液化石油气,O6,O7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,16.967225930831,16.967225930831,16.967225930831,0.54380457756082
+陕西,2023,Shaanxi2023,液化石油气,O7,O8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O8,O9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O9,O10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O10,O11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O11,O12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O12,O13,Food Processing,Food Processing,0.22755709546798,0.22755709546798,0.22755709546798,0.0072932717862306
+陕西,2023,Shaanxi2023,液化石油气,O13,O14,Food Production,Food Production,0.028444636933498,0.028444636933498,0.028444636933498,0.00091165897327882
+陕西,2023,Shaanxi2023,液化石油气,O14,O15,Beverage Production,Beverage Production,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O15,O16,Tobacco Processing,Tobacco Processing,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O16,O17,Textile Industry,Textile Industry,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O17,O18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O18,O19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O19,O20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O20,O21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O21,O22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O22,O23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0.042666955400246,0.042666955400246,0.042666955400246,0.0013674884599182
+陕西,2023,Shaanxi2023,液化石油气,O23,O24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O24,O25,Petroleum Processing and Coking,Petroleum Processing and Coking,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O25,O26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,21.418811610924,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O26,O27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O27,O28,Chemical Fiber,Chemical Fiber,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O28,O29,Rubber Products,Rubber Products,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O29,O30,Plastic Products,Plastic Products,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O30,O31,Nonmetal Mineral Products,Nonmetal Mineral Products,5.2480355142303,5.2480355142303,5.2480355142303,0.16820108056994
+陕西,2023,Shaanxi2023,液化石油气,O31,O32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O32,O33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0.28444636933498,0.28444636933498,0.28444636933498,0.0091165897327882
+陕西,2023,Shaanxi2023,液化石油气,O33,O34,Metal Products,Metal Products,0.12800086620074,0.12800086620074,0.12800086620074,0.0041024653797547
+陕西,2023,Shaanxi2023,液化石油气,O34,O35,Ordinary Machinery,Ordinary Machinery,3.7546920752217,3.7546920752217,3.7546920752217,0.1203389844728
+陕西,2023,Shaanxi2023,液化石油气,O35,O36,Equipment for Special Purpose,Equipment for Special Purposes,0.014222318466749,0.014222318466749,0.014222318466749,0.00045582948663941
+陕西,2023,Shaanxi2023,液化石油气,O36,O37,Transportation Equipment,Transportation Equipment,7.2676047365086,7.2676047365086,7.2676047365086,0.23292886767274
+陕西,2023,Shaanxi2023,液化石油气,O37,O38,Electric Equipment and Machinery,Electric Equipment and Machinery,0.69689360487069,0.69689360487069,0.69689360487069,0.022335644845331
+陕西,2023,Shaanxi2023,液化石油气,O38,O39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0.085333910800492,0.085333910800492,0.085333910800492,0.0027349769198365
+陕西,2023,Shaanxi2023,液化石油气,O39,O40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0.099556229267241,0.099556229267241,0.099556229267241,0.0031908064064759
+陕西,2023,Shaanxi2023,液化石油气,O40,O41,Other Manufacturing Industry,Other Manufacturing Industry,0.014222318466749,0.014222318466749,0.014222318466749,0.00045582948663941
+陕西,2023,Shaanxi2023,液化石油气,O41,O42,Scrap and waste,Scrap and waste,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O42,O43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O43,O44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O44,O45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+陕西,2023,Shaanxi2023,液化石油气,O45,O46,Construction,Construction,1.2178506304837,1.2178506304837,1.2178506304837,0.039032470619664
+陕西,2023,Shaanxi2023,液化石油气,O46,O47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",4.8725108054534,4.8725108054534,4.8725108054534,0.15616540329114
+陕西,2023,Shaanxi2023,液化石油气,O47,O48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",10.26775654983,10.26775654983,10.26775654983,0.32908461500071
+陕西,2023,Shaanxi2023,液化石油气,O48,O49,Other,Others,0.062717205867659,0.062717205867659,0.062717205867659,0.0020101048799429
+陕西,2023,Shaanxi2023,液化石油气,O49,O50,Urban,Urban,8.2138627073729,8.2138627073729,8.2138627073729,0.26325671373356
+陕西,2023,Shaanxi2023,液化石油气,O50,O51,Rural,Rural,16.882895981468,16.882895981468,16.882895981468,0.54110177790009
+陕西,2023,Shaanxi2023,炼厂干气,P4,P5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P5,P6,Coal Mining and Dressing,Coal Mining and Dressing,0.41032092330043,0.41032092330043,0.41032092330043,0.011018020806161
+陕西,2023,Shaanxi2023,炼厂干气,P6,P7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,3.5963422101038,3.5963422101038,3.5963422101038,0.096569711771642
+陕西,2023,Shaanxi2023,炼厂干气,P7,P8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0.024136524900025,0.024136524900025,0.024136524900025,0.00064811887095062
+陕西,2023,Shaanxi2023,炼厂干气,P8,P9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0.21722872410023,0.21722872410023,0.21722872410023,0.0058330698385556
+陕西,2023,Shaanxi2023,炼厂干气,P9,P10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0.024136524900025,0.024136524900025,0.024136524900025,0.00064811887095062
+陕西,2023,Shaanxi2023,炼厂干气,P10,P11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0.72409574700076,0.72409574700076,0.72409574700076,0.019443566128519
+陕西,2023,Shaanxi2023,炼厂干气,P11,P12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P12,P13,Food Processing,Food Processing,0.33791134860035,0.33791134860035,0.33791134860035,0.0090736641933087
+陕西,2023,Shaanxi2023,炼厂干气,P13,P14,Food Production,Food Production,0.21722872410023,0.21722872410023,0.21722872410023,0.0058330698385556
+陕西,2023,Shaanxi2023,炼厂干气,P14,P15,Beverage Production,Beverage Production,0.14481914940015,0.14481914940015,0.14481914940015,0.0038887132257037
+陕西,2023,Shaanxi2023,炼厂干气,P15,P16,Tobacco Processing,Tobacco Processing,0.072409574700076,0.072409574700076,0.072409574700076,0.0019443566128519
+陕西,2023,Shaanxi2023,炼厂干气,P16,P17,Textile Industry,Textile Industry,0.024136524900025,0.024136524900025,0.024136524900025,0.00064811887095062
+陕西,2023,Shaanxi2023,炼厂干气,P17,P18,Garments and Other Fiber Products,Garments and Other Fiber Products,0.024136524900025,0.024136524900025,0.024136524900025,0.00064811887095062
+陕西,2023,Shaanxi2023,炼厂干气,P18,P19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0.24136524900025,0.24136524900025,0.24136524900025,0.0064811887095062
+陕西,2023,Shaanxi2023,炼厂干气,P19,P20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.024136524900025,0.024136524900025,0.024136524900025,0.00064811887095062
+陕西,2023,Shaanxi2023,炼厂干气,P20,P21,Furniture Manufacturing,Furniture Manufacturing,0.048273049800051,0.048273049800051,0.048273049800051,0.0012962377419012
+陕西,2023,Shaanxi2023,炼厂干气,P21,P22,Papermaking and Paper Products,Papermaking and Paper Products,0.024136524900025,0.024136524900025,0.024136524900025,0.00064811887095062
+陕西,2023,Shaanxi2023,炼厂干气,P22,P23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0.12068262450013,0.12068262450013,0.12068262450013,0.0032405943547531
+陕西,2023,Shaanxi2023,炼厂干气,P23,P24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0.048273049800051,0.048273049800051,0.048273049800051,0.0012962377419012
+陕西,2023,Shaanxi2023,炼厂干气,P24,P25,Petroleum Processing and Coking,Petroleum Processing and Coking,0.096546099600101,0.096546099600101,0.096546099600101,0.0025924754838025
+陕西,2023,Shaanxi2023,炼厂干气,P25,P26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,2.0516046165022,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P26,P27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0.43445744820046,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P27,P28,Chemical Fiber,Chemical Fiber,0,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P28,P29,Rubber Products,Rubber Products,0.060341312250063,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P29,P30,Plastic Products,Plastic Products,0.060341312250063,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P30,P31,Nonmetal Mineral Products,Nonmetal Mineral Products,0.48273049800051,0.48273049800051,0.48273049800051,0.012962377419012
+陕西,2023,Shaanxi2023,炼厂干气,P31,P32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0.072409574700076,0.072409574700076,0.072409574700076,0.0019443566128519
+陕西,2023,Shaanxi2023,炼厂干气,P32,P33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0.21722872410023,0.21722872410023,0.21722872410023,0.0058330698385556
+陕西,2023,Shaanxi2023,炼厂干气,P33,P34,Metal Products,Metal Products,0.45859397310048,0.45859397310048,0.45859397310048,0.012314258548062
+陕西,2023,Shaanxi2023,炼厂干气,P34,P35,Ordinary Machinery,Ordinary Machinery,0.24136524900025,0.24136524900025,0.24136524900025,0.0064811887095062
+陕西,2023,Shaanxi2023,炼厂干气,P35,P36,Equipment for Special Purpose,Equipment for Special Purposes,0.53100354780056,0.53100354780056,0.53100354780056,0.014258615160914
+陕西,2023,Shaanxi2023,炼厂干气,P36,P37,Transportation Equipment,Transportation Equipment,0.82064184660086,0.82064184660086,0.82064184660086,0.022036041612321
+陕西,2023,Shaanxi2023,炼厂干气,P37,P38,Electric Equipment and Machinery,Electric Equipment and Machinery,0.33791134860035,0.33791134860035,0.33791134860035,0.0090736641933087
+陕西,2023,Shaanxi2023,炼厂干气,P38,P39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0.12068262450013,0.12068262450013,0.12068262450013,0.0032405943547531
+陕西,2023,Shaanxi2023,炼厂干气,P39,P40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0.31377482370033,0.31377482370033,0.31377482370033,0.0084255453223581
+陕西,2023,Shaanxi2023,炼厂干气,P40,P41,Other Manufacturing Industry,Other Manufacturing Industry,0.024136524900025,0.024136524900025,0.024136524900025,0.00064811887095062
+陕西,2023,Shaanxi2023,炼厂干气,P41,P42,Scrap and waste,Scrap and waste,0,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P42,P43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0.79650532170084,2.5805810021352,2.5805810021352,0.069294285421292
+陕西,2023,Shaanxi2023,炼厂干气,P43,P44,Gas Production and Supply,Production and Supply of Gas,0.1930921992002,0.1930921992002,0.1930921992002,0.005184950967605
+陕西,2023,Shaanxi2023,炼厂干气,P44,P45,Tap Water Production and Supply,Production and Supply of Tap Water,0.16895567430018,0.16895567430018,0.16895567430018,0.0045368320966543
+陕西,2023,Shaanxi2023,炼厂干气,P45,P46,Construction,Construction,0,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P46,P47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P47,P48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P48,P49,Other,Others,0,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P49,P50,Urban,Urban,0,0,0,0
+陕西,2023,Shaanxi2023,炼厂干气,P50,P51,Rural,Rural,0,0,0,0
+山东,2023,Shandong2023,柴油,M4,M5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",113,113,113,3.5785541056151
+山东,2023,Shandong2023,柴油,M5,M6,Coal Mining and Dressing,Coal Mining and Dressing,0.3349791882624,0.3349791882624,0.3349791882624,0.010608328756213
+山东,2023,Shandong2023,柴油,M6,M7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0.49261645332706,0.49261645332706,0.49261645332706,0.015600483465018
+山东,2023,Shandong2023,柴油,M7,M8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0.53202576959322,0.53202576959322,0.53202576959322,0.01684852214222
+山东,2023,Shandong2023,柴油,M8,M9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0.43350247892781,0.43350247892781,0.43350247892781,0.013728425449216
+山东,2023,Shandong2023,柴油,M9,M10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0.21675123946391,0.21675123946391,0.21675123946391,0.0068642127246081
+山东,2023,Shandong2023,柴油,M10,M11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,2.403968292236,2.403968292236,2.403968292236,0.07613035930929
+山东,2023,Shandong2023,柴油,M11,M12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+山东,2023,Shandong2023,柴油,M12,M13,Food Processing,Food Processing,0.23645589759699,0.23645589759699,0.23645589759699,0.0074882320632088
+山东,2023,Shandong2023,柴油,M13,M14,Food Production,Food Production,0.039409316266165,0.039409316266165,0.039409316266165,0.0012480386772015
+山东,2023,Shandong2023,柴油,M14,M15,Beverage Production,Beverage Production,0.019704658133082,0.019704658133082,0.019704658133082,0.00062401933860074
+山东,2023,Shandong2023,柴油,M15,M16,Tobacco Processing,Tobacco Processing,0,0,0,0
+山东,2023,Shandong2023,柴油,M16,M17,Textile Industry,Textile Industry,0.039409316266165,0.039409316266165,0.039409316266165,0.0012480386772015
+山东,2023,Shandong2023,柴油,M17,M18,Garments and Other Fiber Products,Garments and Other Fiber Products,0.019704658133082,0.019704658133082,0.019704658133082,0.00062401933860074
+山东,2023,Shandong2023,柴油,M18,M19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0.019704658133082,0.019704658133082,0.019704658133082,0.00062401933860074
+山东,2023,Shandong2023,柴油,M19,M20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.059113974399247,0.059113974399247,0.059113974399247,0.0018720580158022
+山东,2023,Shandong2023,柴油,M20,M21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+山东,2023,Shandong2023,柴油,M21,M22,Papermaking and Paper Products,Papermaking and Paper Products,0.29556987199623,0.29556987199623,0.29556987199623,0.009360290079011
+山东,2023,Shandong2023,柴油,M22,M23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0.019704658133082,0.019704658133082,0.019704658133082,0.00062401933860074
+山东,2023,Shandong2023,柴油,M23,M24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+山东,2023,Shandong2023,柴油,M24,M25,Petroleum Processing and Coking,Petroleum Processing and Coking,56.217389653684,56.217389653684,56.217389653684,1.7803271730279
+山东,2023,Shandong2023,柴油,M25,M26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,10.266126887336,8.0692957052611,8.0692957052611,0.2555434626149
+山东,2023,Shandong2023,柴油,M26,M27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0.019704658133082,0.015488091564801,0.015488091564801,0.000490486492543
+山东,2023,Shandong2023,柴油,M27,M28,Chemical Fiber,Chemical Fiber,0,0,0,0
+山东,2023,Shandong2023,柴油,M28,M29,Rubber Products,Rubber Products,0.078818632532329,0.061952366259202,0.061952366259202,0.001961945970172
+山东,2023,Shandong2023,柴油,M29,M30,Plastic Products,Plastic Products,0.078818632532329,0.061952366259202,0.061952366259202,0.001961945970172
+山东,2023,Shandong2023,柴油,M30,M31,Nonmetal Mineral Products,Nonmetal Mineral Products,3.0542220106278,3.0542220106278,3.0542220106278,0.096722997483114
+山东,2023,Shandong2023,柴油,M31,M32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0.90641427412179,0.90641427412179,0.90641427412179,0.028704889575634
+山东,2023,Shandong2023,柴油,M32,M33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0.5517304277263,0.5517304277263,0.5517304277263,0.017472541480821
+山东,2023,Shandong2023,柴油,M33,M34,Metal Products,Metal Products,0.15763726506466,0.15763726506466,0.15763726506466,0.0049921547088059
+山东,2023,Shandong2023,柴油,M34,M35,Ordinary Machinery,Ordinary Machinery,0.31527453012932,0.31527453012932,0.31527453012932,0.0099843094176118
+山东,2023,Shandong2023,柴油,M35,M36,Equipment for Special Purpose,Equipment for Special Purposes,0.21675123946391,0.21675123946391,0.21675123946391,0.0068642127246081
+山东,2023,Shandong2023,柴油,M36,M37,Transportation Equipment,Transportation Equipment,0.74877700905713,0.74877700905713,0.74877700905713,0.023712734866828
+山东,2023,Shandong2023,柴油,M37,M38,Electric Equipment and Machinery,Electric Equipment and Machinery,0.039409316266165,0.039409316266165,0.039409316266165,0.0012480386772015
+山东,2023,Shandong2023,柴油,M38,M39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0.019704658133082,0.019704658133082,0.019704658133082,0.00062401933860074
+山东,2023,Shandong2023,柴油,M39,M40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+山东,2023,Shandong2023,柴油,M40,M41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+山东,2023,Shandong2023,柴油,M41,M42,Scrap and waste,Scrap and waste,0.059113974399247,0.059113974399247,0.059113974399247,0.0018720580158022
+山东,2023,Shandong2023,柴油,M42,M43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",1.3990307274488,0,0,0
+山东,2023,Shandong2023,柴油,M43,M44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+山东,2023,Shandong2023,柴油,M44,M45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+山东,2023,Shandong2023,柴油,M45,M46,Construction,Construction,75,75,75,2.3751465302755
+山东,2023,Shandong2023,柴油,M46,M47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",908.6,908.6,908.6,28.774108498777
+山东,2023,Shandong2023,柴油,M47,M48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",17.9,17.9,17.9,0.56686830522575
+山东,2023,Shandong2023,柴油,M48,M49,Other,Others,20.1,20.1,20.1,0.63653927011383
+山东,2023,Shandong2023,柴油,M49,M50,Urban,Urban,3.5068791767229,3.5068791767229,3.5068791767229,0.11105802544918
+山东,2023,Shandong2023,柴油,M50,M51,Rural,Rural,10.793120823277,10.793120823277,10.793120823277,0.34180324632334
+山东,2023,Shandong2023,燃料油,N4,N5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+山东,2023,Shandong2023,燃料油,N5,N6,Coal Mining and Dressing,Coal Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,燃料油,N6,N7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+山东,2023,Shandong2023,燃料油,N7,N8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,燃料油,N8,N9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,燃料油,N9,N10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,燃料油,N10,N11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,燃料油,N11,N12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+山东,2023,Shandong2023,燃料油,N12,N13,Food Processing,Food Processing,0.021119066642028,0.021119066642028,0.021119066642028,0.00068490400264097
+山东,2023,Shandong2023,燃料油,N13,N14,Food Production,Food Production,0,0,0,0
+山东,2023,Shandong2023,燃料油,N14,N15,Beverage Production,Beverage Production,0.028158755522705,0.028158755522705,0.028158755522705,0.00091320533685463
+山东,2023,Shandong2023,燃料油,N15,N16,Tobacco Processing,Tobacco Processing,0,0,0,0
+山东,2023,Shandong2023,燃料油,N16,N17,Textile Industry,Textile Industry,0,0,0,0
+山东,2023,Shandong2023,燃料油,N17,N18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+山东,2023,Shandong2023,燃料油,N18,N19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+山东,2023,Shandong2023,燃料油,N19,N20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+山东,2023,Shandong2023,燃料油,N20,N21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+山东,2023,Shandong2023,燃料油,N21,N22,Papermaking and Paper Products,Papermaking and Paper Products,0.0070396888806762,0.0070396888806762,0.0070396888806762,0.00022830133421366
+山东,2023,Shandong2023,燃料油,N22,N23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0.0070396888806762,0.0070396888806762,0.0070396888806762,0.00022830133421366
+山东,2023,Shandong2023,燃料油,N23,N24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+山东,2023,Shandong2023,燃料油,N24,N25,Petroleum Processing and Coking,Petroleum Processing and Coking,213.95726415039,213.95726415039,213.95726415039,6.9387624507557
+山东,2023,Shandong2023,燃料油,N25,N26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,71.41764369446,0,0,0
+山东,2023,Shandong2023,燃料油,N26,N27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0.014079377761352,0,0,0
+山东,2023,Shandong2023,燃料油,N27,N28,Chemical Fiber,Chemical Fiber,0,0,0,0
+山东,2023,Shandong2023,燃料油,N28,N29,Rubber Products,Rubber Products,0,0,0,0
+山东,2023,Shandong2023,燃料油,N29,N30,Plastic Products,Plastic Products,0,0,0,0
+山东,2023,Shandong2023,燃料油,N30,N31,Nonmetal Mineral Products,Nonmetal Mineral Products,1.5839299981521,1.5839299981521,1.5839299981521,0.051367800198073
+山东,2023,Shandong2023,燃料油,N31,N32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0,0,0,0
+山东,2023,Shandong2023,燃料油,N32,N33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0.098555644329466,0.098555644329466,0.098555644329466,0.0031962186789912
+山东,2023,Shandong2023,燃料油,N33,N34,Metal Products,Metal Products,0,0,0,0
+山东,2023,Shandong2023,燃料油,N34,N35,Ordinary Machinery,Ordinary Machinery,0,0,0,0
+山东,2023,Shandong2023,燃料油,N35,N36,Equipment for Special Purpose,Equipment for Special Purposes,0,0,0,0
+山东,2023,Shandong2023,燃料油,N36,N37,Transportation Equipment,Transportation Equipment,0.0070396888806762,0.0070396888806762,0.0070396888806762,0.00022830133421366
+山东,2023,Shandong2023,燃料油,N37,N38,Electric Equipment and Machinery,Electric Equipment and Machinery,0,0,0,0
+山东,2023,Shandong2023,燃料油,N38,N39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0.042238133284057,0.042238133284057,0.042238133284057,0.0013698080052819
+山东,2023,Shandong2023,燃料油,N39,N40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+山东,2023,Shandong2023,燃料油,N40,N41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+山东,2023,Shandong2023,燃料油,N41,N42,Scrap and waste,Scrap and waste,0,0,0,0
+山东,2023,Shandong2023,燃料油,N42,N43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0.035198444403381,0,0,0
+山东,2023,Shandong2023,燃料油,N43,N44,Gas Production and Supply,Production and Supply of Gas,0.2956669329884,0.2956669329884,0.2956669329884,0.0095886560369736
+山东,2023,Shandong2023,燃料油,N44,N45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+山东,2023,Shandong2023,燃料油,N45,N46,Construction,Construction,4,4,4,0.1297224
+山东,2023,Shandong2023,燃料油,N46,N47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",28.6,28.6,28.6,0.92751516
+山东,2023,Shandong2023,燃料油,N47,N48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",1,1,1,0.0324306
+山东,2023,Shandong2023,燃料油,N48,N49,Other,Others,1.1,1.1,1.1,0.03567366
+山东,2023,Shandong2023,燃料油,N49,N50,Urban,Urban,0,0,0,0
+山东,2023,Shandong2023,燃料油,N50,N51,Rural,Rural,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P4,P5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P5,P6,Coal Mining and Dressing,Coal Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P6,P7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,15.257817403876,15.257817403876,15.257817403876,0.40970601318671
+山东,2023,Shandong2023,炼厂干气,P7,P8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P8,P9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P9,P10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P10,P11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P11,P12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P12,P13,Food Processing,Food Processing,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P13,P14,Food Production,Food Production,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P14,P15,Beverage Production,Beverage Production,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P15,P16,Tobacco Processing,Tobacco Processing,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P16,P17,Textile Industry,Textile Industry,0.57055965998689,0.57055965998689,0.57055965998689,0.015320783922804
+山东,2023,Shandong2023,炼厂干气,P17,P18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P18,P19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P19,P20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P20,P21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P21,P22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P22,P23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P23,P24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P24,P25,Petroleum Processing and Coking,Petroleum Processing and Coking,136.59724308,136.59724308,136.59724308,3.6679369265739
+山东,2023,Shandong2023,炼厂干气,P25,P26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,2.4629158656101,0,0,0
+山东,2023,Shandong2023,炼厂干气,P26,P27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P27,P28,Chemical Fiber,Chemical Fiber,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P28,P29,Rubber Products,Rubber Products,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P29,P30,Plastic Products,Plastic Products,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P30,P31,Nonmetal Mineral Products,Nonmetal Mineral Products,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P31,P32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P32,P33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P33,P34,Metal Products,Metal Products,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P34,P35,Ordinary Machinery,Ordinary Machinery,0.0026302395673155,0.0026302395673155,0.0026302395673155,7.0627727303708e-05
+山东,2023,Shandong2023,炼厂干气,P35,P36,Equipment for Special Purpose,Equipment for Special Purposes,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P36,P37,Transportation Equipment,Transportation Equipment,0.0018209350850645,0.0018209350850645,0.0018209350850645,4.8896118902567e-05
+山东,2023,Shandong2023,炼厂干气,P37,P38,Electric Equipment and Machinery,Electric Equipment and Machinery,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P38,P39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P39,P40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P40,P41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P41,P42,Scrap and waste,Scrap and waste,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P42,P43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P43,P44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P44,P45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P45,P46,Construction,Construction,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P46,P47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P47,P48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P48,P49,Other,Others,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P49,P50,Urban,Urban,0,0,0,0
+山东,2023,Shandong2023,炼厂干气,P50,P51,Rural,Rural,0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q4,Q5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q5,Q6,Coal Mining and Dressing,Coal Mining and Dressing,0.11168464938261,0,0.11168464938261,0.0038183730714726
+山东,2023,Shandong2023,其他石油制品,Q6,Q7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,24.739502420508,0,24.739502420508,0.84581587860368
+山东,2023,Shandong2023,其他石油制品,Q7,Q8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0.023187124439297,0,0.023187124439297,0.00079274181414656
+山东,2023,Shandong2023,其他石油制品,Q8,Q9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q9,Q10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q10,Q11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q11,Q12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q12,Q13,Food Processing,Food Processing,0.0088883977017306,0,0.0088883977017306,0.00030388436208952
+山东,2023,Shandong2023,其他石油制品,Q13,Q14,Food Production,Food Production,0.19593120151206,0,0.19593120151206,0.0066986683295385
+山东,2023,Shandong2023,其他石油制品,Q14,Q15,Beverage Production,Beverage Production,0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q15,Q16,Tobacco Processing,Tobacco Processing,0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q16,Q17,Textile Industry,Textile Industry,0.018936151625426,0,0.018936151625426,0.00064740581488636
+山东,2023,Shandong2023,其他石油制品,Q17,Q18,Garments and Other Fiber Products,Garments and Other Fiber Products,0.0046374248878594,0,0.0046374248878594,0.00015854836282931
+山东,2023,Shandong2023,其他石油制品,Q18,Q19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0.0011593562219649,0,0.0011593562219649,3.9637090707328e-05
+山东,2023,Shandong2023,其他石油制品,Q19,Q20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0.036712947028887,0,0.036712947028887,0.0012551745390654
+山东,2023,Shandong2023,其他石油制品,Q20,Q21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q21,Q22,Papermaking and Paper Products,Papermaking and Paper Products,0.00077290414797657,0,0.00077290414797657,2.6424727138219e-05
+山东,2023,Shandong2023,其他石油制品,Q22,Q23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q23,Q24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q24,Q25,Petroleum Processing and Coking,Petroleum Processing and Coking,2875.6354838916,0,2875.6354838916,98.314756376644
+山东,2023,Shandong2023,其他石油制品,Q25,Q26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,817.25647960406,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q26,Q27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0.018163247477449,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q27,Q28,Chemical Fiber,Chemical Fiber,0.035167138732934,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q28,Q29,Rubber Products,Rubber Products,0.10511496412481,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q29,Q30,Plastic Products,Plastic Products,0.22336929876523,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q30,Q31,Nonmetal Mineral Products,Nonmetal Mineral Products,34.104009077392,0,34.104009077392,1.1659778726103
+山东,2023,Shandong2023,其他石油制品,Q31,Q32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0.0023187124439297,0,0.0023187124439297,7.9274181414656e-05
+山东,2023,Shandong2023,其他石油制品,Q32,Q33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0.0050238769618477,0,0.0050238769618477,0.00017176072639842
+山东,2023,Shandong2023,其他石油制品,Q33,Q34,Metal Products,Metal Products,0.027824549327157,0,0.027824549327157,0.00095129017697588
+山东,2023,Shandong2023,其他石油制品,Q34,Q35,Ordinary Machinery,Ordinary Machinery,0.47069862611773,0,0.47069862611773,0.016092658827175
+山东,2023,Shandong2023,其他石油制品,Q35,Q36,Equipment for Special Purpose,Equipment for Special Purposes,1.1910452920319,0,1.1910452920319,0.040720504519995
+山东,2023,Shandong2023,其他石油制品,Q36,Q37,Transportation Equipment,Transportation Equipment,0.37563141591661,0,0.37563141591661,0.012842417389174
+山东,2023,Shandong2023,其他石油制品,Q37,Q38,Electric Equipment and Machinery,Electric Equipment and Machinery,2.37590735088,0,2.37590735088,0.081229611222884
+山东,2023,Shandong2023,其他石油制品,Q38,Q39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0.056035550728302,0,0.056035550728302,0.0019157927175209
+山东,2023,Shandong2023,其他石油制品,Q39,Q40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0.0065696852578008,0,0.0065696852578008,0.00022461018067486
+山东,2023,Shandong2023,其他石油制品,Q40,Q41,Other Manufacturing Industry,Other Manufacturing Industry,0.0019322603699414,0,0.0019322603699414,6.6061817845547e-05
+山东,2023,Shandong2023,其他石油制品,Q41,Q42,Scrap and waste,Scrap and waste,0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q42,Q43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",4.2177379355082,0,0,0.058506192385439
+山东,2023,Shandong2023,其他石油制品,Q43,Q44,Gas Production and Supply,Production and Supply of Gas,0.16230987107508,0,0.16230987107508,0.005549192699026
+山东,2023,Shandong2023,其他石油制品,Q44,Q45,Tap Water Production and Supply,Production and Supply of Tap Water,0.00077290414797657,0,0.00077290414797657,2.6424727138219e-05
+山东,2023,Shandong2023,其他石油制品,Q45,Q46,Construction,Construction,139.84941921232,0,139.84941921232,4.728770366652
+山东,2023,Shandong2023,其他石油制品,Q46,Q47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q47,Q48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q48,Q49,Other,Others,0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q49,Q50,Urban,Urban,0,0,0,0
+山东,2023,Shandong2023,其他石油制品,Q50,Q51,Rural,Rural,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q4,Q5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q5,Q6,Coal Mining and Dressing,Coal Mining and Dressing,0.99834457862918,0,0.99834457862918,0.037643632148558
+山西,2023,Shanxi2023,其他石油制品,Q6,Q7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q7,Q8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0.060926397614295,0,0.060926397614295,0.0022972938893287
+山西,2023,Shanxi2023,其他石油制品,Q8,Q9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q9,Q10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q10,Q11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q11,Q12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q12,Q13,Food Processing,Food Processing,0.00038561011148288,0,0.00038561011148288,1.4539834742587e-05
+山西,2023,Shanxi2023,其他石油制品,Q13,Q14,Food Production,Food Production,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q14,Q15,Beverage Production,Beverage Production,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q15,Q16,Tobacco Processing,Tobacco Processing,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q16,Q17,Textile Industry,Textile Industry,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q17,Q18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q18,Q19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q19,Q20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q20,Q21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q21,Q22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q22,Q23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0.0015424404459315,0,0.0015424404459315,5.8159338970348e-05
+山西,2023,Shanxi2023,其他石油制品,Q23,Q24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q24,Q25,Petroleum Processing and Coking,Petroleum Processing and Coking,0.080592513299922,0,0.080592513299922,0.0030388254612007
+山西,2023,Shanxi2023,其他石油制品,Q25,Q26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,0.52288731117079,0,0,0.0017581530052963
+山西,2023,Shanxi2023,其他石油制品,Q26,Q27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q27,Q28,Chemical Fiber,Chemical Fiber,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q28,Q29,Rubber Products,Rubber Products,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q29,Q30,Plastic Products,Plastic Products,0.00077122022296576,0,0,2.5931460255108e-06
+山西,2023,Shanxi2023,其他石油制品,Q30,Q31,Nonmetal Mineral Products,Nonmetal Mineral Products,21.297632067311,0,21.297632067311,0.80304961266782
+山西,2023,Shanxi2023,其他石油制品,Q31,Q32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0.0046273213377946,0,0.0046273213377946,0.00017447801691104
+山西,2023,Shanxi2023,其他石油制品,Q32,Q33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0.012339523567452,0,0.012339523567452,0.00046527471176278
+山西,2023,Shanxi2023,其他石油制品,Q33,Q34,Metal Products,Metal Products,0.0026992707803802,0,0.0026992707803802,0.00010177884319811
+山西,2023,Shanxi2023,其他石油制品,Q34,Q35,Ordinary Machinery,Ordinary Machinery,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q35,Q36,Equipment for Special Purpose,Equipment for Special Purposes,3.7936322767686,0,3.7936322767686,0.14304289419757
+山西,2023,Shanxi2023,其他石油制品,Q36,Q37,Transportation Equipment,Transportation Equipment,0.0030848808918631,0,0.0030848808918631,0.0001163186779407
+山西,2023,Shanxi2023,其他石油制品,Q37,Q38,Electric Equipment and Machinery,Electric Equipment and Machinery,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q38,Q39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q39,Q40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0.00038561011148288,0,0.00038561011148288,1.4539834742587e-05
+山西,2023,Shanxi2023,其他石油制品,Q40,Q41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q41,Q42,Scrap and waste,Scrap and waste,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q42,Q43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q43,Q44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q44,Q45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q45,Q46,Construction,Construction,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q46,Q47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q47,Q48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q48,Q49,Other,Others,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q49,Q50,Urban,Urban,0,0,0,0
+山西,2023,Shanxi2023,其他石油制品,Q50,Q51,Rural,Rural,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D4,D5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D5,D6,Coal Mining and Dressing,Coal Mining and Dressing,301.71867122808,301.71867122808,301.71867122808,3.715528263857
+新疆,2023,Xinjiang2023,其他洗煤,D6,D7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D7,D8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D8,D9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D9,D10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D10,D11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D11,D12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D12,D13,Food Processing,Food Processing,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D13,D14,Food Production,Food Production,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D14,D15,Beverage Production,Beverage Production,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D15,D16,Tobacco Processing,Tobacco Processing,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D16,D17,Textile Industry,Textile Industry,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D17,D18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D18,D19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D19,D20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",71.508495360583,71.508495360583,71.508495360583,0.85532802355161
+新疆,2023,Xinjiang2023,其他洗煤,D20,D21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D21,D22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D22,D23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D23,D24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D24,D25,Petroleum Processing and Coking,Petroleum Processing and Coking,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D25,D26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D26,D27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D27,D28,Chemical Fiber,Chemical Fiber,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D28,D29,Rubber Products,Rubber Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D29,D30,Plastic Products,Plastic Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D30,D31,Nonmetal Mineral Products,Nonmetal Mineral Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D31,D32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D32,D33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D33,D34,Metal Products,Metal Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D34,D35,Ordinary Machinery,Ordinary Machinery,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D35,D36,Equipment for Special Purpose,Equipment for Special Purposes,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D36,D37,Transportation Equipment,Transportation Equipment,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D37,D38,Electric Equipment and Machinery,Electric Equipment and Machinery,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D38,D39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D39,D40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D40,D41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D41,D42,Scrap and waste,Scrap and waste,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D42,D43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,102.29716808585,102.29716808585,1.3276738890285
+新疆,2023,Xinjiang2023,其他洗煤,D43,D44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D44,D45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D45,D46,Construction,Construction,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D46,D47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D47,D48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D48,D49,Other,Others,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D49,D50,Urban,Urban,0,0,0,0
+新疆,2023,Xinjiang2023,其他洗煤,D50,D51,Rural,Rural,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E4,E5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E5,E6,Coal Mining and Dressing,Coal Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E6,E7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E7,E8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E8,E9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E9,E10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E10,E11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E11,E12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E12,E13,Food Processing,Food Processing,7.2607573036466,7.2607573036466,7.2607573036466,0.10798984422668
+新疆,2023,Xinjiang2023,煤制品,E13,E14,Food Production,Food Production,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E14,E15,Beverage Production,Beverage Production,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E15,E16,Tobacco Processing,Tobacco Processing,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E16,E17,Textile Industry,Textile Industry,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E17,E18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E18,E19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E19,E20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E20,E21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E21,E22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E22,E23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E23,E24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E24,E25,Petroleum Processing and Coking,Petroleum Processing and Coking,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E25,E26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E26,E27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E27,E28,Chemical Fiber,Chemical Fiber,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E28,E29,Rubber Products,Rubber Products,2.0645140225667,0,0,0.00036285515565703
+新疆,2023,Xinjiang2023,煤制品,E29,E30,Plastic Products,Plastic Products,0.31792196769237,0,0,5.5877375407887e-05
+新疆,2023,Xinjiang2023,煤制品,E30,E31,Nonmetal Mineral Products,Nonmetal Mineral Products,4.8308308949771,4.8308308949771,4.8308308949771,0.080933747946518
+新疆,2023,Xinjiang2023,煤制品,E31,E32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E32,E33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,2.0750674488801,2.0750674488801,2.0750674488801,0.032317096604009
+新疆,2023,Xinjiang2023,煤制品,E33,E34,Metal Products,Metal Products,0.029021922361959,0.029021922361959,0.029021922361959,0.00043958376012147
+新疆,2023,Xinjiang2023,煤制品,E34,E35,Ordinary Machinery,Ordinary Machinery,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E35,E36,Equipment for Special Purpose,Equipment for Special Purposes,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E36,E37,Transportation Equipment,Transportation Equipment,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E37,E38,Electric Equipment and Machinery,Electric Equipment and Machinery,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E38,E39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E39,E40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E40,E41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E41,E42,Scrap and waste,Scrap and waste,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E42,E43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,222.99304251134,222.99304251134,3.5986950713089
+新疆,2023,Xinjiang2023,煤制品,E43,E44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E44,E45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E45,E46,Construction,Construction,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E46,E47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E47,E48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E48,E49,Other,Others,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E49,E50,Urban,Urban,0,0,0,0
+新疆,2023,Xinjiang2023,煤制品,E50,E51,Rural,Rural,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I4,I5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy",0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I5,I6,Coal Mining and Dressing,Coal Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I6,I7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I7,I8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I8,I9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I9,I10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I10,I11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I11,I12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I12,I13,Food Processing,Food Processing,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I13,I14,Food Production,Food Production,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I14,I15,Beverage Production,Beverage Production,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I15,I16,Tobacco Processing,Tobacco Processing,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I16,I17,Textile Industry,Textile Industry,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I17,I18,Garments and Other Fiber Products,Garments and Other Fiber Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I18,I19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products",0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I19,I20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products",0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I20,I21,Furniture Manufacturing,Furniture Manufacturing,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I21,I22,Papermaking and Paper Products,Papermaking and Paper Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I22,I23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I23,I24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles",0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I24,I25,Petroleum Processing and Coking,Petroleum Processing and Coking,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I25,I26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products,40.613590751174,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I26,I27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I27,I28,Chemical Fiber,Chemical Fiber,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I28,I29,Rubber Products,Rubber Products,0.097426035092162,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I29,I30,Plastic Products,Plastic Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I30,I31,Nonmetal Mineral Products,Nonmetal Mineral Products,5.2439634398586,5.2439634398586,5.2439634398586,0.13472158139108
+新疆,2023,Xinjiang2023,其他焦化产品,I31,I32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I32,I33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I33,I34,Metal Products,Metal Products,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I34,I35,Ordinary Machinery,Ordinary Machinery,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I35,I36,Equipment for Special Purpose,Equipment for Special Purposes,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I36,I37,Transportation Equipment,Transportation Equipment,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I37,I38,Electric Equipment and Machinery,Electric Equipment and Machinery,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I38,I39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I39,I40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery",0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I40,I41,Other Manufacturing Industry,Other Manufacturing Industry,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I41,I42,Scrap and waste,Scrap and waste,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I42,I43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water",0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I43,I44,Gas Production and Supply,Production and Supply of Gas,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I44,I45,Tap Water Production and Supply,Production and Supply of Tap Water,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I45,I46,Construction,Construction,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I46,I47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services",0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I47,I48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services",0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I48,I49,Other,Others,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I49,I50,Urban,Urban,0,0,0,0
+新疆,2023,Xinjiang2023,其他焦化产品,I50,I51,Rural,Rural,0,0,0,0

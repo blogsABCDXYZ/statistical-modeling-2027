@@ -1,0 +1,443 @@
+{
+  "svg": [
+    {
+      "mode": "论文",
+      "name": "01_广东的增长与排放.svg",
+      "n": 60,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 584
+    },
+    {
+      "mode": "论文",
+      "name": "02_评分阶段切换.svg",
+      "n": 42,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 584
+    },
+    {
+      "mode": "论文",
+      "name": "03_资本补缺与留存.svg",
+      "n": 81,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 616
+    },
+    {
+      "mode": "论文",
+      "name": "04_年度名次的敏感性.svg",
+      "n": 91,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 584
+    },
+    {
+      "mode": "论文",
+      "name": "05_两种规模假设.svg",
+      "n": 63,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 584
+    },
+    {
+      "mode": "论文",
+      "name": "06_移出参照省.svg",
+      "n": 48,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 584
+    },
+    {
+      "mode": "论文",
+      "name": "07_广东得分分解.svg",
+      "n": 35,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 584
+    },
+    {
+      "mode": "论文",
+      "name": "08_得分与减排方向.svg",
+      "n": 28,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 584
+    },
+    {
+      "mode": "论文",
+      "name": "09_排放信息与次序反转.svg",
+      "n": 39,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 584
+    },
+    {
+      "mode": "论文",
+      "name": "10_滚动窗口与贵州预测.svg",
+      "n": 41,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 584
+    },
+    {
+      "mode": "论文",
+      "name": "11_五项基础量与得分误差.svg",
+      "n": 72,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 604
+    },
+    {
+      "mode": "论文",
+      "name": "12_全国预期与年度误差.svg",
+      "n": 41,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 584
+    },
+    {
+      "mode": "论文",
+      "name": "13_得分名次与判降.svg",
+      "n": 62,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 960,
+      "height": 584
+    },
+    {
+      "mode": "讲解",
+      "name": "01_广东的增长与排放.svg",
+      "n": 62,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    },
+    {
+      "mode": "讲解",
+      "name": "02_评分阶段切换.svg",
+      "n": 44,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    },
+    {
+      "mode": "讲解",
+      "name": "03_资本补缺与留存.svg",
+      "n": 83,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    },
+    {
+      "mode": "讲解",
+      "name": "04_年度名次的敏感性.svg",
+      "n": 93,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    },
+    {
+      "mode": "讲解",
+      "name": "05_两种规模假设.svg",
+      "n": 65,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    },
+    {
+      "mode": "讲解",
+      "name": "06_移出参照省.svg",
+      "n": 50,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    },
+    {
+      "mode": "讲解",
+      "name": "07_广东得分分解.svg",
+      "n": 37,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    },
+    {
+      "mode": "讲解",
+      "name": "08_得分与减排方向.svg",
+      "n": 30,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    },
+    {
+      "mode": "讲解",
+      "name": "09_排放信息与次序反转.svg",
+      "n": 41,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    },
+    {
+      "mode": "讲解",
+      "name": "10_滚动窗口与贵州预测.svg",
+      "n": 43,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    },
+    {
+      "mode": "讲解",
+      "name": "11_五项基础量与得分误差.svg",
+      "n": 74,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    },
+    {
+      "mode": "讲解",
+      "name": "12_全国预期与年度误差.svg",
+      "n": 43,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    },
+    {
+      "mode": "讲解",
+      "name": "13_得分名次与判降.svg",
+      "n": 64,
+      "badFont": 0,
+      "outside": [],
+      "overlaps": [],
+      "width": 1152,
+      "height": 648
+    }
+  ],
+  "html": [
+    {
+      "width": 1440,
+      "height": 900,
+      "page": 1440,
+      "box": [
+        22,
+        165,
+        1038,
+        737
+      ],
+      "controls": 1418,
+      "h": 900
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "page": 1280,
+      "box": [
+        22,
+        109,
+        918,
+        613
+      ],
+      "controls": 1258,
+      "h": 720
+    },
+    {
+      "width": 900,
+      "height": 680,
+      "page": 900,
+      "box": [
+        22,
+        181,
+        592,
+        501
+      ],
+      "controls": 886,
+      "h": 680
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": 390,
+      "box": [
+        8,
+        100,
+        382,
+        311
+      ],
+      "controls": 380,
+      "h": 844
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "page": 844,
+      "box": [
+        8,
+        40,
+        562,
+        352
+      ],
+      "controls": 830,
+      "h": 390
+    },
+    {
+      "width": 320,
+      "height": 667,
+      "page": 320,
+      "box": [
+        8,
+        76,
+        312,
+        247
+      ],
+      "controls": 313,
+      "h": 667
+    }
+  ],
+  "pages": [
+    {
+      "i": 1,
+      "n": 8,
+      "cols": 6,
+      "download": "01_广东的增长与排放.png",
+      "sha256": "633ce7f28bdab33a7b79ef9af6c4ef903aac9111db3d40f23fe3a7ec5672221a"
+    },
+    {
+      "i": 2,
+      "n": 2,
+      "cols": 6,
+      "download": "02_评分阶段切换.png",
+      "sha256": "2bebb1a8dd6ba46e1161ded3b0bad0ea5df5cdc8e319812d2e9ca58d0762d6b1"
+    },
+    {
+      "i": 3,
+      "n": 30,
+      "cols": 7,
+      "download": "03_资本补缺与留存.png",
+      "sha256": "7ddd43dd385f9b6dfdd5c6a566e90f0f2b8b3378d837e6f529181153909c27a3"
+    },
+    {
+      "i": 4,
+      "n": 9,
+      "cols": 8,
+      "download": "04_年度名次的敏感性.png",
+      "sha256": "aaa4585a9faf53df57d3b1e70071e1d09f17027781bb25c498af86e76343d661"
+    },
+    {
+      "i": 5,
+      "n": 30,
+      "cols": 7,
+      "download": "05_两种规模假设.png",
+      "sha256": "78605c3157cc03792467d0e2eb9746dab43e5d83265965986c5c635a6195a123"
+    },
+    {
+      "i": 6,
+      "n": 7,
+      "cols": 5,
+      "download": "06_移出参照省.png",
+      "sha256": "fe90759a274ce1a198675d348bd9351064bca3144c0601b369272146ed9f13f9"
+    },
+    {
+      "i": 7,
+      "n": 5,
+      "cols": 5,
+      "download": "07_广东得分分解.png",
+      "sha256": "f351b4eedcd49e606a71e3c40d38ed415b1f0eb11575d0d82cc6f090cba52e75"
+    },
+    {
+      "i": 8,
+      "n": 18,
+      "cols": 5,
+      "download": "08_得分与减排方向.png",
+      "sha256": "d4ccb86a18a015a9bf480980ca2e79f2feeff7ab25996df3d8986bf90aa4c436"
+    },
+    {
+      "i": 9,
+      "n": 18,
+      "cols": 7,
+      "download": "09_排放信息与次序反转.png",
+      "sha256": "f4a6b9ab7954638914ee61d4a1fad8dc55533fa0bc66a540bc6e0e9a53b045fe"
+    },
+    {
+      "i": 10,
+      "n": 5,
+      "cols": 6,
+      "download": "10_滚动窗口与贵州预测.png",
+      "sha256": "30dec9c3ccfb87b4705f8e8f1f1701192982c61a8c7a2c130be5ef78579a88d1"
+    },
+    {
+      "i": 11,
+      "n": 8,
+      "cols": 7,
+      "download": "11_五项基础量与得分误差.png",
+      "sha256": "a19a283d4f416c7bff45945e74d1b3bf3890153cb5ba50a648552be7e25a5834"
+    },
+    {
+      "i": 12,
+      "n": 5,
+      "cols": 7,
+      "download": "12_全国预期与年度误差.png",
+      "sha256": "36e811b6a8a7b674c0eb82751300653ade22759b6949604a51e7ee49e3a80075"
+    },
+    {
+      "i": 13,
+      "n": 6,
+      "cols": 8,
+      "download": "13_得分名次与判降.png",
+      "sha256": "b7252a070adac7d4d9826982f3e7835afeced2cf3a5f2ff409c062329bde29a8"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "browser": "159.0.4402.55",
+  "controls": "13 张解码、下载字节、13 张查数表、顺序与边界、按钮、键盘、目录选择、讲解提示、全屏切换与页码恢复通过",
+  "touch": "模拟触屏左滑至第 2 页，竖屏默认展开讲解，滑动后立即查数、关闭成功",
+  "svgReview": 0
+}

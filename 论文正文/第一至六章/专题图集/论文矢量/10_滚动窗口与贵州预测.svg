@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg xml:space="preserve" role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="275.905512pt" viewBox="0 0 453.543307 275.905512" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>五轮历史信息窗口及贵州省 2018 年的两条预测路线</title>
+ <desc>第一轮训练 90 条、参照 120 条、历史误差 60 条。贵州核算分 0.375191，直接预测 0.377961，分步预测 0.375294。</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>五轮历史信息窗口及贵州省 2018 年的两条预测路线</dc:title>
+    <dc:description>第一轮训练 90 条、参照 120 条、历史误差 60 条。贵州核算分 0.375191，直接预测 0.377961，分步预测 0.375294。</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>CE30</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 275.905512
+L 453.543307 275.905512
+L 453.543307 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 13.228346 8.031496
+L 15.590551 8.031496
+L 15.590551 19.370079
+L 13.228346 19.370079
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 41.291339 70.070079
+L 119.456693 70.070079
+L 119.456693 75.963307
+L 41.291339 75.963307
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 61.488189 77.491181
+L 119.456693 77.491181
+L 119.456693 83.384409
+L 61.488189 83.384409
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 81.685039 84.912283
+L 119.456693 84.912283
+L 119.456693 90.805512
+L 81.685039 90.805512
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 41.291339 98.11748
+L 139.653543 98.11748
+L 139.653543 104.010709
+L 41.291339 104.010709
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 61.488189 105.538583
+L 139.653543 105.538583
+L 139.653543 111.431811
+L 61.488189 111.431811
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 81.685039 112.959685
+L 139.653543 112.959685
+L 139.653543 118.852913
+L 81.685039 118.852913
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 41.291339 126.164882
+L 159.850394 126.164882
+L 159.850394 132.05811
+L 41.291339 132.05811
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 61.488189 133.585984
+L 159.850394 133.585984
+L 159.850394 139.479213
+L 61.488189 139.479213
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 81.685039 141.007087
+L 159.850394 141.007087
+L 159.850394 146.900315
+L 81.685039 146.900315
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 41.291339 154.212283
+L 180.047244 154.212283
+L 180.047244 160.105512
+L 41.291339 160.105512
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 61.488189 161.633386
+L 180.047244 161.633386
+L 180.047244 167.526614
+L 61.488189 167.526614
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 81.685039 169.054488
+L 180.047244 169.054488
+L 180.047244 174.947717
+L 81.685039 174.947717
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 41.291339 182.259685
+L 200.244094 182.259685
+L 200.244094 188.152913
+L 41.291339 188.152913
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 61.488189 189.680787
+L 200.244094 189.680787
+L 200.244094 195.574016
+L 61.488189 195.574016
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 81.685039 197.10189
+L 200.244094 197.10189
+L 200.244094 202.995118
+L 81.685039 202.995118
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 13.228346 218.219291
+L 26.456693 218.219291
+L 26.456693 224.221654
+L 13.228346 224.221654
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 118.110236 218.219291
+L 131.338583 218.219291
+L 131.338583 224.221654
+L 118.110236 224.221654
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 13.228346 237.863386
+L 26.456693 237.863386
+L 26.456693 243.865748
+L 13.228346 243.865748
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 13.228346 23.622047
+L 440.314961 23.622047
+" style="fill: none; stroke: #14283f; stroke-width: 0.755906"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 13.228346 253.795276
+L 440.314961 253.795276
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.614173"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 230.551181 33.510236
+L 230.551181 246.32126
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.661417"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 139.370079 80.437795
+L 219.212598 80.437795
+" style="fill: none; stroke-dasharray: 1.889764,1.889764; stroke-dashoffset: 0; stroke: #ccdae2; stroke-width: 0.64252"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 159.566929 108.485197
+L 219.212598 108.485197
+" style="fill: none; stroke-dasharray: 1.889764,1.889764; stroke-dashoffset: 0; stroke: #ccdae2; stroke-width: 0.64252"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 179.76378 136.532598
+L 219.212598 136.532598
+" style="fill: none; stroke-dasharray: 1.889764,1.889764; stroke-dashoffset: 0; stroke: #ccdae2; stroke-width: 0.64252"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 199.96063 164.58
+L 219.212598 164.58
+" style="fill: none; stroke-dasharray: 1.889764,1.889764; stroke-dashoffset: 0; stroke: #ccdae2; stroke-width: 0.64252"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 241.889764 72.798425
+L 440.314961 72.798425
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.576378"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 338.740157 108.812598
+L 338.740157 197.211024
+" style="fill: none; stroke-dasharray: 2.834646,1.889764; stroke-dashoffset: 0; stroke: #a0b6c3; stroke-width: 0.680315"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 338.740157 124.091339
+L 375.647512 124.091339
+" style="fill: none; stroke: #d97530; stroke-width: 1.937008"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 338.740157 153.884882
+L 311.866959 153.884882
+" style="fill: none; stroke: #0c827b; stroke-width: 1.937008"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 338.740157 183.678425
+L 309.406513 183.678425
+" style="fill: none; stroke: #14283f; stroke-width: 1.937008"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 241.889764 199.393701
+L 440.314961 199.393701
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.576378"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 130.866142 76.129134
+L 135.174803 80.437795
+L 130.866142 84.746457
+L 126.55748 80.437795
+z
+" style="fill: #d97530"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 151.062992 104.176535
+L 155.371654 108.485197
+L 151.062992 112.793858
+L 146.754331 108.485197
+z
+" style="fill: #d97530"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 171.259843 132.223937
+L 175.568504 136.532598
+L 171.259843 140.84126
+L 166.951181 136.532598
+z
+" style="fill: #d97530"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 191.456693 160.271339
+L 195.765354 164.58
+L 191.456693 168.888661
+L 187.148031 164.58
+z
+" style="fill: #d97530"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 211.653543 188.31874
+L 215.962205 192.627402
+L 211.653543 196.936063
+L 207.344882 192.627402
+z
+" style="fill: #d97530"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 124.724409 237.094488
+L 128.494488 240.864567
+L 124.724409 244.634646
+L 120.954331 240.864567
+z
+" style="fill: #d97530"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 375.647512 120.105827
+L 379.633024 124.091339
+L 375.647512 128.07685
+L 371.662 124.091339
+z
+" style="fill: #d97530"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 311.866959 150.388819
+C 312.794126 150.388819 313.683443 150.757186 314.339049 151.412792
+C 314.994655 152.068398 315.363022 152.957715 315.363022 153.884882
+C 315.363022 154.812049 314.994655 155.701366 314.339049 156.356972
+C 313.683443 157.012578 312.794126 157.380945 311.866959 157.380945
+C 310.939792 157.380945 310.050475 157.012578 309.394869 156.356972
+C 308.739264 155.701366 308.370896 154.812049 308.370896 153.884882
+C 308.370896 152.957715 308.739264 152.068398 309.394869 151.412792
+C 310.050475 150.757186 310.939792 150.388819 311.866959 150.388819
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 305.91045 180.182362
+L 312.902576 180.182362
+L 312.902576 187.174488
+L 305.91045 187.174488
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.149606px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="20.787402" y="16.59313" transform="rotate(-0 20.787402 16.59313)">滚动预测窗口与两条预测路线</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.88189px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="440.314961" y="16.006727" transform="rotate(-0 440.314961 16.006727)">2018—2022 年  ·  5 轮  ·  每轮 30 省</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="13.228346" y="266.075034" transform="rotate(-0 13.228346 266.075034)">按资料所属年份回测，未还原当时发布版本。贵州为事后选例，两种预测与核算均排第 21。</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9.92126px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="13.228346" y="40.345829" transform="rotate(-0 13.228346 40.345829)">各轮记录所属年份</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.834646px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="219.212598" y="40.075279" transform="rotate(-0 219.212598 40.075279)">每年 30 省</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.740157px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="34.015748" y="60.770116" transform="rotate(-0 34.015748 60.770116)">目标</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.220472px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="50.07874" y="60.585864" transform="rotate(-0 50.07874 60.585864)">2014</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.220472px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="70.275591" y="60.585864" transform="rotate(-0 70.275591 60.585864)">2015</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.220472px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="90.472441" y="60.585864" transform="rotate(-0 90.472441 60.585864)">2016</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.220472px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="110.669291" y="60.585864" transform="rotate(-0 110.669291 60.585864)">2017</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.220472px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="130.866142" y="60.585864" transform="rotate(-0 130.866142 60.585864)">2018</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.220472px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="151.062992" y="60.585864" transform="rotate(-0 151.062992 60.585864)">2019</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.220472px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="171.259843" y="60.585864" transform="rotate(-0 171.259843 60.585864)">2020</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.220472px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="191.456693" y="60.585864" transform="rotate(-0 191.456693 60.585864)">2021</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.220472px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="211.653543" y="60.585864" transform="rotate(-0 211.653543 60.585864)">2022</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 9.685039px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="34.96063" y="82.608606" transform="rotate(-0 34.96063 82.608606)">2018</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9.685039px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="34.96063" y="110.656008" transform="rotate(-0 34.96063 110.656008)">2019</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 9.685039px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="34.96063" y="138.703409" transform="rotate(-0 34.96063 138.703409)">2020</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 9.685039px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="34.96063" y="166.750811" transform="rotate(-0 34.96063 166.750811)">2021</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 9.685039px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="34.96063" y="194.798212" transform="rotate(-0 34.96063 194.798212)">2022</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.88189px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="31.181102" y="223.397229" transform="rotate(-0 31.181102 223.397229)">历史参照（上）</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.88189px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="136.062992" y="223.397229" transform="rotate(-0 136.062992 223.397229)">增长训练（中）</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.88189px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="31.181102" y="243.058671" transform="rotate(-0 31.181102 243.058671)">内层误差（下）</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.88189px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="136.062992" y="243.076019" transform="rotate(-0 136.062992 243.076019)">预测目标年</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 9.92126px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="241.889764" y="40.365207" transform="rotate(-0 241.889764 40.365207)">贵州 2018 年</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 8.787402px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="440.314961" y="40.063516" transform="rotate(-0 440.314961 40.063516)">同用八项上年特征</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 8.551181px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="241.889764" y="60.756836" transform="rotate(-0 241.889764 60.756836)">首轮参照 120 条，训练 90 条，内层误差 60 条。</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9.070866px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="241.889764" y="89.244331" transform="rotate(-0 241.889764 89.244331)">相对上年重算分的变化</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 9.070866px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="440.314961" y="89.244331" transform="rotate(-0 440.314961 89.244331)">上年 0.376418</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 8.503937px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="440.314961" y="105.473253" transform="rotate(-0 440.314961 105.473253)">2018 年得分</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 8.381102px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="314.822835" y="105.369334" transform="rotate(-0 314.822835 105.369334)">−0.001</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 8.381102px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="338.740157" y="105.369334" transform="rotate(-0 338.740157 105.369334)">0</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 8.381102px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="362.65748" y="105.369334" transform="rotate(-0 362.65748 105.369334)">+0.001</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9.070866px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="241.889764" y="126.332126" transform="rotate(-0 241.889764 126.332126)">直接预测 D</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 10.393701px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #9a400d" x="440.314961" y="126.420989" transform="rotate(-0 440.314961 126.420989)">0.377961</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 9.070866px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="241.889764" y="156.143386" transform="rotate(-0 241.889764 156.143386)">分步评分 R</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 10.393701px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #00605d" x="440.314961" y="156.214532" transform="rotate(-0 440.314961 156.214532)">0.375294</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 9.070866px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="241.889764" y="185.936929" transform="rotate(-0 241.889764 185.936929)">事后核算</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 10.393701px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="440.314961" y="186.008076" transform="rotate(-0 440.314961 186.008076)">0.375191</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8.834646px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="241.889764" y="221.237484" transform="rotate(-0 241.889764 221.237484)">D 直接预测分差。R 预测五项后重算得分。</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 9.070866px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="241.889764" y="241.978583" transform="rotate(-0 241.889764 241.978583)">绝对误差    D  0.002770      R  0.000103</text>
+   </g>
+  </g>
+ </g>
+</svg>

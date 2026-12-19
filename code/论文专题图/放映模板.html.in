@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>省域碳排放效率的测度、分解与预测 · 组会放映</title>
+<style>
+:root{font-family:"Times New Roman","SimSun",serif;color:#14283f;background:#e6eef1;--teal:#00605d;--ink:#14283f;--sub:#435d6c;--line:#c9d9df;--accent:#f1ac68}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}button,select,a{font:inherit;color:inherit;touch-action:manipulation}button,a{border:none;cursor:pointer;background:none;padding:0;text-decoration:none}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,a:focus-visible{outline:3px solid #e69436;outline-offset:1px}
+[hidden]{display:none!important}
+#app{display:flex;flex-flow:column;height:100vh;height:100dvh}
+header,#controls,nav,.brand,.center,#count,button,#download,.dhead{display:flex;align-items:center}
+header{background:var(--ink);color:#fff;padding:0 22px;min-height:54px;justify-content:space-between;gap:15px}
+.brand{gap:15px;font-size:18.5px;font-weight:600;white-space:nowrap;letter-spacing:.3px}
+.brand::before{content:"";display:block;width:4px;height:21px;background:#4ed4be}
+#controls{gap:7px;white-space:nowrap}button,#download{padding:8px 11px;font-size:15px;gap:7px;border-radius:4px;justify-content:center}
+header button:hover,#download:hover,header [aria-pressed=true]{background:#2a4960}
+svg{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65;width:19px;height:19px}
+main{display:flex;min-height:0;flex:1;gap:20px;align-items:stretch;padding:16px 22px}
+#viewer{flex:1;min-width:0;min-height:0;display:grid;place-items:center;position:relative;touch-action:pan-y pinch-zoom}
+#plate{background:white;display:block;object-fit:contain;width:100%;height:100%;position:absolute;inset:0;margin:auto;box-shadow:0 2px 11px #14283f20}
+#help{background:white;width:clamp(266px,25vw,390px);border-top:4px solid var(--teal);padding:22px 20px;overflow:auto;line-height:1.73;flex:none}
+#help .id{font-size:15px;color:var(--teal);font-weight:bold}#help .id span{display:block;font-size:14px;line-height:1.55;margin-top:5px;color:var(--sub);font-weight:normal;text-wrap:balance}#help h2{font-size:20px;line-height:1.45;margin:10px 0 16px;text-wrap:balance}
+#help p{font-size:17px;text-align:justify}#help #info,#help #source{color:var(--sub);font-size:15px}
+#help h3{font-size:15px;color:var(--teal);margin:20px 0 4px;padding-top:12px;border-top:1px solid var(--line)}
+nav{justify-content:space-between;gap:16px;padding:0 22px 10px;min-height:52px}
+#count{font-family:"Times New Roman",serif;letter-spacing:1.8px;font-size:18px;font-weight:bold;min-width:100px;gap:8px}
+#count span{font-size:15px;color:var(--sub);font-weight:400}
+.center{gap:5px;flex:1;justify-content:center}
+.bar{width:min(38px,3.6vw);height:32px;padding:0 2px}
+.bar::after{display:block;content:"";height:5px;background:#b4c8d0;width:100%;transition:height .1s}
+.bar.past::after{background:#639b9f}
+.bar[aria-current=page]::after{height:10px;background:#00605d}
+.bar:hover::after{background:#ad4d12}
+#prev,#next{background:white;font-size:15px;min-width:66px;border:1px solid #bcd0d7}
+#next{color:white;background:var(--ink);border-color:var(--ink)}
+#keys{color:var(--sub);font-size:14px;white-space:nowrap}
+dialog{color:var(--ink);padding:0;width:min(94vw,1250px);max-height:92vh;max-height:92dvh;overflow:auto;border:0;background:#f4f8f9;box-shadow:0 10px 42px #0a223961}
+dialog::backdrop{background:#061c30ae}
+.dhead{position:sticky;top:0;z-index:5;padding:12px 20px;background:var(--ink);color:white;justify-content:space-between;gap:12px}
+.dhead h2{font-size:18px}.close{background:#304e63;white-space:nowrap}
+#choose{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:20px}
+#choose button{padding:0;display:block;text-align:left;background:white;border:2px solid #d6e2e8;overflow:hidden}
+#choose button:hover,#choose [aria-current=page]{border-color:var(--teal)}
+#choose button[aria-current=page] strong{background:var(--teal);color:white}
+#choose img{width:100%;aspect-ratio:16/9;display:block}
+#choose strong{display:block;font-size:15px;font-weight:normal;padding:10px 12px;background:#e2ecef;color:#14283f;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#datawin{width:min(94vw,1040px)}
+.tablebox{margin:12px 20px 16px;max-height:57vh;overflow:auto;border:1px solid var(--line)}
+table{border-collapse:separate;border-spacing:0;width:100%;background:white}
+td,th{text-align:right;white-space:nowrap;border-bottom:1px solid #d8e2e7;padding:9px 14px;font-size:16px}
+th{background:#e4efef;position:sticky;top:0;font-size:15px}th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:inherit}
+th:first-child{z-index:2;background:#e4efef}tbody tr{background:white}tbody tr:nth-child(even){background:#f2f6f7}tbody tr:hover{background:#fce9d5}
+.detail{font-size:15px;line-height:1.62;color:#395567;margin:16px 20px}
+#app:fullscreen{background:#0c1b2e}#app:fullscreen>header,#app:fullscreen>nav,#app:fullscreen aside{display:none}#app:fullscreen main{padding:0}#app:fullscreen #plate{box-shadow:none}
+#exitHint{position:fixed;bottom:16px;right:16px;display:none;background:#14283fd6;color:white;opacity:0}
+#app:fullscreen #exitHint{display:flex}#app:fullscreen #exitHint:hover,#app:fullscreen #exitHint:focus-visible{opacity:1}@media(pointer:coarse){#app:fullscreen #exitHint{bottom:2px;right:2px;opacity:.7;font-size:12px}}
+@media (max-width:1080px){#keys{display:none}.brand{font-size:16px}#choose{grid-template-columns:repeat(3,minmax(0,1fr))}.bar{width:3.9vw}header{padding:0 14px}}
+@media (max-width:884px){main{padding:10px;gap:10px}.brand{font-size:0;gap:0}.brand::after{content:"省域碳排放效率";font-size:17px;margin-left:12px}header{gap:6px}#controls{gap:1px}button,#download{padding:7px}#help{padding:15px}nav{padding:0 10px 6px}.bar{width:3.6vw}#count{min-width:70px}#choose{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:660px){header{min-height:46px}.brand::after{font-size:15.5px;margin-left:7px}.brand::before{width:3px}header button span,#download span,.bar,#prev span,#next span{display:none}#controls{gap:3px}main{flex-direction:column;padding:8px;gap:12px}#viewer{min-height:0}#help{width:auto;max-height:50vh;max-height:50dvh}#help h2{margin:4px 0 9px;font-size:17px}#help p{font-size:16px}#help .id{font-size:13px}nav{min-height:45px;gap:8px}#prev,#next{min-width:58px}nav .center{justify-content:flex-end;gap:12px}#choose{grid-template-columns:1fr;padding:12px}.dhead h2{font-size:16px}.detail{font-size:14px;margin:10px}.tablebox{margin:10px}td,th{padding:8px 10px;font-size:15px}}
+@media(max-width:375px){header{padding:0 7px}.brand::after{font-size:14px;margin-left:6px}.brand{letter-spacing:0}#controls{gap:0}header button,#download{padding:7px 5px}}
+@media(max-width:285px){.brand::after{content:"专题图集"}}
+@media(max-height:515px) and (min-width:661px){header{min-height:36px}.brand::after{font-size:14px}main{padding:3px 8px;gap:8px}nav{min-height:34px;padding:0 10px}button,#download{font-size:13px;padding:5px 8px}.bar{height:25px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app">
+<header>
+<h1 class="brand">省域碳排放效率的测度、分解与预测</h1>
+<div id="controls">
+<button type="button" id="map" aria-label="目录" title="图表目录（M）"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg><span>目录</span></button>
+<button type="button" id="notes" title="讲解提示（N）" aria-label="讲解提示" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 3h16v14h-9l-6 5v-5H4zM8 8h8M8 12h6"/></svg><span>讲解</span></button>
+<button type="button" id="data" title="查看图中数据（T）" aria-label="查数"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="1"/><path d="M2 10h20M2 15h20M9 4v16"/></svg><span>查数</span></button>
+<a id="download" title="保存当前页原图" aria-label="保存当前 PNG"><svg viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span>保存图</span></a>
+<button type="button" id="full" title="全屏放映，按 Esc 返回（F）" aria-label="全屏放映"><svg viewBox="0 0 24 24"><path d="M9 3H3v6M15 3h6v6M3 15v6h6M21 15v6h-6"/></svg><span>全屏</span></button>
+</div>
+</header>
+<main>
+<div id="viewer"><img id="plate" alt="" draggable="false"></div>
+<aside id="help" hidden>
+<div class="id" id="index"></div><h2 id="title"></h2><p id="lead"></p>
+<h3>读图口径</h3><p id="info"></p><h3>数据依据</h3><p id="source"></p>
+</aside>
+</main>
+<nav aria-label="图表导航">
+<div id="count" aria-live="polite"></div>
+<div class="center"><button type="button" id="prev" aria-label="上一张"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg><span>上一张</span></button>
+<button type="button" id="next" aria-label="下一张"><span>下一张</span><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div>
+<div id="keys">方向键翻页　N 讲解　T 查数　F 全屏</div>
+</nav>
+<button id="exitHint" type="button">退出全屏</button>
+<dialog id="library" aria-labelledby="maptitle"><div class="dhead"><h2 id="maptitle">图表目录</h2><button class="close">返回</button></div><div id="choose"></div></dialog>
+<dialog id="datawin" aria-labelledby="tablename"><div class="dhead"><h2 id="tablename"></h2><button class="close">返回</button></div><p class="detail" id="tableinfo"></p><div class="tablebox"><table id="grid"></table></div><p class="detail" id="from"></p></dialog>
+</div>
+<script type="application/json" id="bundle">__DECK__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), cards=JSON.parse($('bundle').textContent);
+const zero=v=>String(v).padStart(2,'0'), nodes=[], thumb=[];
+let i=0;
+if(matchMedia('(max-width:660px) and (orientation:portrait)').matches){$('help').hidden=false;$('notes').setAttribute('aria-pressed','true')}
+function fit(){
+  const b=$('viewer').getBoundingClientRect(),w=Math.min(b.width,b.height*16/9);
+  Object.assign($('plate').style,{width:w+'px',height:w*9/16+'px'});
+}
+function go(k){
+  i=Math.max(0,Math.min(cards.length-1,k));const c=cards[i];
+  $('plate').src=c.img;$('plate').alt=c.alt;$('plate').dataset.page=i+1;
+  $('index').replaceChildren(make('strong','图 '+c.no),make('span',c.scope));
+  $('title').textContent=c.topic;$('lead').textContent=c.lead;
+  $('info').textContent=c.note;$('source').textContent=c.source;
+  $('help').scrollTop=0;
+  $('download').href=c.img;$('download').download=c.download;
+  $('prev').disabled=i===0;$('next').disabled=i===cards.length-1;
+  $('count').innerHTML=zero(i+1)+' <span> /　'+cards.length+'</span>';
+  document.title=zero(i+1)+' · '+c.topic+' | 省域碳排放效率';
+  for(let n=0;n<cards.length;n++){
+    nodes[n].classList.toggle('past',n<i);
+    for(const e of [nodes[n],thumb[n]])e.setAttribute('aria-current',n===i?'page':'false');
+  }
+  try{history.replaceState(null,'','#'+(i+1))}catch(_){location.hash=String(i+1)}
+  fit()
+}
+function make(tag,t){const e=document.createElement(tag);e.textContent=t;return e}
+for(const [n,c] of cards.entries()){
+  const v=make('button','');v.className='bar';v.title=c.topic;v.setAttribute('aria-label','第 '+(n+1)+' 张 '+c.topic);
+  v.onclick=()=>go(n);nodes.push(v);$('next').before(v);
+  const slot=make('button',''),im=new Image();
+  im.loading='lazy';im.alt=c.alt;im.src=c.img;slot.dataset.to=n+1;
+  slot.append(im,make('strong',zero(n+1)+'　'+c.file));
+  slot.onclick=()=>{$('library').close();go(n)};thumb.push(slot);$('choose').append(slot)
+}
+function menu(){
+  $('library').showModal();thumb[i].scrollIntoView({block:'nearest'});thumb[i].focus({preventScroll:true})
+}
+function values(){
+  const c=cards[i],t=$('grid');t.replaceChildren();
+  $('tablename').textContent=c.table;$('tableinfo').textContent=c.note;$('from').textContent='数据依据　'+c.source;
+  const tr=t.createTHead().insertRow();
+  for(const col of c.cols){const h=make('th',col);h.scope='col';tr.append(h)}
+  const tb=t.createTBody();
+  for(const row of c.items){const r=tb.insertRow();for(const v of row)r.append(make('td',v))}
+  $('datawin').showModal();$('datawin').scrollTop=t.parentNode.scrollTop=t.parentNode.scrollLeft=0;
+}
+function notes(){
+  $('help').hidden=!$('help').hidden;$('notes').setAttribute('aria-pressed',String(!$('help').hidden));fit()
+}
+async function full(){
+  if(document.fullscreenElement)await document.exitFullscreen();
+  else if(document.fullscreenEnabled)await $('app').requestFullscreen()
+}
+if(!document.fullscreenEnabled)$('full').hidden=true;
+$('prev').onclick=()=>go(i-1);$('next').onclick=()=>go(i+1);
+$('map').onclick=menu;$('notes').onclick=notes;$('data').onclick=values;
+$('full').onclick=$('exitHint').onclick=full;
+for(const modal of document.querySelectorAll('dialog')){
+  modal.querySelector('button.close').onclick=()=>modal.close();
+  modal.addEventListener('click',e=>{if(e.target===modal){const r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}})
+}
+document.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.altKey||e.metaKey||document.querySelector('dialog[open]'))return;
+  const k=e.key.toLowerCase(), f={'arrowleft':()=>go(i-1),'arrowright':()=>go(i+1),'pageup':()=>go(i-1),
+    'pagedown':()=>go(i+1),'home':()=>go(0),'end':()=>go(cards.length-1),'m':menu,'t':values,
+    'n':()=>{if(!document.fullscreenElement)notes()},'f':full}[k];
+  if(f){e.preventDefault();f()}
+});
+let start;
+$('viewer').addEventListener('touchstart',ev=>{start=ev.touches.length===1?ev.touches[0]:null},{passive:true});
+$('viewer').addEventListener('touchend',ev=>{
+ if(!start)return;const end=ev.changedTouches[0],dx=end.clientX-start.clientX,dy=end.clientY-start.clientY;
+ if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.6){
+   if(ev.cancelable)ev.preventDefault();
+   go(i+(dx<0?1:-1))
+ }
+ start=null
+},{passive:false});
+// 部分触屏浏览器在横滑后会丢弃合成 click。只在按钮自身收到一次短按时直接触发，保留页面缩放和键盘操作。
+for(const b of document.querySelectorAll('#controls button,nav button:not(.bar),dialog button.close')){
+ let tap=null;
+ b.addEventListener('touchstart',e=>{tap=e.touches.length===1?e.touches[0]:null},{passive:true});
+ b.addEventListener('touchcancel',()=>{tap=null},{passive:true});
+ b.addEventListener('touchend',e=>{
+    const old=tap;tap=null;
+    if(!old||!e.cancelable||e.touches.length!==0||b.disabled)return;
+    const t=e.changedTouches[0];
+    if(t.identifier!==old.identifier||Math.hypot(t.clientX-old.clientX,t.clientY-old.clientY)>11)return;
+    if(!b.contains(document.elementFromPoint(t.clientX,t.clientY)))return;
+    e.preventDefault();b.click();
+ },{passive:false})
+}
+$('plate').addEventListener('click',e=>{
+  if(document.fullscreenElement&&e.pointerType!=='touch')go(i+(e.clientX<innerWidth/2?-1:1))
+});
+new ResizeObserver(fit).observe($('viewer'));
+document.addEventListener('fullscreenchange',fit);
+window.addEventListener('hashchange',()=>go((parseInt(location.hash.slice(1),10)||1)-1));
+go((parseInt(location.hash.slice(1),10)||1)-1);
+</script>
+</body>
+</html>

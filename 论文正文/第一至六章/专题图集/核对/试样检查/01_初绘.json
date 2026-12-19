@@ -1,0 +1,3810 @@
+{
+  "palette": [
+    {
+      "check": "palette_contrast",
+      "status": "PASS",
+      "detail": "各色与背景的对比度均达到 3:1",
+      "count": 0,
+      "minimum": 3.212
+    },
+    {
+      "check": "palette_gray",
+      "status": "PASS",
+      "detail": "最小灰度明度差 ΔL*=10.75，#0C827B 与 #D97530，筛查阈值 10",
+      "minimum": 10.754
+    },
+    {
+      "check": "palette_cvd",
+      "status": "PASS",
+      "detail": "三类模拟最小 ΔE76，经验筛查值 10。仍须核对线型与标记。",
+      "minimum": {
+        "protanomaly": 23.99,
+        "deuteranomaly": 23.91,
+        "tritanomaly": 16.91
+      }
+    }
+  ],
+  "data_checks": [
+    "正式面板为 30 省各 10 年，测度面板为每省 9 年",
+    "正式测度与原面板五项投入产出按省年逐值一致",
+    "全社会能源与逐行取数资料一致",
+    "属地排放等于清单燃烧排放加采用的水泥过程量",
+    "295 项能耗直接披露，2 项水泥过程量经研究修订",
+    "碳强度单位为吨二氧化碳每万元实际 GDP",
+    "九年同年名次逐年由未舍入分值复算",
+    "广东 2021 年排放、实际 GDP、强度增幅与论文相符",
+    "公式例的等产出与提高 0.1% 两点",
+    "滚动240 临界值两侧各取 0.0001 个百分点，不跨界连线",
+    "滚动240 上海临界产出由原水平和扰动比例复算",
+    "共同269 临界值两侧各取 0.0001 个百分点，不跨界连线",
+    "共同269 上海临界产出由原水平和扰动比例复算",
+    "补缺依据 150 项四类无遗漏",
+    "逐年计数与资本估计汇总一致",
+    "折旧留存比例按资本存量逐值复算",
+    "资本存量与正式面板一致",
+    "逐年留存比例中位数与汇总一致",
+    "每个预处理条件的名次均由当年分值给出",
+    "基准名次与历史面板一致",
+    "9 个处理条件各有 270 条年度名次记录",
+    "9 个预处理条件与汇总一致，变动数",
+    "9 个预处理条件与汇总一致，平均位差",
+    "9 个预处理条件与汇总一致，最大位差",
+    "规模效率由普通阶段两得分相除",
+    "30 省九年均值和排序与正式复算表逐项一致",
+    "逐省移出 7,830 个观测，无自身比较和重复",
+    "移出前得分与正式记录一致",
+    "逐省移出增量核算",
+    "逐省移出没有超过数值容差的负增量",
+    "移出每省后各有 261 次重评，逐项与汇总相符",
+    "每省移出均有 261 次重评",
+    "受影响次数矩阵行和等于得分变动次数",
+    "相邻年度三项差均无零值",
+    "五项贡献加参照变化还原 240 个正式分差",
+    "固定参照分差等于五项贡献之和",
+    "各项贡献在 120 种顺序的极差内，绝对最大项逐对复算",
+    "相邻年度省年数量和分差与原表一致",
+    "相邻年度得分、总量与强度的变动方向",
+    "三项同升 18 对来自 13 省，未见总量降强度升",
+    "一般、等比、清单中的主清单得分与正式测度相同",
+    "同年省际比较每年 435 对，每个对照共 3915 对",
+    "反转集合的对称差等于新增加抵消",
+    "清单反转次数等于等比次数加新增减抵消",
+    "主口径 VRS 和 CRS 的省对计数均与原表一致",
+    "主口径与燃烧口径恢复实际碳能比分别改变 90 和 13 对",
+    "年度能耗与碳排放的秩相关由逐年秩复算",
+    "5 个扩展窗口，15 组得分与 12 组基础量预测均为每年 30 省",
+    "预测所用训练年严格早于目标年，扰动隔离汇总符合预期",
+    "历史参照、增长训练和内层误差行数分别核对",
+    "预测表的参照和训练条数与五轮隔离表相符",
+    "所有方法使用相同省年实绩分和上年重算分",
+    "得分误差逐行复算",
+    "预测得分的年内名次",
+    "实绩得分的年内名次",
+    "名次误差逐行复算",
+    "得分下降的分类基于同一滚动前沿的上年重算分",
+    "预测方向以同一滚动前沿的上年重算分判定",
+    "实绩方向 54 次下降，96 次上升",
+    "15 组判降与误差汇总复核",
+    "五年等权平均与 150 个省年的平均一致",
+    "六种方法的主口径得分误差与稳健性复算表一致",
+    "预测排放按预测能耗乘预测碳能比还原",
+    "核算排放与正式记录一致",
+    "人口水平由上年水平与对数增量复原",
+    "人口误差按 100 倍对数差复算",
+    "资本存量水平由上年水平与对数增量复原",
+    "资本存量误差按 100 倍对数差复算",
+    "实际GDP水平由上年水平与对数增量复原",
+    "实际GDP误差按 100 倍对数差复算",
+    "能耗水平由上年水平与对数增量复原",
+    "能耗误差按 100 倍对数差复算",
+    "碳能比水平由上年水平与对数增量复原",
+    "碳能比误差按 100 倍对数差复算",
+    "排放下降以实物总量计，和效率下降分别统计",
+    "贵州直接法与分步法同一信息，同一名次，两种方向",
+    "贵州实例按原文事后筛选，12 个候选中误差改善最接近全样本均值",
+    "五个基础量的平均绝对对数误差逐列核对",
+    "事后单项替回诊断不混入可实施的预测",
+    "实际 GDP 逐年共同偏差和省际差异误差分开复算",
+    "四种 GDP 预测的五年平均与正式统计量一致",
+    "地方项相同，H 和 G 去均值后的误差逐条相等",
+    "G 相对 H 的 GDP 总误差每年均较小，五年减少 23.15%",
+    "N 相对 R 前两年得分误差较大，后三年较小",
+    "下降事件和非下降事件的分母互斥且不遗漏",
+    "分步法历史边界误判复核",
+    "分步法四次跨界误判的误差占比"
+  ],
+  "figures": {
+    "论文01": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/01_广东的增长与排放.png",
+          "sha256": "b103c71163c7f12b7067a9e07d7e95da30a212ca7a376504a3a79e9e3d6322ab",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2299 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/01_广东的增长与排放.svg",
+          "sha256": "f84ad36ee2bf0e0d419060e85c086b2223a49020600159b2b60ac248af2a672f",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 202 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 60 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.504,
+      "texts": 60,
+      "pixels": [
+        3779,
+        2299
+      ]
+    },
+    "讲解01": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/01_广东的增长与排放.png",
+          "sha256": "ff837f9427d12966120065d0fec3be2d092a65376d5011448c2609f0d39e1c7e",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/01_广东的增长与排放.svg",
+          "sha256": "051e41c18e1ee417e40f99ddc851468b8c28936305961b092bb86fdef3180fab",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 208 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 62 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.5,
+      "texts": 62,
+      "pixels": [
+        3200,
+        1800
+      ]
+    },
+    "论文02": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/02_评分阶段切换.png",
+          "sha256": "9f50da99174ad6a586a211107ccb86cb673ffe0957836194fcc3c5d913b8019b",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2299 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/02_评分阶段切换.svg",
+          "sha256": "f0926087ab163a1395d398a145b0a28dcc6b5f0c0b4e0eeefec7acb38773aa09",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 182 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 42 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.504,
+      "texts": 42,
+      "pixels": [
+        3779,
+        2299
+      ]
+    },
+    "讲解02": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/02_评分阶段切换.png",
+          "sha256": "d320ca642193669dcfad47db567910767e6fde585cdd9fee0d446874aaf6dc81",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/02_评分阶段切换.svg",
+          "sha256": "ba095bd7fc21c1b460421ddfb0b99de0324925b85f5ab8c907f8441e08c68d42",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 188 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 44 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.5,
+      "texts": 44,
+      "pixels": [
+        3200,
+        1800
+      ]
+    },
+    "论文03": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/03_资本补缺与留存.png",
+          "sha256": "7af5cef2e2c94cfd2b855b094ddcecb54cb45d12500f3661f75a7443d67e30f3",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2425 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/03_资本补缺与留存.svg",
+          "sha256": "20301752e6f5b3950bdadc5bdbd79a4547f0d390969d4f0afb15a878fb0af895",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 596 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 81 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.504,
+      "texts": 81,
+      "pixels": [
+        3779,
+        2425
+      ]
+    },
+    "讲解03": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/03_资本补缺与留存.png",
+          "sha256": "8839a0f341d543102f3177e22661b5e3df4cfb5d7ee9cce7a132754f1f0b2287",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/03_资本补缺与留存.svg",
+          "sha256": "a9595c3e4972f6f6b991430b74ca713968ac72299b43cdcad24777d9c1e2c5f7",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 602 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 83 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.5,
+      "texts": 83,
+      "pixels": [
+        3200,
+        1800
+      ]
+    },
+    "论文04": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/04_年度名次的敏感性.png",
+          "sha256": "ebe7ea1c9844fedb8cb3c65f23325c71c3534076eae960c25722d0835459e597",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2299 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/04_年度名次的敏感性.svg",
+          "sha256": "cff7e0a5306194d19c802d7589cab056e35f5bb87927946d4c18ec99b3bbb021",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 254 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 69 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.598,
+      "texts": 69,
+      "pixels": [
+        3779,
+        2299
+      ]
+    },
+    "讲解04": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/04_年度名次的敏感性.png",
+          "sha256": "bc5a305dbd4938f8ac65aa9dd4db4fe3225cfa3b0e48469cc6076a306a349051",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/04_年度名次的敏感性.svg",
+          "sha256": "473304c35854f19b12367914f8b6243c5e1e3b7b384bd98b41f37d46dd4cb57d",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 260 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 71 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.65,
+      "texts": 71,
+      "pixels": [
+        3200,
+        1800
+      ]
+    },
+    "论文05": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/05_两种规模假设.png",
+          "sha256": "739f99dfe8f1d4702c202c74ac45d444026ad2fed9b86729f94b9f175953ab07",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2299 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/05_两种规模假设.svg",
+          "sha256": "b909161e88cdd86afc3c65d58341454e3ee0a695152f1b93dafcb4f32ca99805",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 264 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 63 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.551,
+      "texts": 63,
+      "pixels": [
+        3779,
+        2299
+      ]
+    },
+    "讲解05": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/05_两种规模假设.png",
+          "sha256": "530fd5be088bda1ce0d91816a2f9302535d8fca58777cc4f32d1083b4d9802d1",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/05_两种规模假设.svg",
+          "sha256": "b09e66a815b61201d6556920c57ab65bdfe4ae6b691a99bad66cf12dbaa914d2",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 270 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 65 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.575,
+      "texts": 65,
+      "pixels": [
+        3200,
+        1800
+      ]
+    },
+    "论文06": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/06_移出参照省.png",
+          "sha256": "478e20f9305e74588174007bccc05667ca6493358da806512046eb87171b5925",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2299 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/06_移出参照省.svg",
+          "sha256": "3392c6d4653e880d32d9063b5d4b5ce04e3f6b280cddcb0f540ef83a76768606",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 1216 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 48 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.598,
+      "texts": 48,
+      "pixels": [
+        3779,
+        2299
+      ]
+    },
+    "讲解06": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/06_移出参照省.png",
+          "sha256": "f052e117ece83aa233b5256f1f6d66f0db6ea988e1b7c9d76e30da2de2153e0f",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/06_移出参照省.svg",
+          "sha256": "a0fddb607bca498060d88bc3395fe8138d4728090178b3b1fbf23aab28ef9ce7",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 1222 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 50 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.65,
+      "texts": 50,
+      "pixels": [
+        3200,
+        1800
+      ]
+    },
+    "论文07": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/07_广东得分分解.png",
+          "sha256": "f6e551f6f0a377f7344f9f95a465ea9acefe8e1139cb67bc8dc68493f304d96b",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2299 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/07_广东得分分解.svg",
+          "sha256": "18fba7100ac707c19f3b1b7440a101427b2a4a4e6f4769f715735bd8d36eabc3",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 156 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 35 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.646,
+      "texts": 35,
+      "pixels": [
+        3779,
+        2299
+      ]
+    },
+    "讲解07": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/07_广东得分分解.png",
+          "sha256": "d77b9df85169195eee96be9c54826cf32055f2a9ba199044ad0db1b1cc0fa415",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/07_广东得分分解.svg",
+          "sha256": "b2f2491c6a7c8dcc484e6c717ae6011b506f4fed82267cbfe14e8229580c1e1c",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 162 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 37 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.725,
+      "texts": 37,
+      "pixels": [
+        3200,
+        1800
+      ]
+    },
+    "论文08": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/08_得分与减排方向.png",
+          "sha256": "faf0de12ed05951684160d924ce6d27a85eae06c555d247cac9729aeaaecad5d",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2299 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/08_得分与减排方向.svg",
+          "sha256": "29252f7beb209be4a4d0138045177ac6d356abc21d15366ed0534d9f8d6e2a85",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 129 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 28 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.646,
+      "texts": 28,
+      "pixels": [
+        3779,
+        2299
+      ]
+    },
+    "讲解08": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/08_得分与减排方向.png",
+          "sha256": "be0dc9be7dbba776c317b229a1c3114c0357cccffb986834c15cb6412a38de30",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/08_得分与减排方向.svg",
+          "sha256": "7f781a0592685626e2499d641ea19a1e8fb769b6fe0e65882dcd1ca44df574f1",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 135 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 30 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.725,
+      "texts": 30,
+      "pixels": [
+        3200,
+        1800
+      ]
+    },
+    "论文09": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/09_排放信息与次序反转.png",
+          "sha256": "3d57a278895752a836930c82522501522475ce730782a7d9298e2ec3bce5e972",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2299 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/09_排放信息与次序反转.svg",
+          "sha256": "e7f202895b17cd181092666ed4a3801ab53a2555751c1adb87554833efa16348",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 156 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 39 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.646,
+      "texts": 39,
+      "pixels": [
+        3779,
+        2299
+      ]
+    },
+    "讲解09": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/09_排放信息与次序反转.png",
+          "sha256": "a97e4441e6a70dc470fed8d07846c377ca7545c2f231d1225eae9e268df0ff4c",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/09_排放信息与次序反转.svg",
+          "sha256": "1db62ba75715bde62d37c3b4250f36ef283bc5fb7872bfba7edda7b914f646e2",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 162 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 41 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.725,
+      "texts": 41,
+      "pixels": [
+        3200,
+        1800
+      ]
+    },
+    "论文10": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/10_滚动窗口与贵州预测.png",
+          "sha256": "6bb9b5db74fd57230ea8597a54eef36810d48652f35db0011f58989c94b99284",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2299 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/10_滚动窗口与贵州预测.svg",
+          "sha256": "2f144fdc5bc07004a85e89edb8ce77c3ac83d28f659d43d0d3c5029f67e2362c",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 180 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 40 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.22,
+      "texts": 40,
+      "pixels": [
+        3779,
+        2299
+      ]
+    },
+    "讲解10": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/10_滚动窗口与贵州预测.png",
+          "sha256": "ace6c7bfb12988b04552760b2a897943de51dd1c7e6665c7349c23351f94eb79",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/10_滚动窗口与贵州预测.svg",
+          "sha256": "0559d66a603188d338349de7ef084f2798f18ab7c6a9b3b10c21c064b9e5af9c",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 186 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 42 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.05,
+      "texts": 42,
+      "pixels": [
+        3200,
+        1800
+      ]
+    },
+    "论文11": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/11_五项基础量与得分误差.png",
+          "sha256": "944f82b49a23e4afe9c62ac776dd9252d58f08830402c9a0d186e92a200f662d",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2377 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/11_五项基础量与得分误差.svg",
+          "sha256": "2e43afbb02a8d45fbc359192e5d2967b9c9d203a8c961d02b7904c8a3941a357",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 298 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 72 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.457,
+      "texts": 72,
+      "pixels": [
+        3779,
+        2377
+      ]
+    },
+    "讲解11": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/11_五项基础量与得分误差.png",
+          "sha256": "aabac7f0cee80dd6a435da7d88ef5075ee4cd3c94d6471ac0b8a534429ff23e8",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/11_五项基础量与得分误差.svg",
+          "sha256": "43dd89bbc4ddfc544a86ff2387c93cfd0dc42a35787ccbdaa795fb958186bb3c",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 304 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 74 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.425,
+      "texts": 74,
+      "pixels": [
+        3200,
+        1800
+      ]
+    },
+    "论文12": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/12_全国预期与年度误差.png",
+          "sha256": "4004feda58a5dff516a5deb083a4256eda1e24866613ee8f63dc3d7d05dfa128",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2299 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/12_全国预期与年度误差.svg",
+          "sha256": "b0ccb3f072aa47de5b991165d84a0fb14d717f69e16a2a832c49247d6d4748c2",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 198 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 40 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.551,
+      "texts": 40,
+      "pixels": [
+        3779,
+        2299
+      ]
+    },
+    "讲解12": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/12_全国预期与年度误差.png",
+          "sha256": "2d95a7da850f693ef18f0f0f9e1a5113d49b7e2c00a51f0b6a29d3956c18eac2",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/12_全国预期与年度误差.svg",
+          "sha256": "e5c78bbe457a3217fdeb1a47d02de284a6f31e883c25a55cb12d6c9207612e3c",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 204 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 42 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.575,
+      "texts": 42,
+      "pixels": [
+        3200,
+        1800
+      ]
+    },
+    "论文13": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 8 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "论文图/13_得分名次与判降.png",
+          "sha256": "bbd6052be41d40e4dae51a5dd053316e67bb4823ac480ef606218deb1ec3b8a7",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3779×2299 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 600.00×600.00 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                159.978
+              ],
+              "target_mm": 160
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 599.92 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "论文矢量/13_得分名次与判降.svg",
+          "sha256": "c280fec1a687e832fbe37780eecdd286c7323ed9ddb68cebf74c98c36f0c5a85",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 1930 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 46 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 160 ± 1.60 mm",
+              "count": 0,
+              "actual_mm": [
+                160.0
+              ],
+              "target_mm": 160
+            }
+          ]
+        }
+      },
+      "min_pt": 8.504,
+      "texts": 46,
+      "pixels": [
+        3779,
+        2299
+      ]
+    },
+    "讲解13": {
+      "canvas": [
+        {
+          "check": "glyphs",
+          "status": "PASS",
+          "detail": "渲染时未收到字体或缺字告警",
+          "count": 0
+        },
+        {
+          "check": "draw_warnings",
+          "status": "PASS",
+          "detail": "渲染未产生其他警告",
+          "count": 0
+        },
+        {
+          "check": "min_font",
+          "status": "PASS",
+          "detail": "可见文字字号不小于 12.6 pt",
+          "count": 0
+        },
+        {
+          "check": "page_clip",
+          "status": "PASS",
+          "detail": "文字边框位于画布内",
+          "count": 0
+        },
+        {
+          "check": "tick_overlap",
+          "status": "PASS",
+          "detail": "未发现水平或垂直刻度重叠",
+          "count": 0
+        },
+        {
+          "check": "text_overlap",
+          "status": "PASS",
+          "detail": "未发现明显文字重叠",
+          "count": 0
+        },
+        {
+          "check": "possible_overlap",
+          "status": "PASS",
+          "detail": "未发现需复核的文字交叠",
+          "count": 0
+        },
+        {
+          "check": "repair",
+          "status": "N/A",
+          "detail": "已禁用调整",
+          "attempts": []
+        }
+      ],
+      "formats": {
+        "png": {
+          "path": "讲解图/13_得分名次与判降.png",
+          "sha256": "cb509207d44dc2deeb9eabd7c4753c4f1f2605745311bdb6090fa4e009aacd96",
+          "qa": [
+            {
+              "check": "raster",
+              "status": "PASS",
+              "detail": "PNG 3200×1800 px，RGBA"
+            },
+            {
+              "check": "nonblank",
+              "status": "PASS",
+              "detail": "首帧有像素变化"
+            },
+            {
+              "check": "dpi",
+              "status": "PASS",
+              "detail": "元数据 319.99×319.99 dpi，最低 300 dpi"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.009
+              ],
+              "target_mm": 254
+            },
+            {
+              "check": "effective_dpi",
+              "status": "PASS",
+              "detail": "按目标宽度计算为 320.00 dpi"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "位图未执行文字、字体与布局识别"
+            }
+          ]
+        },
+        "svg": {
+          "path": "讲解矢量/13_得分名次与判降.svg",
+          "sha256": "8e7f9bb6d9c10e1d344ab3ebc414485992e95c0c289f498faa0efeb1c5b9fe23",
+          "qa": [
+            {
+              "check": "svg",
+              "status": "PASS",
+              "detail": "SVG 元素 1936 个"
+            },
+            {
+              "check": "svg_external",
+              "status": "PASS",
+              "detail": "外部图像引用 0 处，未加载"
+            },
+            {
+              "check": "svg_text",
+              "status": "PASS",
+              "detail": "检测到 48 个 text 元素，无文本时请核对是否转曲"
+            },
+            {
+              "check": "text_geometry",
+              "status": "N/A",
+              "detail": "未渲染 SVG，不能判断字体、重叠和边缘裁切"
+            },
+            {
+              "check": "dpi",
+              "status": "N/A",
+              "detail": "矢量图含 0 个图像元素，未测其有效分辨率"
+            },
+            {
+              "check": "width",
+              "status": "PASS",
+              "detail": "宽度符合 254 ± 2.54 mm",
+              "count": 0,
+              "actual_mm": [
+                254.0
+              ],
+              "target_mm": 254
+            }
+          ]
+        }
+      },
+      "min_pt": 13.5,
+      "texts": 48,
+      "pixels": [
+        3200,
+        1800
+      ]
+    }
+  }
+}

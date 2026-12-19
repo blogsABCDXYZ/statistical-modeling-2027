@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg xml:space="preserve" role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="405pt" viewBox="0 0 720 405" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>基础量预测的平均绝对对数误差与各分步方案的得分误差</title>
+ <desc>人口和实际 GDP 以动态加权误差最低，资本以上年增速最低，能耗以中位数最低，碳能比以两法等权最低。两法等权得分 MAE 为 0.013871，逐项择优为 0.017265。</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>基础量预测的平均绝对对数误差与各分步方案的得分误差</dc:title>
+    <dc:description>人口和实际 GDP 以动态加权误差最低，资本以上年增速最低，能耗以中位数最低，碳能比以两法等权最低。两法等权得分 MAE 为 0.013871，逐项择优为 0.017265。</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>CE30</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 405
+L 720 405
+L 720 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 484.5 138.3
+L 619.5 138.3
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.78"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 484.5 162.204
+L 619.5 162.204
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.78"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 484.5 186.108
+L 619.5 186.108
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.78"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 484.5 210.012
+L 619.5 210.012
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.78"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 484.5 233.916
+L 619.5 233.916
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.78"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 484.5 257.82
+L 619.5 257.82
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.78"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 484.5 281.724
+L 619.5 281.724
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.78"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 484.5 310.668
+L 619.5 310.668
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.78"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 0 0
+L 720 0
+L 720 3.15
+L 0 3.15
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 0 0
+L 609.230769 0
+L 609.230769 3.15
+L 0 3.15
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 121.35 127.14
+L 187.65 127.14
+L 187.65 149.46
+L 121.35 149.46
+z
+" style="fill: #f6fafa"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 189.6 127.14
+L 255.9 127.14
+L 255.9 149.46
+L 189.6 149.46
+z
+" style="fill: #f6fafa"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 257.85 127.14
+L 324.15 127.14
+L 324.15 149.46
+L 257.85 149.46
+z
+" style="fill: #eaf4f4"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 326.1 127.14
+L 392.4 127.14
+L 392.4 149.46
+L 326.1 149.46
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 394.35 127.14
+L 460.65 127.14
+L 460.65 149.46
+L 394.35 149.46
+z
+" style="fill: #bcdddb"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 121.35 151.044
+L 187.65 151.044
+L 187.65 173.364
+L 121.35 173.364
+z
+" style="fill: #a8d2cf"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 189.6 151.044
+L 255.9 151.044
+L 255.9 173.364
+L 189.6 173.364
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 257.85 151.044
+L 324.15 151.044
+L 324.15 173.364
+L 257.85 173.364
+z
+" style="fill: #f6fafa"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 326.1 151.044
+L 392.4 151.044
+L 392.4 173.364
+L 326.1 173.364
+z
+" style="fill: #f6fafa"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 394.35 151.044
+L 460.65 151.044
+L 460.65 173.364
+L 394.35 173.364
+z
+" style="fill: #f6fafa"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 121.35 174.948
+L 187.65 174.948
+L 187.65 197.268
+L 121.35 197.268
+z
+" style="fill: #bcdddb"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 189.6 174.948
+L 255.9 174.948
+L 255.9 197.268
+L 189.6 197.268
+z
+" style="fill: #bcdddb"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 257.85 174.948
+L 324.15 174.948
+L 324.15 197.268
+L 257.85 197.268
+z
+" style="fill: #cee6e5"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 326.1 174.948
+L 392.4 174.948
+L 392.4 197.268
+L 326.1 197.268
+z
+" style="fill: #eaf4f4"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 394.35 174.948
+L 460.65 174.948
+L 460.65 197.268
+L 394.35 197.268
+z
+" style="fill: #eaf4f4"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 121.35 198.852
+L 187.65 198.852
+L 187.65 221.172
+L 121.35 221.172
+z
+" style="fill: #ddeeed"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 189.6 198.852
+L 255.9 198.852
+L 255.9 221.172
+L 189.6 221.172
+z
+" style="fill: #cee6e5"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 257.85 198.852
+L 324.15 198.852
+L 324.15 221.172
+L 257.85 221.172
+z
+" style="fill: #bcdddb"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 326.1 198.852
+L 392.4 198.852
+L 392.4 221.172
+L 326.1 221.172
+z
+" style="fill: #cee6e5"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 394.35 198.852
+L 460.65 198.852
+L 460.65 221.172
+L 394.35 221.172
+z
+" style="fill: #a8d2cf"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 121.35 222.756
+L 187.65 222.756
+L 187.65 245.076
+L 121.35 245.076
+z
+" style="fill: #eaf4f4"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 189.6 222.756
+L 255.9 222.756
+L 255.9 245.076
+L 189.6 245.076
+z
+" style="fill: #eaf4f4"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 257.85 222.756
+L 324.15 222.756
+L 324.15 245.076
+L 257.85 245.076
+z
+" style="fill: #ddeeed"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 326.1 222.756
+L 392.4 222.756
+L 392.4 245.076
+L 326.1 245.076
+z
+" style="fill: #bcdddb"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 394.35 222.756
+L 460.65 222.756
+L 460.65 245.076
+L 394.35 245.076
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 121.35 246.66
+L 187.65 246.66
+L 187.65 268.98
+L 121.35 268.98
+z
+" style="fill: #cee6e5"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 189.6 246.66
+L 255.9 246.66
+L 255.9 268.98
+L 189.6 268.98
+z
+" style="fill: #ddeeed"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 257.85 246.66
+L 324.15 246.66
+L 324.15 268.98
+L 257.85 268.98
+z
+" style="fill: #a8d2cf"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 326.1 246.66
+L 392.4 246.66
+L 392.4 268.98
+L 326.1 268.98
+z
+" style="fill: #a8d2cf"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 394.35 246.66
+L 460.65 246.66
+L 460.65 268.98
+L 394.35 268.98
+z
+" style="fill: #cee6e5"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 121.35 270.564
+L 187.65 270.564
+L 187.65 292.884
+L 121.35 292.884
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 189.6 270.564
+L 255.9 270.564
+L 255.9 292.884
+L 189.6 292.884
+z
+" style="fill: #a8d2cf"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 257.85 270.564
+L 324.15 270.564
+L 324.15 292.884
+L 257.85 292.884
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 326.1 270.564
+L 392.4 270.564
+L 392.4 292.884
+L 326.1 292.884
+z
+" style="fill: #ddeeed"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 394.35 270.564
+L 460.65 270.564
+L 460.65 292.884
+L 394.35 292.884
+z
+" style="fill: #ddeeed"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 121.35 299.508
+L 187.65 299.508
+L 187.65 321.828
+L 121.35 321.828
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 189.6 299.508
+L 255.9 299.508
+L 255.9 321.828
+L 189.6 321.828
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 257.85 299.508
+L 324.15 299.508
+L 324.15 321.828
+L 257.85 321.828
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 326.1 299.508
+L 392.4 299.508
+L 392.4 321.828
+L 326.1 321.828
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 394.35 299.508
+L 460.65 299.508
+L 460.65 321.828
+L 394.35 321.828
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 48 13.5
+L 48 27
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.125"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 21 369.9
+L 699 369.9
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.975"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 484.5 125.34
+L 484.5 322.62
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 542.357143 125.34
+L 542.357143 322.62
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 619.5 125.34
+L 619.5 322.62
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 21 123.9
+L 699 123.9
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.975"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 571.784719 125.34
+L 571.784719 322.62
+" style="fill: none; stroke-dasharray: 4.5,2.7; stroke-dashoffset: 0; stroke: #9a400d; stroke-width: 1.38"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 21 293.82
+L 699 293.82
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.975"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 21 328.38
+L 699 328.38
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.975"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 454.5 339.9
+L 454.5 357.18
+" style="fill: none; stroke-dasharray: 4.5,2.4; stroke-dashoffset: 0; stroke: #9a400d; stroke-width: 1.5"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 507.411136 133.65
+C 508.64433 133.65 509.827182 134.139953 510.699183 135.011953
+C 511.571183 135.883954 512.061136 137.066806 512.061136 138.3
+C 512.061136 139.533194 511.571183 140.716046 510.699183 141.588047
+C 509.827182 142.460047 508.64433 142.95 507.411136 142.95
+C 506.177942 142.95 504.99509 142.460047 504.12309 141.588047
+C 503.251089 140.716046 502.761136 139.533194 502.761136 138.3
+C 502.761136 137.066806 503.251089 135.883954 504.12309 135.011953
+C 504.99509 134.139953 506.177942 133.65 507.411136 133.65
+z
+" style="fill: #155683; stroke: #ffffff; stroke-width: 0.81; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 605.624868 157.554
+C 606.858062 157.554 608.040914 158.043953 608.912914 158.915953
+C 609.784915 159.787954 610.274868 160.970806 610.274868 162.204
+C 610.274868 163.437194 609.784915 164.620046 608.912914 165.492047
+C 608.040914 166.364047 606.858062 166.854 605.624868 166.854
+C 604.391674 166.854 603.208822 166.364047 602.336821 165.492047
+C 601.464821 164.620046 600.974868 163.437194 600.974868 162.204
+C 600.974868 160.970806 601.464821 159.787954 602.336821 158.915953
+C 603.208822 158.043953 604.391674 157.554 605.624868 157.554
+z
+" style="fill: #155683; stroke: #ffffff; stroke-width: 0.81; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 518.078377 181.458
+C 519.311572 181.458 520.494424 181.947953 521.366424 182.819953
+C 522.238424 183.691954 522.728377 184.874806 522.728377 186.108
+C 522.728377 187.341194 522.238424 188.524046 521.366424 189.396047
+C 520.494424 190.268047 519.311572 190.758 518.078377 190.758
+C 516.845183 190.758 515.662331 190.268047 514.790331 189.396047
+C 513.918331 188.524046 513.428377 187.341194 513.428377 186.108
+C 513.428377 184.874806 513.918331 183.691954 514.790331 182.819953
+C 515.662331 181.947953 516.845183 181.458 518.078377 181.458
+z
+" style="fill: #155683; stroke: #ffffff; stroke-width: 0.81; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 503.862286 205.362
+C 505.09548 205.362 506.278332 205.851953 507.150332 206.723953
+C 508.022332 207.595954 508.512286 208.778806 508.512286 210.012
+C 508.512286 211.245194 508.022332 212.428046 507.150332 213.300047
+C 506.278332 214.172047 505.09548 214.662 503.862286 214.662
+C 502.629091 214.662 501.446239 214.172047 500.574239 213.300047
+C 499.702239 212.428046 499.212286 211.245194 499.212286 210.012
+C 499.212286 208.778806 499.702239 207.595954 500.574239 206.723953
+C 501.446239 205.851953 502.629091 205.362 503.862286 205.362
+z
+" style="fill: #155683; stroke: #ffffff; stroke-width: 0.81; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 501.299527 227.5035
+L 507.712027 233.916
+L 501.299527 240.3285
+L 494.887027 233.916
+z
+" style="fill: #0c827b; stroke: #ffffff; stroke-width: 0.81; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 502.658998 253.17
+C 503.892192 253.17 505.075044 253.659953 505.947044 254.531953
+C 506.819044 255.403954 507.308998 256.586806 507.308998 257.82
+C 507.308998 259.053194 506.819044 260.236046 505.947044 261.108047
+C 505.075044 261.980047 503.892192 262.47 502.658998 262.47
+C 501.425803 262.47 500.242951 261.980047 499.370951 261.108047
+C 498.498951 260.236046 498.008998 259.053194 498.008998 257.82
+C 498.008998 256.586806 498.498951 255.403954 499.370951 254.531953
+C 500.242951 253.659953 501.425803 253.17 502.658998 253.17
+z
+" style="fill: #155683; stroke: #ffffff; stroke-width: 0.81; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 503.058145 277.074
+C 504.291339 277.074 505.474191 277.563953 506.346192 278.435953
+C 507.218192 279.307954 507.708145 280.490806 507.708145 281.724
+C 507.708145 282.957194 507.218192 284.140046 506.346192 285.012047
+C 505.474191 285.884047 504.291339 286.374 503.058145 286.374
+C 501.824951 286.374 500.642099 285.884047 499.770099 285.012047
+C 498.898098 284.140046 498.408145 282.957194 498.408145 281.724
+C 498.408145 280.490806 498.898098 279.307954 499.770099 278.435953
+C 500.642099 277.563953 501.824951 277.074 503.058145 277.074
+z
+" style="fill: #155683; stroke: #ffffff; stroke-width: 0.81; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 562.107617 306.018
+L 571.407617 306.018
+L 571.407617 315.318
+L 562.107617 315.318
+z
+" style="fill: #d97530; stroke: #ffffff; stroke-width: 0.81; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 21.45 342.99
+L 32.55 342.99
+L 32.55 354.09
+L 21.45 354.09
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 17.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #00605d" x="21" y="24.832805" transform="rotate(-0 21 24.832805)">11</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="60" y="24.51068" transform="rotate(-0 60 24.51068)">五项基础量误差与重算效率误差</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="699" y="24.51068" transform="rotate(-0 699 24.51068)">2018—2022 年  ·  每种方法 150 个省年</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 24.6px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="55.625016" transform="rotate(-0 21 55.625016)">逐项择优的得分误差高于统一用稳健岭的方案</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13.725px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="21" y="389.367311" transform="rotate(-0 21 389.367311)">逐项择优仅使用预测时已有的误差。左侧每列单独比较，右侧为效率得分的平均绝对误差。</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="21" y="87.182648" transform="rotate(-0 21 87.182648)">方法</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 15.3px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="283.5" y="87.359578" transform="rotate(-0 283.5 87.359578)">平均绝对对数误差 × 100</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 15.45px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="589.5" y="87.366457" transform="rotate(-0 589.5 87.366457)">得分 MAE</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="154.5" y="114.36334" transform="rotate(-0 154.5 114.36334)">人口</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="222.75" y="114.488027" transform="rotate(-0 222.75 114.488027)">资本存量</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="291" y="114.460195" transform="rotate(-0 291 114.460195)">实际 GDP</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="359.25" y="114.460195" transform="rotate(-0 359.25 114.460195)">能耗</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="427.5" y="114.432363" transform="rotate(-0 427.5 114.432363)">碳能比</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 13.425px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="484.5" y="114.165146" transform="rotate(-0 484.5 114.165146)">0.013</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 13.425px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="542.357143" y="114.165146" transform="rotate(-0 542.357143 114.165146)">0.016</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 13.425px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="619.5" y="114.165146" transform="rotate(-0 619.5 114.165146)">0.020</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 13.83px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="141.716442" transform="rotate(-0 21 141.716442)">增速中位数 M</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="154.5" y="141.903516" transform="rotate(-0 154.5 141.903516)">0.5644</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="222.75" y="141.903516" transform="rotate(-0 222.75 141.903516)">3.4724</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="291" y="141.903516" transform="rotate(-0 291 141.903516)">2.3920</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #ffffff" x="359.25" y="141.662109" transform="rotate(-0 359.25 141.662109)">2.7546</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="427.5" y="141.903516" transform="rotate(-0 427.5 141.903516)">3.0378</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 15.075px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="141.921533" transform="rotate(-0 699 141.921533)">0.014188</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 13.83px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="165.647454" transform="rotate(-0 21 165.647454)">上年增速 L</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="154.5" y="165.807516" transform="rotate(-0 154.5 165.807516)">0.3255</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #ffffff" x="222.75" y="165.566109" transform="rotate(-0 222.75 165.566109)">0.8550</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="291" y="165.807516" transform="rotate(-0 291 165.807516)">2.9248</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="359.25" y="165.807516" transform="rotate(-0 359.25 165.807516)">3.5058</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="427.5" y="165.807516" transform="rotate(-0 427.5 165.807516)">4.3801</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 15.075px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="165.825533" transform="rotate(-0 699 165.825533)">0.019281</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 13.83px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="189.551454" transform="rotate(-0 21 189.551454)">三年平均 T</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="154.5" y="189.711516" transform="rotate(-0 154.5 189.711516)">0.3625</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="222.75" y="189.711516" transform="rotate(-0 222.75 189.711516)">1.9365</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="291" y="189.711516" transform="rotate(-0 291 189.711516)">2.1784</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="359.25" y="189.711516" transform="rotate(-0 359.25 189.711516)">2.9747</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="427.5" y="189.711516" transform="rotate(-0 427.5 189.711516)">3.4262</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 15.075px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="189.729533" transform="rotate(-0 699 189.729533)">0.014741</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 13.83px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="213.455454" transform="rotate(-0 21 213.455454)">稳健岭分步 R</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="154.5" y="213.615516" transform="rotate(-0 154.5 213.615516)">0.4518</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="222.75" y="213.615516" transform="rotate(-0 222.75 213.615516)">2.4178</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="291" y="213.615516" transform="rotate(-0 291 213.615516)">2.1751</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="359.25" y="213.615516" transform="rotate(-0 359.25 213.615516)">2.8239</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="427.5" y="213.615516" transform="rotate(-0 427.5 213.615516)">3.0034</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 15.075px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="213.633533" transform="rotate(-0 699 213.633533)">0.014004</text>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 13.83px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="237.359454" transform="rotate(-0 21 237.359454)">两法等权 MR</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="154.5" y="237.519516" transform="rotate(-0 154.5 237.519516)">0.4952</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="222.75" y="237.519516" transform="rotate(-0 222.75 237.519516)">2.8371</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="291" y="237.519516" transform="rotate(-0 291 237.519516)">2.2533</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="359.25" y="237.519516" transform="rotate(-0 359.25 237.519516)">2.7734</text>
+   </g>
+   <g id="text_50">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #ffffff" x="427.5" y="237.278109" transform="rotate(-0 427.5 237.278109)">2.9958</text>
+   </g>
+   <g id="text_51">
+    <text style="font-weight: 700; font-size: 15.075px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #00605d" x="699" y="237.29492" transform="rotate(-0 699 237.29492)">0.013871</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 13.83px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="261.263454" transform="rotate(-0 21 261.263454)">三法等权 MRT</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="154.5" y="261.423516" transform="rotate(-0 154.5 261.423516)">0.3850</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="222.75" y="261.423516" transform="rotate(-0 222.75 261.423516)">2.4318</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="291" y="261.423516" transform="rotate(-0 291 261.423516)">2.1641</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="359.25" y="261.423516" transform="rotate(-0 359.25 261.423516)">2.7671</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="427.5" y="261.423516" transform="rotate(-0 427.5 261.423516)">3.0503</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 15.075px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="261.441533" transform="rotate(-0 699 261.441533)">0.013942</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 13.83px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="285.140442" transform="rotate(-0 21 285.140442)">动态加权 W</text>
+   </g>
+   <g id="text_60">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #ffffff" x="154.5" y="285.086109" transform="rotate(-0 154.5 285.086109)">0.3146</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="222.75" y="285.327516" transform="rotate(-0 222.75 285.327516)">1.1836</text>
+   </g>
+   <g id="text_62">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #ffffff" x="291" y="285.086109" transform="rotate(-0 291 285.086109)">2.1091</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="359.25" y="285.327516" transform="rotate(-0 359.25 285.327516)">2.8967</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="427.5" y="285.327516" transform="rotate(-0 427.5 285.327516)">3.1435</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 15.075px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="285.345533" transform="rotate(-0 699 285.345533)">0.013962</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 13.83px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="314.05743" transform="rotate(-0 21 314.05743)">逐项择优</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="154.5" y="314.271516" transform="rotate(-0 154.5 314.271516)">0.3288</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="222.75" y="314.271516" transform="rotate(-0 222.75 314.271516)">0.8550</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="291" y="314.271516" transform="rotate(-0 291 314.271516)">2.6327</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="359.25" y="314.271516" transform="rotate(-0 359.25 314.271516)">2.7546</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 15px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="427.5" y="314.271516" transform="rotate(-0 427.5 314.271516)">3.1219</text>
+   </g>
+   <g id="text_72">
+    <text style="font-weight: 700; font-size: 15.075px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #9a400d" x="699" y="314.04692" transform="rotate(-0 699 314.04692)">0.017265</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 13.725px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="40.5" y="351.984117" transform="rotate(-0 40.5 351.984117)">深蓝为前七种方法的列内最小值，颜色越深排名越前</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 13.8px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="468" y="351.922078" transform="rotate(-0 468 351.922078)">直接法 D 的 MAE 为 0.017526</text>
+   </g>
+  </g>
+ </g>
+</svg>

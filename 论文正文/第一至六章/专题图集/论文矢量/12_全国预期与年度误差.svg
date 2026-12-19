@@ -1,0 +1,543 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg xml:space="preserve" role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="453.543307pt" height="275.905512pt" viewBox="0 0 453.543307 275.905512" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>引入全国增长预期前后实际 GDP 误差的构成与得分预测误差</title>
+ <desc>历史共同项换成全国预期后，实际 GDP 预测误差总体下降 23.15%，省际部分不变。得分预测中，N 相比 R 前两年较差，后三年较好。</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>引入全国增长预期前后实际 GDP 误差的构成与得分预测误差</dc:title>
+    <dc:description>历史共同项换成全国预期后，实际 GDP 预测误差总体下降 23.15%，省际部分不变。得分预测中，N 相比 R 前两年较差，后三年较好。</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>CE30</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 275.905512
+L 453.543307 275.905512
+L 453.543307 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 13.228346 8.031496
+L 15.590551 8.031496
+L 15.590551 19.370079
+L 13.228346 19.370079
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 13.228346 23.622047
+L 440.314961 23.622047
+" style="fill: none; stroke: #14283f; stroke-width: 0.755906"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 13.228346 253.795276
+L 440.314961 253.795276
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.614173"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 275.905512 32.418898
+L 275.905512 245.229921
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.661417"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 54.80315 104.447244
+L 54.80315 197.211024
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.566929"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 88.818898 104.447244
+L 88.818898 197.211024
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.566929"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 122.834646 104.447244
+L 122.834646 197.211024
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.566929"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 156.850394 104.447244
+L 156.850394 197.211024
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.566929"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 190.866142 104.447244
+L 190.866142 197.211024
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.566929"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 293.858268 104.447244
+L 293.858268 197.211024
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.566929"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 321.637795 104.447244
+L 321.637795 197.211024
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.566929"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 349.417323 104.447244
+L 349.417323 197.211024
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.566929"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 377.19685 104.447244
+L 377.19685 197.211024
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.566929"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 404.976378 104.447244
+L 404.976378 197.211024
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.566929"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 432.755906 104.447244
+L 432.755906 197.211024
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.566929"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 79.10864 109.576535
+L 65.451094 116.77937
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.577953"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 336.652467 109.576535
+L 341.563528 116.77937
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.577953"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 82.866507 128.347559
+L 63.372845 135.550394
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.577953"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 331.857393 128.347559
+L 335.683534 135.550394
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.577953"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 187.145502 147.118583
+L 156.738746 154.321417
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.577953"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 428.1461 147.118583
+L 394.459186 154.321417
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.577953"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 106.16675 165.889606
+L 63.702124 173.092441
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.577953"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 361.787944 165.889606
+L 345.474418 173.092441
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.577953"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 162.479415 184.66063
+L 140.005503 191.863465
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.577953"/>
+   </g>
+   <g id="line2d_24">
+    <path d="M 399.871116 184.66063
+L 378.451121 191.863465
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.577953"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 13.228346 200.485039
+L 440.314961 200.485039
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.614173"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 54.80315 53.215748
+C 55.655141 53.215748 56.472351 53.554248 57.0748 54.156696
+C 57.677248 54.759145 58.015748 55.576355 58.015748 56.428346
+C 58.015748 57.280338 57.677248 58.097548 57.0748 58.699997
+C 56.472351 59.302445 55.655141 59.640945 54.80315 59.640945
+C 53.951159 59.640945 53.133948 59.302445 52.531499 58.699997
+C 51.929051 58.097548 51.590551 57.280338 51.590551 56.428346
+C 51.590551 55.576355 51.929051 54.759145 52.531499 54.156696
+C 53.133948 53.554248 53.951159 53.215748 54.80315 53.215748
+z
+" style="fill: #ffffff; stroke: #155683; stroke-width: 1.086614; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 132.283465 52.765984
+L 135.945827 56.428346
+L 132.283465 60.090709
+L 128.621102 56.428346
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 292.913386 53.215748
+C 293.765377 53.215748 294.582587 53.554248 295.185036 54.156696
+C 295.787485 54.759145 296.125984 55.576355 296.125984 56.428346
+C 296.125984 57.280338 295.787485 58.097548 295.185036 58.699997
+C 294.582587 59.302445 293.765377 59.640945 292.913386 59.640945
+C 292.061395 59.640945 291.244184 59.302445 290.641736 58.699997
+C 290.039287 58.097548 289.700787 57.280338 289.700787 56.428346
+C 289.700787 55.576355 290.039287 54.759145 290.641736 54.156696
+C 291.244184 53.554248 292.061395 53.215748 292.913386 53.215748
+z
+" style="fill: #ffffff; stroke: #155683; stroke-width: 1.086614; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 367.559055 52.765984
+L 371.221417 56.428346
+L 367.559055 60.090709
+L 363.896693 56.428346
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 79.10864 106.600157
+C 79.897984 106.600157 80.655106 106.913767 81.213257 107.471918
+C 81.771408 108.030069 82.085018 108.787191 82.085018 109.576535
+C 82.085018 110.36588 81.771408 111.123002 81.213257 111.681152
+C 80.655106 112.239303 79.897984 112.552913 79.10864 112.552913
+C 78.319295 112.552913 77.562174 112.239303 77.004023 111.681152
+C 76.445872 111.123002 76.132262 110.36588 76.132262 109.576535
+C 76.132262 108.787191 76.445872 108.030069 77.004023 107.471918
+C 77.562174 106.913767 78.319295 106.600157 79.10864 106.600157
+z
+" style="fill: #ffffff; stroke: #155683; stroke-width: 1.058268; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 65.451094 113.364756
+L 68.865709 116.77937
+L 65.451094 120.193984
+L 62.03648 116.77937
+z
+" style="fill: #0c827b; stroke: #ffffff; stroke-width: 0.585827; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 336.652467 106.600157
+C 337.441812 106.600157 338.198933 106.913767 338.757084 107.471918
+C 339.315235 108.030069 339.628845 108.787191 339.628845 109.576535
+C 339.628845 110.36588 339.315235 111.123002 338.757084 111.681152
+C 338.198933 112.239303 337.441812 112.552913 336.652467 112.552913
+C 335.863122 112.552913 335.106001 112.239303 334.54785 111.681152
+C 333.989699 111.123002 333.676089 110.36588 333.676089 109.576535
+C 333.676089 108.787191 333.989699 108.030069 334.54785 107.471918
+C 335.106001 106.913767 335.863122 106.600157 336.652467 106.600157
+z
+" style="fill: #ffffff; stroke: #155683; stroke-width: 1.058268; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 341.563528 113.364756
+L 344.978142 116.77937
+L 341.563528 120.193984
+L 338.148914 116.77937
+z
+" style="fill: #0c827b; stroke: #ffffff; stroke-width: 0.585827; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 82.866507 125.371181
+C 83.655852 125.371181 84.412973 125.684791 84.971124 126.242942
+C 85.529275 126.801093 85.842885 127.558214 85.842885 128.347559
+C 85.842885 129.136904 85.529275 129.894025 84.971124 130.452176
+C 84.412973 131.010327 83.655852 131.323937 82.866507 131.323937
+C 82.077163 131.323937 81.320041 131.010327 80.76189 130.452176
+C 80.203739 129.894025 79.890129 129.136904 79.890129 128.347559
+C 79.890129 127.558214 80.203739 126.801093 80.76189 126.242942
+C 81.320041 125.684791 82.077163 125.371181 82.866507 125.371181
+z
+" style="fill: #ffffff; stroke: #155683; stroke-width: 1.058268; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 63.372845 132.13578
+L 66.78746 135.550394
+L 63.372845 138.965008
+L 59.958231 135.550394
+z
+" style="fill: #0c827b; stroke: #ffffff; stroke-width: 0.585827; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 331.857393 125.371181
+C 332.646738 125.371181 333.403859 125.684791 333.96201 126.242942
+C 334.520161 126.801093 334.833771 127.558214 334.833771 128.347559
+C 334.833771 129.136904 334.520161 129.894025 333.96201 130.452176
+C 333.403859 131.010327 332.646738 131.323937 331.857393 131.323937
+C 331.068048 131.323937 330.310927 131.010327 329.752776 130.452176
+C 329.194625 129.894025 328.881015 129.136904 328.881015 128.347559
+C 328.881015 127.558214 329.194625 126.801093 329.752776 126.242942
+C 330.310927 125.684791 331.068048 125.371181 331.857393 125.371181
+z
+" style="fill: #ffffff; stroke: #155683; stroke-width: 1.058268; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 335.683534 132.13578
+L 339.098148 135.550394
+L 335.683534 138.965008
+L 332.26892 135.550394
+z
+" style="fill: #0c827b; stroke: #ffffff; stroke-width: 0.585827; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 187.145502 144.142205
+C 187.934846 144.142205 188.691968 144.455815 189.250119 145.013966
+C 189.80827 145.572117 190.12188 146.329238 190.12188 147.118583
+C 190.12188 147.907927 189.80827 148.665049 189.250119 149.2232
+C 188.691968 149.781351 187.934846 150.094961 187.145502 150.094961
+C 186.356157 150.094961 185.599036 149.781351 185.040885 149.2232
+C 184.482734 148.665049 184.169124 147.907927 184.169124 147.118583
+C 184.169124 146.329238 184.482734 145.572117 185.040885 145.013966
+C 185.599036 144.455815 186.356157 144.142205 187.145502 144.142205
+z
+" style="fill: #ffffff; stroke: #155683; stroke-width: 1.058268; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 156.738746 150.906803
+L 160.15336 154.321417
+L 156.738746 157.736031
+L 153.324132 154.321417
+z
+" style="fill: #0c827b; stroke: #ffffff; stroke-width: 0.585827; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 428.1461 144.142205
+C 428.935445 144.142205 429.692566 144.455815 430.250717 145.013966
+C 430.808868 145.572117 431.122478 146.329238 431.122478 147.118583
+C 431.122478 147.907927 430.808868 148.665049 430.250717 149.2232
+C 429.692566 149.781351 428.935445 150.094961 428.1461 150.094961
+C 427.356755 150.094961 426.599634 149.781351 426.041483 149.2232
+C 425.483332 148.665049 425.169722 147.907927 425.169722 147.118583
+C 425.169722 146.329238 425.483332 145.572117 426.041483 145.013966
+C 426.599634 144.455815 427.356755 144.142205 428.1461 144.142205
+z
+" style="fill: #ffffff; stroke: #155683; stroke-width: 1.058268; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 394.459186 150.906803
+L 397.8738 154.321417
+L 394.459186 157.736031
+L 391.044572 154.321417
+z
+" style="fill: #0c827b; stroke: #ffffff; stroke-width: 0.585827; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 106.16675 162.913228
+C 106.956095 162.913228 107.713217 163.226838 108.271368 163.784989
+C 108.829518 164.34314 109.143128 165.100262 109.143128 165.889606
+C 109.143128 166.678951 108.829518 167.436072 108.271368 167.994223
+C 107.713217 168.552374 106.956095 168.865984 106.16675 168.865984
+C 105.377406 168.865984 104.620284 168.552374 104.062133 167.994223
+C 103.503982 167.436072 103.190373 166.678951 103.190373 165.889606
+C 103.190373 165.100262 103.503982 164.34314 104.062133 163.784989
+C 104.620284 163.226838 105.377406 162.913228 106.16675 162.913228
+z
+" style="fill: #ffffff; stroke: #155683; stroke-width: 1.058268; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 63.702124 169.677827
+L 67.116738 173.092441
+L 63.702124 176.507055
+L 60.28751 173.092441
+z
+" style="fill: #0c827b; stroke: #ffffff; stroke-width: 0.585827; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 361.787944 162.913228
+C 362.577289 162.913228 363.33441 163.226838 363.892561 163.784989
+C 364.450712 164.34314 364.764322 165.100262 364.764322 165.889606
+C 364.764322 166.678951 364.450712 167.436072 363.892561 167.994223
+C 363.33441 168.552374 362.577289 168.865984 361.787944 168.865984
+C 360.998599 168.865984 360.241478 168.552374 359.683327 167.994223
+C 359.125176 167.436072 358.811566 166.678951 358.811566 165.889606
+C 358.811566 165.100262 359.125176 164.34314 359.683327 163.784989
+C 360.241478 163.226838 360.998599 162.913228 361.787944 162.913228
+z
+" style="fill: #ffffff; stroke: #155683; stroke-width: 1.058268; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 345.474418 169.677827
+L 348.889032 173.092441
+L 345.474418 176.507055
+L 342.059804 173.092441
+z
+" style="fill: #0c827b; stroke: #ffffff; stroke-width: 0.585827; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 162.479415 181.684252
+C 163.26876 181.684252 164.025881 181.997862 164.584032 182.556013
+C 165.142183 183.114164 165.455793 183.871285 165.455793 184.66063
+C 165.455793 185.449975 165.142183 186.207096 164.584032 186.765247
+C 164.025881 187.323398 163.26876 187.637008 162.479415 187.637008
+C 161.690071 187.637008 160.932949 187.323398 160.374798 186.765247
+C 159.816647 186.207096 159.503037 185.449975 159.503037 184.66063
+C 159.503037 183.871285 159.816647 183.114164 160.374798 182.556013
+C 160.932949 181.997862 161.690071 181.684252 162.479415 181.684252
+z
+" style="fill: #ffffff; stroke: #155683; stroke-width: 1.058268; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 140.005503 188.44885
+L 143.420117 191.863465
+L 140.005503 195.278079
+L 136.590889 191.863465
+z
+" style="fill: #0c827b; stroke: #ffffff; stroke-width: 0.585827; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 399.871116 181.684252
+C 400.66046 181.684252 401.417582 181.997862 401.975733 182.556013
+C 402.533884 183.114164 402.847493 183.871285 402.847493 184.66063
+C 402.847493 185.449975 402.533884 186.207096 401.975733 186.765247
+C 401.417582 187.323398 400.66046 187.637008 399.871116 187.637008
+C 399.081771 187.637008 398.324649 187.323398 397.766499 186.765247
+C 397.208348 186.207096 396.894738 185.449975 396.894738 184.66063
+C 396.894738 183.871285 397.208348 183.114164 397.766499 182.556013
+C 398.324649 181.997862 399.081771 181.684252 399.871116 181.684252
+z
+" style="fill: #ffffff; stroke: #155683; stroke-width: 1.058268; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 378.451121 188.44885
+L 381.865736 191.863465
+L 378.451121 195.278079
+L 375.036507 191.863465
+z
+" style="fill: #0c827b; stroke: #ffffff; stroke-width: 0.585827; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 11.149606px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="20.787402" y="16.571353" transform="rotate(-0 20.787402 16.571353)">全国预期对实际 GDP 和效率预测的影响</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.88189px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="440.314961" y="16.024075" transform="rotate(-0 440.314961 16.024075)">2018—2022 年  ·  每年 30 省  ·  滚动预测</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="13.228346" y="266.075034" transform="rotate(-0 13.228346 266.075034)">前两列比较地方项相同的 H 与 G。右列比较分步法 R 与直接采用全国增长预期的 N。</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 9.874016px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="13.228346" y="40.334066" transform="rotate(-0 13.228346 40.334066)">实际 GDP 对数误差 × 100</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.874016px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="288.188976" y="40.678885" transform="rotate(-0 288.188976 40.678885)">效率得分 MAE × 1,000</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.740157px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="61.889764" y="58.587438" transform="rotate(-0 61.889764 58.587438)">H 历史共同项</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.740157px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="139.370079" y="58.570368" transform="rotate(-0 139.370079 58.570368)">G 全国预期加地方项</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.740157px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="300" y="58.604509" transform="rotate(-0 300 58.604509)">R 分步法</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8.740157px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="374.645669" y="58.570368" transform="rotate(-0 374.645669 58.570368)">N 全国预期</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.740157px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="13.228346" y="81.522619" transform="rotate(-0 13.228346 81.522619)">年份</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.929134px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="120" y="81.569672" transform="rotate(-0 120 81.569672)">年度共同偏差绝对值</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.929134px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="236.220472" y="81.552232" transform="rotate(-0 236.220472 81.552232)">省际差异误差</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.929134px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="362.834646" y="81.569672" transform="rotate(-0 362.834646 81.569672)">各年误差越靠左越小</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.551181px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="236.220472" y="97.770823" transform="rotate(-0 236.220472 97.770823)">H 与 G 相同</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="54.80315" y="97.793522" transform="rotate(-0 54.80315 97.793522)">0</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="88.818898" y="97.793522" transform="rotate(-0 88.818898 97.793522)">1</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="122.834646" y="97.793522" transform="rotate(-0 122.834646 97.793522)">2</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="156.850394" y="97.793522" transform="rotate(-0 156.850394 97.793522)">3</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="190.866142" y="97.793522" transform="rotate(-0 190.866142 97.793522)">4</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="293.858268" y="97.793522" transform="rotate(-0 293.858268 97.793522)">0</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="321.637795" y="97.793522" transform="rotate(-0 321.637795 97.793522)">5</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="349.417323" y="97.793522" transform="rotate(-0 349.417323 97.793522)">10</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="377.19685" y="97.793522" transform="rotate(-0 377.19685 97.793522)">15</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="404.976378" y="97.793522" transform="rotate(-0 404.976378 97.793522)">20</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 8.645669px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="432.755906" y="97.793522" transform="rotate(-0 432.755906 97.793522)">25</text>
+   </g>
+   <g id="text_26">
+    <text style="font-weight: 700; font-size: 9.354331px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="34.96063" y="115.274638" transform="rotate(-0 34.96063 115.274638)">2018</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9.637795px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="236.220472" y="115.493282" transform="rotate(-0 236.220472 115.493282)">0.791</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 9.354331px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="34.96063" y="134.045662" transform="rotate(-0 34.96063 134.045662)">2019</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 9.637795px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="236.220472" y="134.264306" transform="rotate(-0 236.220472 134.264306)">0.522</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 700; font-size: 9.354331px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="34.96063" y="152.816686" transform="rotate(-0 34.96063 152.816686)">2020</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 9.637795px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="236.220472" y="153.03533" transform="rotate(-0 236.220472 153.03533)">1.190</text>
+   </g>
+   <g id="text_32">
+    <text style="font-weight: 700; font-size: 9.354331px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="34.96063" y="171.587709" transform="rotate(-0 34.96063 171.587709)">2021</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 9.637795px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="236.220472" y="171.806353" transform="rotate(-0 236.220472 171.806353)">0.947</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 9.354331px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="34.96063" y="190.358733" transform="rotate(-0 34.96063 190.358733)">2022</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 9.637795px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="236.220472" y="190.577377" transform="rotate(-0 236.220472 190.577377)">1.128</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 8.88189px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="13.228346" y="220.157908" transform="rotate(-0 13.228346 220.157908)">五年均值</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 9.826772px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="124.724409" y="220.149035" transform="rotate(-0 124.724409 220.149035)">H  2.021      G  1.266</text>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 9.779528px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="236.220472" y="220.138446" transform="rotate(-0 236.220472 220.138446)">0.916</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 9.826772px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="363.779528" y="220.149035" transform="rotate(-0 363.779528 220.149035)">R  14.004      N  11.748</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 8.787402px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #00605d" x="13.228346" y="240.852653" transform="rotate(-0 13.228346 240.852653)">GDP 总误差由 H 的 2.0743 降至 G 的 1.5942，降低 23.15%。</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 8.787402px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #00605d" x="288.188976" y="240.852653" transform="rotate(-0 288.188976 240.852653)">N 的得分 MAE 较 R 降低 16.11%。</text>
+   </g>
+  </g>
+ </g>
+</svg>

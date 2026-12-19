@@ -1,0 +1,48 @@
+﻿能源表行,排放表行,原能源部门名,原排放部门名
+4,5,"Farming, Forestry, Animal Husbandry, Fishery & Water Conservancy","Farming, Forestry, Animal Husbandry, Fishery and Water Conservancy"
+5,6,Coal Mining and Dressing,Coal Mining and Dressing
+6,7,Petroleum and Naturl Gas Extraction,Petroleum and Natural Gas Extraction
+7,8,Ferrous Metals Mining and Dressing,Ferrous Metals Mining and Dressing
+8,9,Nonferrous Metals Mining and Dressing,Nonferrous Metals Mining and Dressing
+9,10,Nonmetal Minerals Mining and Dressing,Nonmetal Minerals Mining and Dressing
+10,11,Other Minerals Mining and Dressing,Other Minerals Mining and Dressing
+11,12,Logging and Transport of Wood and Bamboo,Logging and Transport of Wood and Bamboo
+12,13,Food Processing,Food Processing
+13,14,Food Production,Food Production
+14,15,Beverage Production,Beverage Production
+15,16,Tobacco Processing,Tobacco Processing
+16,17,Textile Industry,Textile Industry
+17,18,Garments and Other Fiber Products,Garments and Other Fiber Products
+18,19,"Leather, Furs, Down and Related Products","Leather, Furs, Down and Related Products"
+19,20,"Timber Processing, Bamboo, Cane, Palm & Straw Products","Timber Processing, Bamboo, Cane, Palm Fiber & Straw Products"
+20,21,Furniture Manufacturing,Furniture Manufacturing
+21,22,Papermaking and Paper Products,Papermaking and Paper Products
+22,23,Printing and Record Medium Reproduction,Printing and Record Medium Reproduction
+23,24,"Cultural, Educational and Sports Articles","Cultural, Educational and Sports Articles"
+24,25,Petroleum Processing and Coking,Petroleum Processing and Coking
+25,26,Raw Chemical Materials and Chemical Products,Raw Chemical Materials and Chemical Products
+26,27,Medical and Pharmaceutical Products,Medical and Pharmaceutical Products
+27,28,Chemical Fiber,Chemical Fiber
+28,29,Rubber Products,Rubber Products
+29,30,Plastic Products,Plastic Products
+30,31,Nonmetal Mineral Products,Nonmetal Mineral Products
+31,32,Smelting and Pressing of Ferrous Metals,Smelting and Pressing of Ferrous Metals
+32,33,Smelting and Pressing of Nonferrous Metals,Smelting and Pressing of Nonferrous Metals
+33,34,Metal Products,Metal Products
+34,35,Ordinary Machinery,Ordinary Machinery
+35,36,Equipment for Special Purpose,Equipment for Special Purposes
+36,37,Transportation Equipment,Transportation Equipment
+37,38,Electric Equipment and Machinery,Electric Equipment and Machinery
+38,39,Electronic and Telecommunications Equipment,Electronic and Telecommunications Equipment
+39,40,"Instruments, Meters Cultural and Office Machinery","Instruments, Meters, Cultural and Office Machinery"
+40,41,Other Manufacturing Industry,Other Manufacturing Industry
+41,42,Scrap and waste,Scrap and waste
+42,43,"Electric Power, Steam and Hot Water Production and Supply","Production and Supply of Electric Power, Steam and Hot Water"
+43,44,Gas Production and Supply,Production and Supply of Gas
+44,45,Tap Water Production and Supply,Production and Supply of Tap Water
+45,46,Construction,Construction
+46,47,"Transport, Storage, Postal & Telecommunications Services","Transportation, Storage, Post and Telecommunication Services"
+47,48,"Wholesale, Retail Trade and Catering Service","Wholesale, Retail Trade and Catering Services"
+48,49,Other,Others
+49,50,Urban,Urban
+50,51,Rural,Rural

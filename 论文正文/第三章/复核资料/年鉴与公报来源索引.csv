@@ -1,0 +1,83 @@
+﻿数据年,主题,表或列,来源链接
+2020,CPI,5-6 分地区总指数,https://www.stats.gov.cn/sj/ndsj/2021/html/C05-06.jpg
+2021,CPI,5-6 分地区总指数,https://www.stats.gov.cn/sj/ndsj/2022/html/C05-06.jpg
+2022,CPI,5-6 分地区总指数,https://www.stats.gov.cn/sj/ndsj/2023/html/C05-06.jpg
+2023,CPI,5-5 分地区总指数,https://www.stats.gov.cn/sj/ndsj/2024/html/C05-05.jpg
+2016,CPI回测,5-5 分地区总指数,https://www.stats.gov.cn/sj/ndsj/2017/html/CH0505.jpg
+2017,CPI回测,5-5 分地区总指数,https://www.stats.gov.cn/sj/ndsj/2018/html/CH0505.jpg
+2018,CPI回测,5-5 分地区总指数,https://www.stats.gov.cn/sj/ndsj/2019/html/C0505.jpg
+2019,CPI回测,5-5 分地区总指数,https://www.stats.gov.cn/sj/ndsj/2020/html/C0505.jpg
+2013,人口,2023年鉴 2-5 万人,https://www.stats.gov.cn/sj/ndsj/2023/html/C02-05.jpg
+2014—2023,人口,2-5 万人,https://www.stats.gov.cn/sj/ndsj/2024/html/C02-05.jpg
+2001—2019,全国价格指数,5-1 各种价格指数,https://www.stats.gov.cn/sj/ndsj/2020/html/C0501.jpg
+2020—2023,全国价格指数,5-1 各种价格指数,https://www.stats.gov.cn/sj/ndsj/2024/html/C05-01.jpg
+2017—2023,全国名义固定资本形成,WDI 中国 本币当年价 NE.GDI.FTOT.CN,https://data.worldbank.org/indicator/NE.GDI.FTOT.CN?locations=CN
+2000—2023,北京资本形成,北京统计年鉴2026表2-10,https://nj.tjj.beijing.gov.cn/nj/main/2026-tjnj/zk/html/C02-10.jpg
+2014,可比价指数,2016年鉴 3-9，取2014年指数,https://www.stats.gov.cn/sj/ndsj/2016/html/0309CH.jpg
+2018,固定资产投资增速,10-5 按领域分，取全部投资列,https://www.stats.gov.cn/sj/ndsj/2019/html/C1005.jpg
+2019,固定资产投资增速,10-5 按领域分，取全部投资列,https://www.stats.gov.cn/sj/ndsj/2020/html/C1005.jpg
+2020,固定资产投资增速,10-5 按领域分，取全部投资列,https://www.stats.gov.cn/sj/ndsj/2021/html/C10-05.jpg
+2021,固定资产投资增速,10-5 按领域分，取全部投资列,https://www.stats.gov.cn/sj/ndsj/2022/html/C10-05.jpg
+2022,固定资产投资增速,10-5 按领域分，取全部投资列,https://www.stats.gov.cn/sj/ndsj/2023/html/C10-05.jpg
+2023,固定资产投资增速,10-5 按领域分，取全部投资列,https://www.stats.gov.cn/sj/ndsj/2024/html/C10-05.jpg
+2018,固定资产投资增速复核,10-7 按构成分，取全部投资列,https://www.stats.gov.cn/sj/ndsj/2019/html/C1007.jpg
+2019,固定资产投资增速复核,10-7 按构成分，取全部投资列,https://www.stats.gov.cn/sj/ndsj/2020/html/C1007.jpg
+2020,固定资产投资增速复核,10-7 按构成分，取全部投资列,https://www.stats.gov.cn/sj/ndsj/2021/html/C10-07.jpg
+2021,固定资产投资增速复核,10-7 按构成分，取全部投资列,https://www.stats.gov.cn/sj/ndsj/2022/html/C10-07.jpg
+2022,固定资产投资增速复核,10-7 按构成分，取全部投资列,https://www.stats.gov.cn/sj/ndsj/2023/html/C10-07.jpg
+2023,固定资产投资增速复核,10-7 按构成分，取全部投资列,https://www.stats.gov.cn/sj/ndsj/2024/html/C10-07.jpg
+2013,地区生产总值及二产,2014年鉴 3-16 分产业,https://www.stats.gov.cn/sj/ndsj/2014/zk/html/Z0316C.HTM
+2014,地区生产总值及二产,当年价格和指数,https://www.stats.gov.cn/sj/ndsj/2015/html/CH0311.jpg
+2015,地区生产总值及二产,2016年鉴 3-11，现价和指数,https://www.stats.gov.cn/sj/ndsj/2016/html/0311CH.jpg
+2016,地区生产总值及二产,2017年鉴 3-9，现价与指数,https://www.stats.gov.cn/sj/ndsj/2017/html/CH0309.jpg
+2017,地区生产总值及二产,2018年鉴 3-9，现价与指数,https://www.stats.gov.cn/sj/ndsj/2018/html/CH0309.jpg
+2018,地区生产总值及二产,2019年鉴 3-9，现价与指数,https://www.stats.gov.cn/sj/ndsj/2019/html/C0309.jpg
+2019,地区生产总值及二产,2020年鉴 3-9，现价与指数,https://www.stats.gov.cn/sj/ndsj/2020/html/C0309.jpg
+2020,地区生产总值及二产,2021年鉴 3-9，现价与指数,https://www.stats.gov.cn/sj/ndsj/2021/html/C03-09.jpg
+2021,地区生产总值及二产,2022年鉴 3-9，现价与指数,https://www.stats.gov.cn/sj/ndsj/2022/html/C03-09.jpg
+2022,地区生产总值及二产,2023年鉴 3-9，现价与指数,https://www.stats.gov.cn/sj/ndsj/2023/html/C03-09.jpg
+2023,地区生产总值及二产,当年价格和指数,https://www.stats.gov.cn/sj/ndsj/2024/html/C03-09.jpg
+2013,城镇化,2023年鉴 2-6 百分数,https://www.stats.gov.cn/sj/ndsj/2023/html/C02-06.jpg
+2014—2023,城镇化,2-6 百分数,https://www.stats.gov.cn/sj/ndsj/2024/html/C02-06.jpg
+2013—2023,天津修订GDP指数,天津统计年鉴2025表3-3,https://stats.tj.gov.cn/nianjian/2025nj/zk/html/03-03.jpg
+2013—2023,天津修订现价GDP,天津统计年鉴2025表3-1,https://stats.tj.gov.cn/nianjian/2025nj/zk/html/03-01.jpg
+2000—2017,天津资本形成,天津统计年鉴2018表2-12,https://stats.tj.gov.cn/nianjian/2018nj/zk/html/02-12.jpg
+2016—2017,山西资本形成,山西统计年鉴2019表1-16，万元除以10000,https://tjj.shanxi.gov.cn/tjsj/tjnj/nj2019/zk/html/01-16.jpg
+2018—2019,投资价格指数,5-16,https://www.stats.gov.cn/sj/ndsj/2020/html/C0516.jpg
+2013—2014,投资价格指数复核,5-16 分地区固定资产投资价格指数,https://www.stats.gov.cn/sj/ndsj/2015/html/CH0516.jpg
+2014—2015,投资价格指数复核,5-16 分地区固定资产投资价格指数,https://www.stats.gov.cn/sj/ndsj/2016/html/0516CH.jpg
+2016—2017,投资价格指数复核,5-16 分地区固定资产投资价格指数,https://www.stats.gov.cn/sj/ndsj/2018/html/CH0516.jpg
+2000—2022,江苏资本形成,江苏统计年鉴2024表2-13,https://tj.jiangsu.gov.cn/2024/nj02/nj0213.htm
+2000—2023,河北资本形成,河北统计年鉴2025表3-10，合计取表3-9,https://tjj.hebei.gov.cn/hbstjj/tjnj/2025/zk/html/0310.jpg
+2000—2018,河南资本形成,河南统计年鉴2020表2-12,https://oss.henan.gov.cn/sbgt-wztipt/attachment/hntjj/hntj/lib/tjnj/2020nj/zk/html/0212.jpg
+2000—2017,海南资本形成,海南统计年鉴2018表3-18续，第54页,https://stats.hainan.gov.cn/tjj/tjsu/ndsj/2018/201812/P020191211369947315826.zip
+2000—2019,湖南资本形成,湖南统计年鉴2020表2-8,http://222.240.193.190/2020tjnj/zk/html/02-08-0.jpg
+2013—2023,省级排放,CEADs 中国省级分部门碳排放清单,https://www.ceads.net.cn/data/carbon-inventory/provincial-level/
+2013—2023,省级能源,CEADs 中国省级分部门能源清单,https://www.ceads.net.cn/data/carbon-inventory/provincial-level/energy-inventory/
+2013,研发,各地区R&D经费投入强度,https://www.stats.gov.cn/sj/tjgb/rdpcgb/qgkjjftrtjgb/202302/t20230206_1902123.html
+2014,研发,各地区R&D经费投入强度,https://www.stats.gov.cn/sj/tjgb/rdpcgb/qgkjjftrtjgb/202302/t20230206_1902124.html
+2015,研发,各地区R&D经费投入强度,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1899323.html
+2016,研发,各地区R&D经费投入强度,https://www.stats.gov.cn/sj/tjgb/rdpcgb/qgkjjftrtjgb/202302/t20230206_1902126.html
+2017,研发,各地区R&D经费投入强度,https://www.stats.gov.cn/sj/tjgb/rdpcgb/qgkjjftrtjgb/202302/t20230206_1902127.html
+2018,研发,各地区R&D经费投入强度,https://www.stats.gov.cn/sj/tjgb/rdpcgb/qgkjjftrtjgb/202302/t20230206_1902128.html
+2019,研发,各地区R&D经费投入强度,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1900836.html
+2020,研发,各地区R&D经费投入强度,https://www.stats.gov.cn/sj/tjgb/rdpcgb/qgkjjftrtjgb/202302/t20230206_1902130.html
+2021,研发,各地区R&D经费投入强度,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1901565.html
+2022,研发,各地区R&D经费投入强度,https://www.stats.gov.cn/sj/zxfb/202309/t20230918_1942920.html
+2023,研发,各地区R&D经费投入强度,https://www.stats.gov.cn/zwfwck/sjfb/202410/t20241002_1956816.html
+2000—2017,福建资本形成,福建统计年鉴2019表2-17,https://tjj.fujian.gov.cn/tongjinianjian/dz2019/cn-en/html/0217.htm
+2013—2015,美元兑人民币,南京统计年鉴2025表1-15，100美元折人民币元,https://tjj.nanjing.gov.cn/material/njnj_2025/zonghe/1-15.html
+2014,美元兑人民币,年均6.1428,https://www.stats.gov.cn/sj/zxfb/202302/t20230203_1898704.html
+2015,美元兑人民币,年均6.2284,https://www.stats.gov.cn/english/PressRelease/201602/t20160229_1324019.html
+2013,货物进出口,2014年鉴 11-9 经营单位所在地 万美元,https://www.stats.gov.cn/sj/ndsj/2014/zk/html/Z1109C.HTM
+2014,货物进出口,11-9 经营单位所在地 万美元,https://www.stats.gov.cn/sj/ndsj/2015/html/CH1109.jpg
+2015,货物进出口,11-9 经营单位所在地 万美元,https://www.stats.gov.cn/sj/ndsj/2016/html/1109CH.jpg
+2016,货物进出口,11-8 收发货人所在地 万元人民币,https://www.stats.gov.cn/sj/ndsj/2017/html/CH1108.jpg
+2017,货物进出口,11-8 收发货人所在地 亿元人民币,https://www.stats.gov.cn/sj/ndsj/2018/html/CH1108.jpg
+2018,货物进出口,11-8 收发货人所在地 亿元人民币,https://www.stats.gov.cn/sj/ndsj/2019/html/C1108.jpg
+2019,货物进出口,11-8 收发货人所在地 亿元人民币,https://www.stats.gov.cn/sj/ndsj/2020/html/C1108.jpg
+2020,货物进出口,11-8 收发货人所在地 亿元人民币,https://www.stats.gov.cn/sj/ndsj/2021/html/C11-08.jpg
+2021,货物进出口,11-8 收发货人所在地 亿元人民币,https://www.stats.gov.cn/sj/ndsj/2022/html/C11-08.jpg
+2022,货物进出口,11-8 收发货人所在地 亿元人民币,https://www.stats.gov.cn/sj/ndsj/2023/html/C11-08.jpg
+2023,货物进出口,11-8 收发货人所在地 亿元人民币,https://www.stats.gov.cn/sj/ndsj/2024/html/C11-08.jpg
+2000—2022,重庆资本形成,重庆统计年鉴2024表2-13续，PDF第73页,https://tjj.cq.gov.cn/cslm/tjsjzl/202505/P020250506570204048748.pdf

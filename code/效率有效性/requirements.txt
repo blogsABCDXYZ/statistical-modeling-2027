@@ -1,0 +1,8 @@
+# 已核对的计算与绘图环境，Python 3.12.14
+numpy==2.3.5
+pandas==3.0.1
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+pillow==13.0.0
+requests==2.34.2

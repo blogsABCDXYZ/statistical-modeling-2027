@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg xml:space="preserve" role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="405pt" viewBox="0 0 720 405" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>一般、等比与清单评分下反转集合的重叠及其变化</title>
+ <desc>主口径下等比反转 190 对、清单反转 246 对，两者有 173 对相同。恢复实际碳能比改变 90 对，占 2.30%。燃烧口径改变 13 对。</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>一般、等比与清单评分下反转集合的重叠及其变化</dc:title>
+    <dc:description>主口径下等比反转 190 对、清单反转 246 对，两者有 173 对相同。恢复实际碳能比改变 90 对，占 2.30%。燃烧口径改变 13 对。</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>CE30</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 405
+L 720 405
+L 720 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 52.5 282.3
+L 346.5 282.3
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.87"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 52.5 221.5
+L 346.5 221.5
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.87"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 52.5 160.7
+L 346.5 160.7
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.87"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 400.5 282.3
+L 694.5 282.3
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.87"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 400.5 221.5
+L 694.5 221.5
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.87"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 400.5 160.7
+L 694.5 160.7
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.87"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 0 0
+L 720 0
+L 720 3.15
+L 0 3.15
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 0 0
+L 498.461538 0
+L 498.461538 3.15
+L 0 3.15
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 61.65 166.78
+L 100.35 166.78
+L 100.35 282.3
+L 61.65 282.3
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 120.9 166.78
+L 159.6 166.78
+L 159.6 177.116
+L 120.9 177.116
+z
+" style="fill: #d97530"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 180.15 177.116
+L 218.85 177.116
+L 218.85 282.3
+L 180.15 282.3
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 239.4 132.732
+L 278.1 132.732
+L 278.1 177.116
+L 239.4 177.116
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 298.65 132.732
+L 337.35 132.732
+L 337.35 282.3
+L 298.65 282.3
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 409.65 155.228
+L 448.35 155.228
+L 448.35 282.3
+L 409.65 282.3
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 468.9 155.228
+L 507.6 155.228
+L 507.6 159.484
+L 468.9 159.484
+z
+" style="fill: #d97530"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 528.15 159.484
+L 566.85 159.484
+L 566.85 282.3
+L 528.15 282.3
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 587.4 155.836
+L 626.1 155.836
+L 626.1 159.484
+L 587.4 159.484
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 646.65 155.836
+L 685.35 155.836
+L 685.35 282.3
+L 646.65 282.3
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 48 13.5
+L 48 27
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.125"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 21 369.9
+L 699 369.9
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.975"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 360 79.26
+L 360 358.62
+" style="fill: none; stroke: #ccdae2; stroke-width: 1.05"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 21 316.86
+L 348 316.86
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.93"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 369 316.86
+L 696 316.86
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.93"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 99 166.78
+L 122.25 166.78
+" style="fill: none; stroke-dasharray: 3,2.25; stroke-dashoffset: 0; stroke: #425b70; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 158.25 177.116
+L 181.5 177.116
+" style="fill: none; stroke-dasharray: 3,2.25; stroke-dashoffset: 0; stroke: #425b70; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 217.5 177.116
+L 240.75 177.116
+" style="fill: none; stroke-dasharray: 3,2.25; stroke-dashoffset: 0; stroke: #425b70; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 276.75 132.732
+L 300 132.732
+" style="fill: none; stroke-dasharray: 3,2.25; stroke-dashoffset: 0; stroke: #425b70; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 447 155.228
+L 470.25 155.228
+" style="fill: none; stroke-dasharray: 3,2.25; stroke-dashoffset: 0; stroke: #425b70; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 506.25 159.484
+L 529.5 159.484
+" style="fill: none; stroke-dasharray: 3,2.25; stroke-dashoffset: 0; stroke: #425b70; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 565.5 159.484
+L 588.75 159.484
+" style="fill: none; stroke-dasharray: 3,2.25; stroke-dashoffset: 0; stroke: #425b70; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 624.75 155.836
+L 648 155.836
+" style="fill: none; stroke-dasharray: 3,2.25; stroke-dashoffset: 0; stroke: #425b70; stroke-width: 1.2"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 17.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #00605d" x="21" y="24.832805" transform="rotate(-0 21 24.832805)">09</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="60" y="24.51068" transform="rotate(-0 60 24.51068)">碳能比差异与省际次序反转</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="699" y="24.96893" transform="rotate(-0 699 24.96893)">2014—2022 年  ·  共同 VRS 前沿  ·  每种口径 3,915 对</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 24.6px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="55.625016" transform="rotate(-0 21 55.625016)">主口径新增 73 对反转，另有 17 对恢复原序</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13.725px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="21" y="389.394117" transform="rotate(-0 21 389.394117)">等比假定排放与能耗成正比，清单用各省年排放。两者都以不计排放时的次序为基准。</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 15.9px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="89.009906" transform="rotate(-0 21 89.009906)">全社会能耗与属地排放</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="348" y="88.503141" transform="rotate(-0 348 88.503141)">单位为对</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 13.8px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="45" y="285.615234" transform="rotate(-0 45 285.615234)">0</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 13.8px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="45" y="224.815234" transform="rotate(-0 45 224.815234)">100</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 13.8px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="45" y="164.015234" transform="rotate(-0 45 164.015234)">200</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 17.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #ffffff" x="81" y="188.027289" transform="rotate(-0 81 188.027289)">190</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="81" y="303.128027" transform="rotate(-0 81 303.128027)">等比</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 17.175px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #9a400d" x="140.25" y="157.669615" transform="rotate(-0 140.25 157.669615)">−17</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="140.25" y="303.044531" transform="rotate(-0 140.25 303.044531)">抵消</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 17.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #ffffff" x="199.5" y="198.363289" transform="rotate(-0 199.5 198.363289)">173</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="199.5" y="303.100195" transform="rotate(-0 199.5 303.100195)">共有</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 17.175px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #00605d" x="258.75" y="123.621615" transform="rotate(-0 258.75 123.621615)">+73</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="258.75" y="303.044531" transform="rotate(-0 258.75 303.044531)">新增</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 17.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #ffffff" x="318" y="153.979289" transform="rotate(-0 318 153.979289)">246</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="318" y="303.100195" transform="rotate(-0 318 303.100195)">清单</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 14.4px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="21" y="343.45725" transform="rotate(-0 21 343.45725)">互换次序</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 19.8px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="195" y="342.897984" transform="rotate(-0 195 342.897984)">17 + 73 = 90</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 17.175px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #00605d" x="348" y="342.309615" transform="rotate(-0 348 342.309615)">2.30%</text>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 15.9px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="369" y="88.978852" transform="rotate(-0 369 88.978852)">燃烧能耗与燃烧排放</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="696" y="88.503141" transform="rotate(-0 696 88.503141)">单位为对</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 13.8px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="393" y="285.615234" transform="rotate(-0 393 285.615234)">0</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 13.8px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="393" y="224.815234" transform="rotate(-0 393 224.815234)">100</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 13.8px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="393" y="164.015234" transform="rotate(-0 393 164.015234)">200</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 700; font-size: 17.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #ffffff" x="429" y="176.475289" transform="rotate(-0 429 176.475289)">209</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="429" y="303.128027" transform="rotate(-0 429 303.128027)">等比</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 17.175px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #9a400d" x="488.25" y="146.117615" transform="rotate(-0 488.25 146.117615)">−7</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="488.25" y="303.044531" transform="rotate(-0 488.25 303.044531)">抵消</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 17.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #ffffff" x="547.5" y="180.731289" transform="rotate(-0 547.5 180.731289)">202</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="547.5" y="303.100195" transform="rotate(-0 547.5 303.100195)">共有</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 17.175px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #00605d" x="606.75" y="146.725615" transform="rotate(-0 606.75 146.725615)">+6</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="606.75" y="303.044531" transform="rotate(-0 606.75 303.044531)">新增</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 17.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #ffffff" x="666" y="177.083289" transform="rotate(-0 666 177.083289)">208</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 14.25px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="666" y="303.100195" transform="rotate(-0 666 303.100195)">清单</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 14.4px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="369" y="343.45725" transform="rotate(-0 369 343.45725)">互换次序</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 19.8px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="543" y="342.897984" transform="rotate(-0 543 342.897984)">7 + 6 = 13</text>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 17.175px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #00605d" x="696" y="342.309615" transform="rotate(-0 696 342.309615)">0.33%</text>
+   </g>
+  </g>
+ </g>
+</svg>

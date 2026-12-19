@@ -1,0 +1,659 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<svg xml:space="preserve" role="img" xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="405pt" viewBox="0 0 720 405" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>九种数据处理规则下年度名次绝对变动的分布</title>
+ <desc>九种替换中，恢复旧 GDP 基准额使 215 个省年的名次变化，最大变动 12 位。仅恢复旧增长指数时有 57 次变化，最大 3 位。</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>九种数据处理规则下年度名次绝对变动的分布</dc:title>
+    <dc:description>九种替换中，恢复旧 GDP 基准额使 215 个省年的名次变化，最大变动 12 位。仅恢复旧增长指数时有 57 次变化，最大 3 位。</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>CE30</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 405
+L 720 405
+L 720 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 193.5 123.9
+L 193.5 358.62
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 252 123.9
+L 252 358.62
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 310.5 123.9
+L 310.5 358.62
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.9"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 369 123.9
+L 369 358.62
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.9"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 0 0
+L 720 0
+L 720 3.15
+L 0 3.15
+z
+" style="fill: #14283f"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 0 0
+L 221.538462 0
+L 221.538462 3.15
+L 0 3.15
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 193.5 129.1128
+L 231.2 129.1128
+L 231.2 147.4872
+L 193.5 147.4872
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 231.2 129.1128
+L 305.3 129.1128
+L 305.3 147.4872
+L 231.2 147.4872
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 305.3 129.1128
+L 333.25 129.1128
+L 333.25 147.4872
+L 305.3 147.4872
+z
+" style="fill: #d97530"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 333.25 129.1128
+L 369 129.1128
+L 369 147.4872
+L 333.25 147.4872
+z
+" style="fill: #e6edf2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 193.5 155.1768
+L 250.05 155.1768
+L 250.05 173.5512
+L 193.5 173.5512
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 250.05 155.1768
+L 316.35 155.1768
+L 316.35 173.5512
+L 250.05 173.5512
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 316.35 155.1768
+L 326.1 155.1768
+L 326.1 173.5512
+L 316.35 173.5512
+z
+" style="fill: #d97530"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 326.1 155.1768
+L 369 155.1768
+L 369 173.5512
+L 326.1 173.5512
+z
+" style="fill: #e6edf2"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 193.5 181.2408
+L 256.55 181.2408
+L 256.55 199.6152
+L 193.5 199.6152
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 256.55 181.2408
+L 278 181.2408
+L 278 199.6152
+L 256.55 199.6152
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 278 181.2408
+L 369 181.2408
+L 369 199.6152
+L 278 199.6152
+z
+" style="fill: #e6edf2"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 193.5 207.3048
+L 225.35 207.3048
+L 225.35 225.6792
+L 193.5 225.6792
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 225.35 207.3048
+L 230.55 207.3048
+L 230.55 225.6792
+L 225.35 225.6792
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 230.55 207.3048
+L 369 207.3048
+L 369 225.6792
+L 230.55 225.6792
+z
+" style="fill: #e6edf2"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 193.5 233.3688
+L 206.5 233.3688
+L 206.5 251.7432
+L 193.5 251.7432
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 206.5 233.3688
+L 207.15 233.3688
+L 207.15 251.7432
+L 206.5 251.7432
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 207.15 233.3688
+L 369 233.3688
+L 369 251.7432
+L 207.15 251.7432
+z
+" style="fill: #e6edf2"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 193.5 259.4328
+L 200 259.4328
+L 200 277.8072
+L 193.5 277.8072
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 200 259.4328
+L 201.3 259.4328
+L 201.3 277.8072
+L 200 277.8072
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 201.3 259.4328
+L 369 259.4328
+L 369 277.8072
+L 201.3 277.8072
+z
+" style="fill: #e6edf2"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 193.5 285.4968
+L 200 285.4968
+L 200 303.8712
+L 193.5 303.8712
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 200 285.4968
+L 369 285.4968
+L 369 303.8712
+L 200 303.8712
+z
+" style="fill: #e6edf2"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 193.5 311.5608
+L 369 311.5608
+L 369 329.9352
+L 193.5 329.9352
+z
+" style="fill: #e6edf2"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 193.5 337.6248
+L 369 337.6248
+L 369 355.9992
+L 193.5 355.9992
+z
+" style="fill: #e6edf2"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 48 13.5
+L 48 27
+" style="fill: none; stroke: #a0b6c3; stroke-width: 1.125"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 21 369.9
+L 699 369.9
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.975"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 231.2 129.1128
+L 231.2 147.4872
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 305.3 129.1128
+L 305.3 147.4872
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 333.25 129.1128
+L 333.25 147.4872
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 250.05 155.1768
+L 250.05 173.5512
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 316.35 155.1768
+L 316.35 173.5512
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 326.1 155.1768
+L 326.1 173.5512
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 256.55 181.2408
+L 256.55 199.6152
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 278 181.2408
+L 278 199.6152
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 225.35 207.3048
+L 225.35 225.6792
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 230.55 207.3048
+L 230.55 225.6792
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 207.15 233.3688
+L 207.15 251.7432
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 201.3 259.4328
+L 201.3 277.8072
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 200 285.4968
+L 200 303.8712
+" style="fill: none; stroke: #ffffff; stroke-width: 0.72"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 21 123.9
+L 699 123.9
+" style="fill: none; stroke: #a0b6c3; stroke-width: 0.975"/>
+   </g>
+   <g id="line2d_21">
+    <path d="M 529.5 102.3
+L 529.5 360.06
+" style="fill: none; stroke: #ccdae2; stroke-width: 0.84"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 19.725 77.805
+L 31.275 77.805
+L 31.275 89.355
+L 19.725 89.355
+z
+" style="fill: #0c827b"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 132.225 77.805
+L 143.775 77.805
+L 143.775 89.355
+L 132.225 89.355
+z
+" style="fill: #155683"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 252.225 77.805
+L 263.775 77.805
+L 263.775 89.355
+L 252.225 89.355
+z
+" style="fill: #d97530"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 376.725 77.805
+L 388.275 77.805
+L 388.275 89.355
+L 376.725 89.355
+z
+" style="fill: #e6edf2; stroke: #a0b6c3; stroke-width: 0.975; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 17.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #00605d" x="21" y="24.832805" transform="rotate(-0 21 24.832805)">04</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="60" y="24.51068" transform="rotate(-0 60 24.51068)">处理规则变化与年度名次移动</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="699" y="24.51068" transform="rotate(-0 699 24.51068)">2014—2022 年  ·  每项对照 270 个省年</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 24.6px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="55.625016" transform="rotate(-0 21 55.625016)">换回旧 GDP 基准额，215 个省年的名次改变</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 13.725px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="21" y="389.367311" transform="rotate(-0 21 389.367311)">逐项替换后重建共同前沿。位差取绝对值，均值包含名次不变的省年。各行不可相加。</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 14.325px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="37.5" y="87.034787" transform="rotate(-0 37.5 87.034787)">1 位</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 14.325px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="150" y="87.034787" transform="rotate(-0 150 87.034787)">2—4 位</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 14.325px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="270" y="87.034787" transform="rotate(-0 270 87.034787)">至少 5 位</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 14.325px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="394.5" y="87.146701" transform="rotate(-0 394.5 87.146701)">名次不变</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 13.725px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="699" y="87.024117" transform="rotate(-0 699 87.024117)">浅色段内标出名次不变数</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 14.55px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #425b70" x="21" y="117.471141" transform="rotate(-0 21 117.471141)">每次改变的条件</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 13.65px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="193.5" y="117.099199" transform="rotate(-0 193.5 117.099199)">0</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 13.65px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="252" y="117.099199" transform="rotate(-0 252 117.099199)">90</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 13.65px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="310.5" y="117.099199" transform="rotate(-0 310.5 117.099199)">180</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 13.65px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #425b70" x="369" y="117.099199" transform="rotate(-0 369 117.099199)">270</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 13.575px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="411" y="117.093908" transform="rotate(-0 411 117.093908)">1 位</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 13.575px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="465" y="117.093908" transform="rotate(-0 465 117.093908)">2—4 位</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 13.575px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="516" y="117.093908" transform="rotate(-0 516 117.093908)">≥5 位</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 13.575px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="571.5" y="117.199963" transform="rotate(-0 571.5 117.199963)">变动数</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 13.575px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="634.5" y="117.146936" transform="rotate(-0 634.5 117.146936)">均值／位</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 13.575px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="699" y="117.173449" transform="rotate(-0 699 117.173449)">最大／位</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 14.025px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #155683" x="21" y="141.792006" transform="rotate(-0 21 141.792006)">采用旧 GDP 基准额</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="351.125" y="141.460383" transform="rotate(-0 351.125 141.460383)">55</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="411" y="141.831445" transform="rotate(-0 411 141.831445)">58</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="465" y="141.831445" transform="rotate(-0 465 141.831445)">114</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="516" y="141.831445" transform="rotate(-0 516 141.831445)">43</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 15.825px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #155683" x="571.5" y="141.847025" transform="rotate(-0 571.5 141.847025)">215</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 14.625px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="634.5" y="141.813428" transform="rotate(-0 634.5 141.813428)">2.407</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 14.925px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="141.885498" transform="rotate(-0 699 141.885498)">12</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 14.025px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="167.883398" transform="rotate(-0 21 167.883398)">采用现价 GDP</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="347.55" y="167.524383" transform="rotate(-0 347.55 167.524383)">66</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="411" y="167.895445" transform="rotate(-0 411 167.895445)">87</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="465" y="167.895445" transform="rotate(-0 465 167.895445)">102</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="516" y="167.895445" transform="rotate(-0 516 167.895445)">15</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 15.825px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #155683" x="571.5" y="167.911025" transform="rotate(-0 571.5 167.911025)">204</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 14.625px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="634.5" y="167.877428" transform="rotate(-0 634.5 167.877428)">1.652</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 14.925px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="167.949498" transform="rotate(-0 699 167.949498)">8</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 14.025px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="193.920006" transform="rotate(-0 21 193.920006)">能耗与排放改用燃烧口径</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="323.5" y="193.588383" transform="rotate(-0 323.5 193.588383)">140</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="411" y="193.959445" transform="rotate(-0 411 193.959445)">97</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="465" y="193.959445" transform="rotate(-0 465 193.959445)">33</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="516" y="193.959445" transform="rotate(-0 516 193.959445)">0</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 15.825px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #155683" x="571.5" y="193.975025" transform="rotate(-0 571.5 193.975025)">130</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 14.625px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="634.5" y="193.941428" transform="rotate(-0 634.5 193.941428)">0.637</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 14.925px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="194.013498" transform="rotate(-0 699 194.013498)">4</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 14.025px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="219.984006" transform="rotate(-0 21 219.984006)">采用旧 GDP 增长指数</text>
+   </g>
+   <g id="text_47">
+    <text style="font-weight: 700; font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="299.775" y="219.652383" transform="rotate(-0 299.775 219.652383)">213</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="411" y="220.023445" transform="rotate(-0 411 220.023445)">49</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="465" y="220.023445" transform="rotate(-0 465 220.023445)">8</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="516" y="220.023445" transform="rotate(-0 516 220.023445)">0</text>
+   </g>
+   <g id="text_51">
+    <text style="font-weight: 700; font-size: 15.825px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #155683" x="571.5" y="220.039025" transform="rotate(-0 571.5 220.039025)">57</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 14.625px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="634.5" y="220.005428" transform="rotate(-0 634.5 220.005428)">0.244</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 14.925px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="220.077498" transform="rotate(-0 699 220.077498)">3</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 14.025px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="246.020613" transform="rotate(-0 21 246.020613)">仅用省投资增速补缺</text>
+   </g>
+   <g id="text_55">
+    <text style="font-weight: 700; font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="288.075" y="245.716383" transform="rotate(-0 288.075 245.716383)">249</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="411" y="246.087445" transform="rotate(-0 411 246.087445)">20</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="465" y="246.087445" transform="rotate(-0 465 246.087445)">1</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="516" y="246.087445" transform="rotate(-0 516 246.087445)">0</text>
+   </g>
+   <g id="text_59">
+    <text style="font-weight: 700; font-size: 15.825px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #155683" x="571.5" y="246.103025" transform="rotate(-0 571.5 246.103025)">21</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 14.625px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="634.5" y="246.069428" transform="rotate(-0 634.5 246.069428)">0.081</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 14.925px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="246.141498" transform="rotate(-0 699 246.141498)">2</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 14.025px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="272.139398" transform="rotate(-0 21 272.139398)">采用年平均人口</text>
+   </g>
+   <g id="text_63">
+    <text style="font-weight: 700; font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="285.15" y="271.780383" transform="rotate(-0 285.15 271.780383)">258</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="411" y="272.151445" transform="rotate(-0 411 272.151445)">10</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="465" y="272.151445" transform="rotate(-0 465 272.151445)">2</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="516" y="272.151445" transform="rotate(-0 516 272.151445)">0</text>
+   </g>
+   <g id="text_67">
+    <text style="font-weight: 700; font-size: 15.825px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #155683" x="571.5" y="272.167025" transform="rotate(-0 571.5 272.167025)">12</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 14.625px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="634.5" y="272.133428" transform="rotate(-0 634.5 272.133428)">0.052</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 14.925px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="272.205498" transform="rotate(-0 699 272.205498)">2</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 14.025px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="298.203398" transform="rotate(-0 21 298.203398)">跨版本衔接能耗</text>
+   </g>
+   <g id="text_71">
+    <text style="font-weight: 700; font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="284.5" y="297.844383" transform="rotate(-0 284.5 297.844383)">260</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="411" y="298.215445" transform="rotate(-0 411 298.215445)">10</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="465" y="298.215445" transform="rotate(-0 465 298.215445)">0</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="516" y="298.215445" transform="rotate(-0 516 298.215445)">0</text>
+   </g>
+   <g id="text_75">
+    <text style="font-weight: 700; font-size: 15.825px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #155683" x="571.5" y="298.231025" transform="rotate(-0 571.5 298.231025)">10</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 14.625px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="634.5" y="298.197428" transform="rotate(-0 634.5 298.197428)">0.037</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 14.925px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="298.269498" transform="rotate(-0 699 298.269498)">1</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 14.025px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="324.212613" transform="rotate(-0 21 324.212613)">仅用省 CPI 平减投资</text>
+   </g>
+   <g id="text_79">
+    <text style="font-weight: 700; font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="281.25" y="323.908383" transform="rotate(-0 281.25 323.908383)">270</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="411" y="324.279445" transform="rotate(-0 411 324.279445)">0</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="465" y="324.279445" transform="rotate(-0 465 324.279445)">0</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="516" y="324.279445" transform="rotate(-0 516 324.279445)">0</text>
+   </g>
+   <g id="text_83">
+    <text style="font-weight: 700; font-size: 15.825px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="571.5" y="324.295025" transform="rotate(-0 571.5 324.295025)">0</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 14.625px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="634.5" y="324.261428" transform="rotate(-0 634.5 324.261428)">0.000</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 14.925px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="324.333498" transform="rotate(-0 699 324.333498)">0</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 14.025px; font-family: 'Times New Roman', 'SimSun'; text-anchor: start; fill: #14283f" x="21" y="350.276613" transform="rotate(-0 21 350.276613)">恢复清单原过程排放</text>
+   </g>
+   <g id="text_87">
+    <text style="font-weight: 700; font-size: 14.1px; font-family: 'Times New Roman', 'SimSun'; text-anchor: middle; fill: #14283f" x="281.25" y="349.972383" transform="rotate(-0 281.25 349.972383)">270</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="411" y="350.343445" transform="rotate(-0 411 350.343445)">0</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="465" y="350.343445" transform="rotate(-0 465 350.343445)">0</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 14.7px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="516" y="350.343445" transform="rotate(-0 516 350.343445)">0</text>
+   </g>
+   <g id="text_91">
+    <text style="font-weight: 700; font-size: 15.825px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #425b70" x="571.5" y="350.359025" transform="rotate(-0 571.5 350.359025)">0</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 14.625px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="634.5" y="350.325428" transform="rotate(-0 634.5 350.325428)">0.000</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 14.925px; font-family: 'Times New Roman', 'SimSun'; text-anchor: end; fill: #14283f" x="699" y="350.397498" transform="rotate(-0 699 350.397498)">0</text>
+   </g>
+  </g>
+ </g>
+</svg>

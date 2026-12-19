@@ -1,0 +1,8 @@
+# 只有重新读取原件或汇总网格时用到
+-r requirements.txt
+shapely==2.2.0
+h5py==3.16.0
+openpyxl==3.1.5
+beautifulsoup4==4.15.0
+python-docx==1.2.0
+PyMuPDF>=1.25

@@ -1,0 +1,1017 @@
+﻿province,year,j,公众号格,公众号实物量,sheet,清单格,清单实物量,部门和,部门缺失,部门正数,部门负数,折标万吨,非零部门及实物量,ceads_field,公众号列,chinese_name,input_unit,判定,口径提示
+上海,2003,8,K12,0.0,Shanghai2003,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2004,8,K42,0.0,Shanghai2004,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2005,8,K72,0.0,Shanghai2005,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2006,2,E102,0.0,Shanghai2006,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2006,8,K102,0.0,Shanghai2006,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2006,19,V102,0.0,Shanghai2006,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+上海,2007,2,E132,0.0,Shanghai2007,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2007,8,K132,0.0,Shanghai2007,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2007,19,V132,0.0,Shanghai2007,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+上海,2008,2,E162,0.0,Shanghai2008,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2008,19,V162,0.0,Shanghai2008,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+上海,2009,2,E192,0.0,Shanghai2009,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2015,2,E372,0.0,Shanghai2015,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2016,1,D402,0.0,Shanghai2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2016,2,E402,0.0,Shanghai2016,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2016,6,I402,0.0,Shanghai2016,H3,147.48000000000002,147.48000000000002,0,16,0,263.39928000000003,Tobacco Processing=2.5998077 | Garments and Other Fiber Products=0.47269231 | Furniture Manufacturing=0.23634615 | Printing and Record Medium Reproduction=0.47269231 | Raw Chemical Materials and Chemical Products=1.6544231 | Nonmetal Mineral Products=0.23634615 | Smelting and Pressing of Ferrous Metals=7.0903846 | Smelting and Pressing of Nonferrous Metals=5.4359615 | Metal Products=1.4180769 | Ordinary Machinery=80.830385 | Equipment for Special Purpose=0.47269231 | Transportation Equipment=11.344615 | Electric Equipment and Machinery=0.70903846 | Electronic and Telecommunications Equipment=0.23634615 | Other Manufacturing Industry=0.23634615 | Gas Production and Supply=34.033846,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+上海,2017,1,D432,0.0,Shanghai2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2017,2,E432,0.0,Shanghai2017,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2017,3,F432,0.0,Shanghai2017,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+上海,2017,6,I432,0.0,Shanghai2017,H3,140.94000000000003,140.94000000000003,0,16,0,251.71884000000006,Tobacco Processing=2.4845192 | Garments and Other Fiber Products=0.45173077 | Furniture Manufacturing=0.22586538 | Printing and Record Medium Reproduction=0.45173077 | Raw Chemical Materials and Chemical Products=1.5810577 | Nonmetal Mineral Products=0.22586538 | Smelting and Pressing of Ferrous Metals=6.7759615 | Smelting and Pressing of Nonferrous Metals=5.1949038 | Metal Products=1.3551923 | Ordinary Machinery=77.245962 | Equipment for Special Purpose=0.45173077 | Transportation Equipment=10.841538 | Electric Equipment and Machinery=0.67759615 | Electronic and Telecommunications Equipment=0.22586538 | Other Manufacturing Industry=0.22586538 | Gas Production and Supply=32.524615,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+上海,2018,1,D462,0.0,Shanghai2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2018,2,E462,0.0,Shanghai2018,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2018,3,F462,0.0,Shanghai2018,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+上海,2018,6,I462,0.0,Shanghai2018,H3,139.6,139.6,0,16,0,249.32559999999998,Tobacco Processing=2.4608974 | Garments and Other Fiber Products=0.4474359 | Furniture Manufacturing=0.22371795 | Printing and Record Medium Reproduction=0.4474359 | Raw Chemical Materials and Chemical Products=1.5660256 | Nonmetal Mineral Products=0.22371795 | Smelting and Pressing of Ferrous Metals=6.7115385 | Smelting and Pressing of Nonferrous Metals=5.1455128 | Metal Products=1.3423077 | Ordinary Machinery=76.511538 | Equipment for Special Purpose=0.4474359 | Transportation Equipment=10.738462 | Electric Equipment and Machinery=0.67115385 | Electronic and Telecommunications Equipment=0.22371795 | Other Manufacturing Industry=0.22371795 | Gas Production and Supply=32.215385,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+上海,2019,1,D492,0.0,Shanghai2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2019,2,E492,0.0,Shanghai2019,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2019,3,F492,0.0,Shanghai2019,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+上海,2019,6,I492,0.0,Shanghai2019,H3,140.53000000000003,140.53000000000003,0,16,0,250.98658000000006,Tobacco Processing=2.4772917 | Garments and Other Fiber Products=0.45041667 | Furniture Manufacturing=0.22520833 | Printing and Record Medium Reproduction=0.45041667 | Raw Chemical Materials and Chemical Products=1.5764583 | Nonmetal Mineral Products=0.22520833 | Smelting and Pressing of Ferrous Metals=6.75625 | Smelting and Pressing of Nonferrous Metals=5.1797917 | Metal Products=1.35125 | Ordinary Machinery=77.02125 | Equipment for Special Purpose=0.45041667 | Transportation Equipment=10.81 | Electric Equipment and Machinery=0.675625 | Electronic and Telecommunications Equipment=0.22520833 | Other Manufacturing Industry=0.22520833 | Gas Production and Supply=32.43,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+上海,2020,1,D522,0.0,Shanghai2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2020,2,E522,0.0,Shanghai2020,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2020,3,F522,0.0,Shanghai2020,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+上海,2021,1,D552,0.0,Shanghai2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2021,2,E552,0.0,Shanghai2021,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2021,3,F552,0.0,Shanghai2021,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+上海,2021,6,I552,0.0,Shanghai2021,H3,137.51,137.51000000000002,0,16,0,245.59286,Tobacco Processing=2.4240545 | Garments and Other Fiber Products=0.44073718 | Furniture Manufacturing=0.22036859 | Printing and Record Medium Reproduction=0.44073718 | Raw Chemical Materials and Chemical Products=1.5425801 | Nonmetal Mineral Products=0.22036859 | Smelting and Pressing of Ferrous Metals=6.6110577 | Smelting and Pressing of Nonferrous Metals=5.0684776 | Metal Products=1.3222115 | Ordinary Machinery=75.366058 | Equipment for Special Purpose=0.44073718 | Transportation Equipment=10.577692 | Electric Equipment and Machinery=0.66110577 | Electronic and Telecommunications Equipment=0.22036859 | Other Manufacturing Industry=0.22036859 | Gas Production and Supply=31.733077,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+上海,2022,1,D582,0.0,Shanghai2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2022,2,E582,0.0,Shanghai2022,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+上海,2022,3,F582,0.0,Shanghai2022,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+上海,2022,6,I582,0.0,Shanghai2022,H3,138.99,138.99,0,16,0,248.23614000000003,Tobacco Processing=2.4501442 | Garments and Other Fiber Products=0.44548077 | Furniture Manufacturing=0.22274038 | Printing and Record Medium Reproduction=0.44548077 | Raw Chemical Materials and Chemical Products=1.5591827 | Nonmetal Mineral Products=0.22274038 | Smelting and Pressing of Ferrous Metals=6.6822115 | Smelting and Pressing of Nonferrous Metals=5.1230288 | Metal Products=1.3364423 | Ordinary Machinery=76.177212 | Equipment for Special Purpose=0.44548077 | Transportation Equipment=10.691538 | Electric Equipment and Machinery=0.66822115 | Electronic and Telecommunications Equipment=0.22274038 | Other Manufacturing Industry=0.22274038 | Gas Production and Supply=32.074615,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+云南,2003,8,K28,0.0,Yunnan2003,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2003,14,Q28,0.0,Yunnan2003,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2003,17,T28,0.0,Yunnan2003,S3,0.0,0.0,0,0,0,0.0,,Heat,热力,热力,10^10 kJ,两表及47部门均记零,同名仍需考虑版本
+云南,2004,8,K58,0.0,Yunnan2004,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2004,13,P58,0.0,Yunnan2004,O3,0.0,0.0,0,0,0,0.0,,LPG,液化石油气,液化石油气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2004,14,Q58,0.0,Yunnan2004,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2004,15,R58,0.0,Yunnan2004,Q3,0.0,0.0,0,0,0,0.0,,Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+云南,2005,14,Q88,0.0,Yunnan2005,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2006,14,Q118,0.0,Yunnan2006,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2007,14,Q148,0.0,Yunnan2007,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2008,14,Q178,0.0,Yunnan2008,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2009,14,Q208,0.0,Yunnan2009,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2010,14,Q238,0.0,Yunnan2010,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2011,14,Q268,0.0,Yunnan2011,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2012,14,Q298,0.0,Yunnan2012,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2013,14,Q328,0.0,Yunnan2013,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2014,14,Q358,0.0,Yunnan2014,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2015,14,Q388,0.0,Yunnan2015,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2016,1,D418,0.0,Yunnan2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2016,14,Q418,0.0,Yunnan2016,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2017,1,D448,0.0,Yunnan2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2018,1,D478,0.0,Yunnan2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2019,1,D508,0.0,Yunnan2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2019,6,I508,0.0,Yunnan2019,H3,220.75,220.75,0,2,0,394.2595,Raw Chemical Materials and Chemical Products=19.675702 | Smelting and Pressing of Ferrous Metals=201.0743,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+云南,2020,1,D538,0.0,Yunnan2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2021,1,D568,0.0,Yunnan2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+云南,2021,6,I568,0.0,Yunnan2021,H3,208.42999999999998,208.42999999999998,0,2,0,372.25597999999997,Raw Chemical Materials and Chemical Products=18.577606 | Smelting and Pressing of Ferrous Metals=189.85239,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+云南,2022,1,D598,0.0,Yunnan2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+内蒙古,2012,14,Q278,0.0,InnerMongolia2012,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+内蒙古,2013,14,Q308,0.0,InnerMongolia2013,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+内蒙古,2014,14,Q338,0.0,InnerMongolia2014,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+内蒙古,2016,1,D398,0.0,InnerMongolia2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+内蒙古,2017,1,D428,0.0,InnerMongolia2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+内蒙古,2018,1,D458,0.0,InnerMongolia2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+内蒙古,2020,14,Q518,0.0,InnerMongolia2020,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+内蒙古,2021,14,Q548,0.0,InnerMongolia2021,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2003,8,K4,0.0,Beijing2003,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2004,8,K34,0.0,Beijing2004,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2005,8,K64,0.0,Beijing2005,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2006,8,K94,0.0,Beijing2006,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2007,8,K124,0.0,Beijing2007,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2008,8,K154,0.0,Beijing2008,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2009,7,J184,0.0,Beijing2009,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2009,8,K184,0.0,Beijing2009,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2010,7,J214,0.0,Beijing2010,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2010,8,K214,0.0,Beijing2010,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2011,2,E244,0.0,Beijing2011,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2011,7,J244,0.0,Beijing2011,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2011,8,K244,0.0,Beijing2011,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2012,2,E274,0.0,Beijing2012,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2012,7,J274,0.0,Beijing2012,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2012,8,K274,0.0,Beijing2012,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2013,1,D304,0.0,Beijing2013,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2013,2,E304,0.0,Beijing2013,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2013,5,H304,0.0,Beijing2013,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+北京,2013,6,I304,0.0,Beijing2013,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+北京,2013,7,J304,0.0,Beijing2013,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2013,8,K304,0.0,Beijing2013,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2014,5,H334,0.0,Beijing2014,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+北京,2014,6,I334,0.0,Beijing2014,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+北京,2014,7,J334,0.0,Beijing2014,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2014,8,K334,0.0,Beijing2014,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2015,5,H364,0.0,Beijing2015,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+北京,2015,6,I364,0.0,Beijing2015,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+北京,2015,7,J364,0.0,Beijing2015,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2015,8,K364,0.0,Beijing2015,J3,19.09,19.09,0,1,0,27.271974,Petroleum Processing and Coking=19.09,Crude_Oil,原油,原油,10^4 ton,零与正值冲突,同名仍需考虑版本
+北京,2016,5,H394,0.0,Beijing2016,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+北京,2016,6,I394,0.0,Beijing2016,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+北京,2016,7,J394,0.0,Beijing2016,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2016,8,K394,0.0,Beijing2016,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2017,1,D424,0.0,Beijing2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2017,2,E424,0.0,Beijing2017,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2017,5,H424,0.0,Beijing2017,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+北京,2017,6,I424,0.0,Beijing2017,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+北京,2017,7,J424,0.0,Beijing2017,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2017,8,K424,0.0,Beijing2017,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2018,1,D454,0.0,Beijing2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2018,2,E454,0.0,Beijing2018,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2018,5,H454,0.0,Beijing2018,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+北京,2018,6,I454,0.0,Beijing2018,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+北京,2018,7,J454,0.0,Beijing2018,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2018,8,K454,0.0,Beijing2018,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2019,1,D484,0.0,Beijing2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2019,2,E484,0.0,Beijing2019,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2019,4,G484,0.0,Beijing2019,F3,0.0,0.0,0,0,0,0.0,,Coke,焦炭,焦炭,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2019,5,H484,0.0,Beijing2019,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+北京,2019,6,I484,0.0,Beijing2019,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+北京,2019,7,J484,0.0,Beijing2019,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2019,8,K484,0.0,Beijing2019,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2020,1,D514,0.0,Beijing2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2020,2,E514,0.0,Beijing2020,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2020,5,H514,0.0,Beijing2020,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+北京,2020,6,I514,0.0,Beijing2020,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+北京,2020,7,J514,0.0,Beijing2020,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2021,1,D544,0.0,Beijing2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2021,2,E544,0.0,Beijing2021,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2021,5,H544,0.0,Beijing2021,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+北京,2021,6,I544,0.0,Beijing2021,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+北京,2021,7,J544,0.0,Beijing2021,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2021,8,K544,0.0,Beijing2021,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2022,1,D574,0.0,Beijing2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2022,2,E574,0.0,Beijing2022,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2022,4,G574,0.0,Beijing2022,F3,0.0,0.0,0,0,0,0.0,,Coke,焦炭,焦炭,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2022,5,H574,0.0,Beijing2022,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+北京,2022,6,I574,0.0,Beijing2022,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+北京,2022,7,J574,0.0,Beijing2022,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+北京,2022,8,K574,0.0,Beijing2022,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+吉林,2003,6,I10,0.0,Jilin2003,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+吉林,2010,6,I220,0.0,Jilin2010,H3,73.36,73.36,0,4,0,131.02096,Food Production=0.012043999 | Petroleum Processing and Coking=0.71661796 | Nonmetal Mineral Products=25.135827 | Smelting and Pressing of Ferrous Metals=47.495511,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+吉林,2011,6,I250,0.0,Jilin2011,H3,104.86,104.86,0,4,0,187.27996,Food Production=0.017215564 | Petroleum Processing and Coking=1.0243261 | Nonmetal Mineral Products=35.928882 | Smelting and Pressing of Ferrous Metals=67.889576,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+吉林,2012,6,I280,0.0,Jilin2012,H3,115.7,115.7,0,5,0,206.64020000000002,"Food Production=0.018993597 | Petroleum Processing and Coking=1.130119 | Nonmetal Mineral Products=39.639637 | Smelting and Pressing of Ferrous Metals=74.90125 | Transport, Storage, Postal & Telecommunications Services=0.01",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+吉林,2013,6,I310,0.0,Jilin2013,H3,119.97999999999999,119.97999999999999,0,6,0,214.28428,"Food Production=0.019684781 | Petroleum Processing and Coking=1.1712445 | Nonmetal Mineral Products=41.082138 | Smelting and Pressing of Ferrous Metals=77.626933 | Transport, Storage, Postal & Telecommunications Services=0.01 | Wholesale, Retail Trade and Catering Service=0.07",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+吉林,2014,6,I340,0.0,Jilin2014,H3,127.64999999999999,127.64999999999999,0,6,0,227.9829,"Food Production=0.020944016 | Petroleum Processing and Coking=1.2461689 | Nonmetal Mineral Products=43.710161 | Smelting and Pressing of Ferrous Metals=82.592726 | Transport, Storage, Postal & Telecommunications Services=0.01 | Wholesale, Retail Trade and Catering Service=0.07",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+吉林,2015,6,I370,0.0,Jilin2015,H3,112.74000000000001,112.74000000000001,0,6,0,201.35364,"Food Production=0.018501067 | Petroleum Processing and Coking=1.1008135 | Nonmetal Mineral Products=38.611727 | Smelting and Pressing of Ferrous Metals=72.958958 | Transport, Storage, Postal & Telecommunications Services=0.01 | Wholesale, Retail Trade and Catering Service=0.04",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+吉林,2016,1,D400,0.0,Jilin2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+吉林,2016,6,I400,0.0,Jilin2016,H3,102.42999999999998,102.42999999999999,0,6,0,182.93997999999996,"Food Production=0.016811689 | Petroleum Processing and Coking=1.0002955 | Nonmetal Mineral Products=35.085996 | Smelting and Pressing of Ferrous Metals=66.296897 | Transport, Storage, Postal & Telecommunications Services=0.01 | Wholesale, Retail Trade and Catering Service=0.02",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+吉林,2017,6,I430,0.0,Jilin2017,H3,106.48999999999998,106.48999999999998,0,6,0,190.19113999999996,"Food Production=0.017478247 | Petroleum Processing and Coking=1.0399557 | Nonmetal Mineral Products=36.477101 | Smelting and Pressing of Ferrous Metals=68.925465 | Transport, Storage, Postal & Telecommunications Services=0.01 | Wholesale, Retail Trade and Catering Service=0.02",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+吉林,2018,1,D460,0.0,Jilin2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+吉林,2018,6,I460,0.0,Jilin2018,H3,176.70999999999998,176.70999999999998,0,4,0,315.60405999999995,Food Production=0.029011657 | Petroleum Processing and Coking=1.7261936 | Nonmetal Mineral Products=60.547327 | Smelting and Pressing of Ferrous Metals=114.40747,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+吉林,2019,1,D490,0.0,Jilin2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+吉林,2019,6,I490,0.0,Jilin2019,H3,183.80999999999997,183.80999999999997,0,8,0,328.28466,Ferrous Metals Mining and Dressing=4.3599183 | Food Production=0.0028074168 | Medical and Pharmaceutical Products=0.095452171 | Nonmetal Mineral Products=0.86468437 | Smelting and Pressing of Ferrous Metals=177.96215 | Smelting and Pressing of Nonferrous Metals=0.26389718 | Transportation Equipment=0.25266751 | Electric Equipment and Machinery=0.0084222504,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+吉林,2020,1,D520,0.0,Jilin2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+吉林,2020,6,I520,0.0,Jilin2020,H3,181.49999999999994,181.49999999999997,0,8,0,324.1589999999999,Ferrous Metals Mining and Dressing=4.3051258 | Food Production=0.0027721351 | Medical and Pharmaceutical Products=0.094252593 | Nonmetal Mineral Products=0.8538176 | Smelting and Pressing of Ferrous Metals=175.72564 | Smelting and Pressing of Nonferrous Metals=0.2605807 | Transportation Equipment=0.24949216 | Electric Equipment and Machinery=0.0083164052,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+吉林,2021,1,D550,0.0,Jilin2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+吉林,2021,6,I550,0.0,Jilin2021,H3,188.10999999999999,188.10999999999999,0,8,0,335.96446,Ferrous Metals Mining and Dressing=4.461913 | Food Production=0.0028730927 | Medical and Pharmaceutical Products=0.097685153 | Nonmetal Mineral Products=0.88491256 | Smelting and Pressing of Ferrous Metals=182.12535 | Smelting and Pressing of Nonferrous Metals=0.27007072 | Transportation Equipment=0.25857835 | Electric Equipment and Machinery=0.0086192782,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+吉林,2022,1,D580,0.0,Jilin2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+吉林,2022,6,I580,0.0,Jilin2022,H3,171.1,171.1,0,8,0,305.5846,Ferrous Metals Mining and Dressing=4.0584409 | Food Production=0.002613291 | Medical and Pharmaceutical Products=0.088851893 | Nonmetal Mineral Products=0.80489362 | Smelting and Pressing of Ferrous Metals=165.65651 | Smelting and Pressing of Nonferrous Metals=0.24564935 | Transportation Equipment=0.23519619 | Electric Equipment and Machinery=0.0078398729,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+四川,2003,3,F26,0.0,Sichuan2003,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2003,5,H26,0.0,Sichuan2003,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+四川,2003,6,I26,0.0,Sichuan2003,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2003,7,J26,0.0,Sichuan2003,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2003,14,Q26,0.0,Sichuan2003,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2003,19,V26,0.0,Sichuan2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+四川,2004,3,F56,0.0,Sichuan2004,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2004,5,H56,0.0,Sichuan2004,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+四川,2004,6,I56,0.0,Sichuan2004,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2004,7,J56,0.0,Sichuan2004,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2004,14,Q56,0.0,Sichuan2004,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2004,19,V56,0.0,Sichuan2004,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+四川,2005,3,F86,0.0,Sichuan2005,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2005,5,H86,0.0,Sichuan2005,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+四川,2005,6,I86,0.0,Sichuan2005,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2005,7,J86,0.0,Sichuan2005,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2005,14,Q86,0.0,Sichuan2005,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2005,19,V86,0.0,Sichuan2005,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+四川,2006,3,F116,0.0,Sichuan2006,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2006,5,H116,0.0,Sichuan2006,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+四川,2006,6,I116,0.0,Sichuan2006,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2006,7,J116,0.0,Sichuan2006,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2006,14,Q116,0.0,Sichuan2006,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2006,19,V116,0.0,Sichuan2006,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+四川,2007,3,F146,0.0,Sichuan2007,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2007,5,H146,0.0,Sichuan2007,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+四川,2007,6,I146,0.0,Sichuan2007,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2007,7,J146,0.0,Sichuan2007,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2007,14,Q146,0.0,Sichuan2007,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2007,19,V146,0.0,Sichuan2007,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+四川,2008,3,F176,0.0,Sichuan2008,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2008,5,H176,0.0,Sichuan2008,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+四川,2008,6,I176,0.0,Sichuan2008,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2008,7,J176,0.0,Sichuan2008,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2008,14,Q176,0.0,Sichuan2008,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2008,19,V176,0.0,Sichuan2008,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+四川,2009,5,H206,0.0,Sichuan2009,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+四川,2009,6,I206,0.0,Sichuan2009,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+四川,2009,7,J206,0.0,Sichuan2009,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2009,19,V206,0.0,Sichuan2009,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+四川,2015,6,I386,0.0,Sichuan2015,H3,201.35999999999996,201.35999999999999,0,8,0,359.62895999999995,"Coal Mining and Dressing=3.2759839 | Ferrous Metals Mining and Dressing=25.147918 | Nonferrous Metals Mining and Dressing=6.6351014 | Leather, Furs, Down and Related Products=0.028577179 | Nonmetal Mineral Products=69.063248 | Smelting and Pressing of Ferrous Metals=97.175399 | Metal Products=0.031175105 | Transportation Equipment=0.0025979254",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+四川,2016,6,I416,0.0,Sichuan2016,H3,220.40999999999997,220.40999999999997,0,8,0,393.65225999999996,"Coal Mining and Dressing=3.5859138 | Ferrous Metals Mining and Dressing=27.527078 | Nonferrous Metals Mining and Dressing=7.2628263 | Leather, Furs, Down and Related Products=0.031280771 | Nonmetal Mineral Products=75.597092 | Smelting and Pressing of Ferrous Metals=106.36884 | Metal Products=0.034124477 | Transportation Equipment=0.0028437065",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+四川,2016,8,K416,0.0,Sichuan2016,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2017,6,I446,0.0,Sichuan2017,H3,214.89,214.89,0,8,0,383.79354,"Coal Mining and Dressing=3.4961074 | Ferrous Metals Mining and Dressing=26.837684 | Nonferrous Metals Mining and Dressing=7.0809344 | Leather, Furs, Down and Related Products=0.030497368 | Nonmetal Mineral Products=73.703821 | Smelting and Pressing of Ferrous Metals=103.70491 | Metal Products=0.033269856 | Transportation Equipment=0.002772488",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+四川,2017,8,K446,0.0,Sichuan2017,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2018,1,D476,0.0,Sichuan2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2018,6,I476,0.0,Sichuan2018,H3,231.58,231.58,0,8,0,413.60188000000005,"Coal Mining and Dressing=3.7676418 | Ferrous Metals Mining and Dressing=28.922104 | Nonferrous Metals Mining and Dressing=7.6308938 | Leather, Furs, Down and Related Products=0.032866027 | Nonmetal Mineral Products=79.428223 | Smelting and Pressing of Ferrous Metals=111.75943 | Metal Products=0.035853847 | Transportation Equipment=0.0029878206",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+四川,2019,8,K506,0.0,Sichuan2019,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2020,1,D536,0.0,Sichuan2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2021,1,D566,0.0,Sichuan2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+四川,2021,8,K566,0.0,Sichuan2021,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2003,2,E5,0.0,Tianjin2003,D3,0.9099999999999999,0.9099999999999999,0,2,0,0.25998699999999997,"Transport, Storage, Postal & Telecommunications Services=0.69 | Wholesale, Retail Trade and Catering Service=0.22",Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,零与正值冲突,同名仍需考虑版本
+天津,2003,3,F5,0.0,Tianjin2003,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+天津,2003,6,I5,0.0,Tianjin2003,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+天津,2003,19,V5,0.0,Tianjin2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+天津,2004,2,E35,0.0,Tianjin2004,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2004,3,F35,0.0,Tianjin2004,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+天津,2004,6,I35,0.0,Tianjin2004,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+天津,2004,19,V35,0.0,Tianjin2004,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+天津,2005,2,E65,0.0,Tianjin2005,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2005,3,F65,0.0,Tianjin2005,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+天津,2006,2,E95,0.0,Tianjin2006,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2006,3,F95,0.0,Tianjin2006,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+天津,2007,2,E125,0.0,Tianjin2007,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2007,3,F125,0.0,Tianjin2007,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+天津,2008,2,E155,0.0,Tianjin2008,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2008,3,F155,0.0,Tianjin2008,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+天津,2009,2,E185,0.0,Tianjin2009,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2009,3,F185,0.0,Tianjin2009,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+天津,2010,6,I215,0.0,Tianjin2010,H3,88.33,88.32999999999998,0,5,0,157.75738,Food Production=0.014416853 | Raw Chemical Materials and Chemical Products=0.40985054 | Nonmetal Mineral Products=0.14828763 | Smelting and Pressing of Ferrous Metals=87.710075 | Electronic and Telecommunications Equipment=0.047369661,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+天津,2011,6,I245,0.0,Tianjin2011,H3,132.44,132.43999999999997,0,5,0,236.53784,Food Production=0.021616303 | Raw Chemical Materials and Chemical Products=0.61452061 | Nonmetal Mineral Products=0.22233912 | Smelting and Pressing of Ferrous Metals=131.5105 | Electronic and Telecommunications Equipment=0.071024995,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+天津,2012,6,I275,0.0,Tianjin2012,H3,120.13,120.13,0,5,0,214.55218,Food Production=0.019607116 | Raw Chemical Materials and Chemical Products=0.5574023 | Nonmetal Mineral Products=0.2016732 | Smelting and Pressing of Ferrous Metals=119.28689 | Electronic and Telecommunications Equipment=0.064423382,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+天津,2013,6,I305,0.0,Tianjin2013,H3,194.29,194.29,0,5,0,347.00194,Food Production=0.031711201 | Raw Chemical Materials and Chemical Products=0.90150415 | Nonmetal Mineral Products=0.32617236 | Smelting and Pressing of Ferrous Metals=192.92642 | Electronic and Telecommunications Equipment=0.10419395,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+天津,2014,6,I335,0.0,Tianjin2014,H3,192.28,192.28000000000003,0,5,0,343.41208,Food Production=0.031383137 | Raw Chemical Materials and Chemical Products=0.89217777 | Nonmetal Mineral Products=0.32279799 | Smelting and Pressing of Ferrous Metals=190.93053 | Electronic and Telecommunications Equipment=0.10311602,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+天津,2015,6,I365,0.0,Tianjin2015,H3,171.97,171.97,0,5,0,307.13842,Food Production=0.028068224 | Raw Chemical Materials and Chemical Products=0.79793952 | Nonmetal Mineral Products=0.28870173 | Smelting and Pressing of Ferrous Metals=170.76307 | Electronic and Telecommunications Equipment=0.092224165,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+天津,2016,1,D395,0.0,Tianjin2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2016,6,I395,0.0,Tianjin2016,H3,152.28,152.28,0,5,0,271.97208,Food Production=0.024854505 | Raw Chemical Materials and Chemical Products=0.70657806 | Nonmetal Mineral Products=0.25564633 | Smelting and Pressing of Ferrous Metals=151.21126 | Electronic and Telecommunications Equipment=0.081664801,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+天津,2017,1,D425,0.0,Tianjin2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2017,6,I425,0.0,Tianjin2017,H3,156.0,156.0,0,5,0,278.616,Food Production=0.025461668 | Raw Chemical Materials and Chemical Products=0.72383884 | Nonmetal Mineral Products=0.26189144 | Smelting and Pressing of Ferrous Metals=154.90515 | Electronic and Telecommunications Equipment=0.083659765,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+天津,2018,1,D455,0.0,Tianjin2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2018,6,I455,0.0,Tianjin2018,H3,199.06,199.06000000000003,0,5,0,355.52116,Food Production=0.032489741 | Raw Chemical Materials and Chemical Products=0.92363691 | Nonmetal Mineral Products=0.33418019 | Smelting and Pressing of Ferrous Metals=197.66294 | Electronic and Telecommunications Equipment=0.10675201,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+天津,2019,1,D485,0.0,Tianjin2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2019,6,I485,0.0,Tianjin2019,H3,238.11999999999992,238.11999999999992,0,5,0,425.28231999999986,Food Production=0.038864951 | Raw Chemical Materials and Chemical Products=1.104875 | Nonmetal Mineral Products=0.39975378 | Smelting and Pressing of Ferrous Metals=236.44881 | Electronic and Telecommunications Equipment=0.12769912,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+天津,2020,1,D515,0.0,Tianjin2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2020,3,F515,0.0,Tianjin2020,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+天津,2020,6,I515,0.0,Tianjin2020,H3,288.11,288.11000000000007,0,5,0,514.56446,Food Production=0.047024109 | Raw Chemical Materials and Chemical Products=1.3368283 | Nonmetal Mineral Products=0.48367655 | Smelting and Pressing of Ferrous Metals=286.08796 | Electronic and Telecommunications Equipment=0.15450779,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+天津,2021,1,D545,0.0,Tianjin2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2021,3,F545,0.0,Tianjin2021,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+天津,2021,6,I545,0.0,Tianjin2021,H3,221.7,221.7,0,5,0,395.95619999999997,Food Production=0.036184947 | Raw Chemical Materials and Chemical Products=1.0286863 | Nonmetal Mineral Products=0.37218802 | Smelting and Pressing of Ferrous Metals=220.14405 | Electronic and Telecommunications Equipment=0.1188934,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+天津,2022,1,D575,0.0,Tianjin2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+天津,2022,3,F575,0.0,Tianjin2022,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+天津,2022,6,I575,0.0,Tianjin2022,H3,218.5,218.50000000000003,0,5,0,390.241,Food Production=0.035662656 | Raw Chemical Materials and Chemical Products=1.0138384 | Nonmetal Mineral Products=0.36681589 | Smelting and Pressing of Ferrous Metals=216.96651 | Electronic and Telecommunications Equipment=0.1171773,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+宁夏,2003,3,F32,0.0,Ningxia2003,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+宁夏,2003,5,H32,0.0,Ningxia2003,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+宁夏,2003,6,I32,0.0,Ningxia2003,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+宁夏,2003,7,J32,0.0,Ningxia2003,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2003,10,M32,0.0,Ningxia2003,L3,0.0,0.0,0,0,0,0.0,,Kerosene,煤油,煤油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2003,19,V32,0.0,Ningxia2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2004,3,F62,0.0,Ningxia2004,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+宁夏,2004,6,I62,0.0,Ningxia2004,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+宁夏,2004,19,V62,0.0,Ningxia2004,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2005,6,I92,0.0,Ningxia2005,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+宁夏,2006,8,K122,0.0,Ningxia2006,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2007,8,K152,0.0,Ningxia2007,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2008,8,K182,0.0,Ningxia2008,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2009,8,K212,0.0,Ningxia2009,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2009,19,V212,0.0,Ningxia2009,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2010,6,I242,0.0,Ningxia2010,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+宁夏,2010,8,K242,0.0,Ningxia2010,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2010,19,V242,0.0,Ningxia2010,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2011,8,K272,0.0,Ningxia2011,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2011,19,V272,0.0,Ningxia2011,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2012,6,I302,0.0,Ningxia2012,H3,3.0257,3.0257,0,3,0,5.4039002,Petroleum Processing and Coking=0.20811856 | Raw Chemical Materials and Chemical Products=1.0591033 | Smelting and Pressing of Ferrous Metals=1.7584781,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+宁夏,2012,8,K302,0.0,Ningxia2012,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2012,19,V302,0.0,Ningxia2012,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2013,6,I332,0.0,Ningxia2013,H3,10.809999999999999,10.809999999999999,0,3,0,19.306659999999997,Petroleum Processing and Coking=0.57162688 | Raw Chemical Materials and Chemical Products=3.9726361 | Smelting and Pressing of Ferrous Metals=6.2657371,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+宁夏,2013,8,K332,0.0,Ningxia2013,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2013,19,V332,0.0,Ningxia2013,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2014,6,I362,0.0,Ningxia2014,H3,13.570984999999997,13.570984999999997,0,4,0,24.237779209999996,Ferrous Metals Mining and Dressing=0.21798112 | Petroleum Processing and Coking=0.71627347 | Raw Chemical Materials and Chemical Products=6.3052384 | Smelting and Pressing of Ferrous Metals=6.331492,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+宁夏,2014,8,K362,0.0,Ningxia2014,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2014,19,V362,0.0,Ningxia2014,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2015,6,I392,0.0,Ningxia2015,H3,14.21,14.21,0,4,0,25.379060000000003,Ferrous Metals Mining and Dressing=0.36192375 | Petroleum Processing and Coking=0.52006226 | Raw Chemical Materials and Chemical Products=5.4847657 | Smelting and Pressing of Ferrous Metals=7.8432483,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+宁夏,2015,8,K392,0.0,Ningxia2015,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2015,14,Q392,0.0,Ningxia2015,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2015,19,V392,0.0,Ningxia2015,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2016,1,D422,0.0,Ningxia2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2016,6,I422,0.0,Ningxia2016,H3,13.211517999999998,13.211517999999998,0,5,0,23.595771147999997,"Ferrous Metals Mining and Dressing=0.2127901 | Petroleum Processing and Coking=0.26622833 | Raw Chemical Materials and Chemical Products=3.4939454 | Smelting and Pressing of Ferrous Metals=8.5838768 | Electric Power, Steam and Hot Water Production and Supply=0.65467734",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+宁夏,2016,8,K422,0.0,Ningxia2016,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2016,19,V422,0.0,Ningxia2016,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2017,1,D452,0.0,Ningxia2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2017,8,K452,0.0,Ningxia2017,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2017,14,Q452,0.0,Ningxia2017,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2017,19,V452,0.0,Ningxia2017,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2018,1,D482,0.0,Ningxia2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2018,8,K482,0.0,Ningxia2018,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2018,14,Q482,0.0,Ningxia2018,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2018,19,V482,0.0,Ningxia2018,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2019,1,D512,0.0,Ningxia2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2019,8,K512,0.0,Ningxia2019,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2019,14,Q512,0.0,Ningxia2019,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2019,19,V512,0.0,Ningxia2019,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2020,1,D542,0.0,Ningxia2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2020,8,K542,0.0,Ningxia2020,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2020,14,Q542,0.0,Ningxia2020,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2020,19,V542,0.0,Ningxia2020,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2021,1,D572,0.0,Ningxia2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2021,14,Q572,0.0,Ningxia2021,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2021,19,V572,0.0,Ningxia2021,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+宁夏,2022,1,D602,0.0,Ningxia2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2022,14,Q602,0.0,Ningxia2022,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+宁夏,2022,19,V602,,Ningxia2022,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,公众号空白,同名仍需考虑版本
+安徽,2003,16,S15,0.0,Anhui2003,R3,0.0,0.0,0,0,0,0.0,,Natural_Gas,天然气,天然气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+安徽,2003,19,V15,0.0,Anhui2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+安徽,2004,8,K45,0.0,Anhui2004,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+安徽,2004,19,V45,0.0,Anhui2004,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+安徽,2005,19,V75,0.0,Anhui2005,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+安徽,2007,19,V135,0.0,Anhui2007,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+安徽,2008,3,F165,0.0,Anhui2008,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+安徽,2008,19,V165,0.0,Anhui2008,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+安徽,2009,3,F195,0.0,Anhui2009,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+安徽,2009,19,V195,0.0,Anhui2009,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+安徽,2016,1,D405,0.0,Anhui2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+安徽,2017,1,D435,0.0,Anhui2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+安徽,2018,1,D465,0.0,Anhui2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+安徽,2019,1,D495,0.0,Anhui2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+安徽,2020,1,D525,0.0,Anhui2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+安徽,2020,6,I525,0.0,Anhui2020,H3,279.70000000000005,279.7,0,10,0,499.5442000000001,Food Production=0.0014997849 | Petroleum Processing and Coking=1.354019 | Nonmetal Mineral Products=0.88888721 | Smelting and Pressing of Ferrous Metals=271.29704 | Smelting and Pressing of Nonferrous Metals=0.57044759 | Metal Products=4.0069179 | Ordinary Machinery=1.4351397 | Equipment for Special Purpose=0.036061004 | Transportation Equipment=0.096714069 | Scrap and waste=0.013277507,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+安徽,2021,1,D555,0.0,Anhui2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+安徽,2021,6,I555,0.0,Anhui2021,H3,280.26,280.26,0,9,0,500.54436,Food Production=0.0014996503 | Petroleum Processing and Coking=1.424732 | Nonmetal Mineral Products=1.0523689 | Smelting and Pressing of Ferrous Metals=271.76887 | Smelting and Pressing of Nonferrous Metals=0.49304216 | Metal Products=3.7247885 | Ordinary Machinery=1.701696 | Equipment for Special Purpose=0.057865077 | Transportation Equipment=0.035134664,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+安徽,2022,1,D585,0.0,Anhui2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山东,2003,19,V18,0.0,Shandong2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+山东,2004,19,V48,0.0,Shandong2004,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+山东,2007,6,I138,0.0,Shandong2007,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+山东,2008,6,I168,0.0,Shandong2008,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+山东,2010,6,I228,0.0,Shandong2010,H3,95.991011,95.991011,0,14,0,171.439945646,"Coal Mining and Dressing=0.36448861 | Beverage Production=0.012670519 | Textile Industry=0.00042235065 | Papermaking and Paper Products=0.0038011558 | Raw Chemical Materials and Chemical Products=3.9029424 | Nonmetal Mineral Products=11.836377 | Smelting and Pressing of Ferrous Metals=8.6345367 | Smelting and Pressing of Nonferrous Metals=70.494969 | Metal Products=0.0008447013 | Ordinary Machinery=0.03885626 | Transportation Equipment=0.3226759 | Electronic and Telecommunications Equipment=0.013515221 | Other Manufacturing Industry=0.00042235065 | Electric Power, Steam and Hot Water Production and Supply=0.36448861",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+山东,2016,1,D408,0.0,Shandong2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山东,2017,1,D438,0.0,Shandong2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山东,2017,19,V438,0.0,Shandong2017,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+山东,2018,1,D468,0.0,Shandong2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山东,2018,19,V468,0.0,Shandong2018,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+山东,2019,1,D498,0.0,Shandong2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山东,2019,19,V498,0.0,Shandong2019,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+山东,2020,1,D528,0.0,Shandong2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山东,2020,19,V528,0.0,Shandong2020,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+山东,2021,1,D558,0.0,Shandong2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山东,2022,1,D588,0.0,Shandong2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2003,1,D7,0.0,Shanxi2003,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2003,8,K7,0.0,Shanxi2003,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2003,14,Q7,0.0,Shanxi2003,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2003,15,R7,0.0,Shanxi2003,Q3,0.0,0.0,0,0,0,0.0,,Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+山西,2003,19,V7,0.0,Shanxi2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+山西,2004,1,D37,0.0,Shanxi2004,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2004,8,K37,0.0,Shanxi2004,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2004,14,Q37,0.0,Shanxi2004,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2005,1,D67,0.0,Shanxi2005,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2005,8,K67,0.0,Shanxi2005,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2005,14,Q67,0.0,Shanxi2005,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2006,1,D97,0.0,Shanxi2006,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2006,8,K97,0.0,Shanxi2006,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2006,14,Q97,0.0,Shanxi2006,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2007,1,D127,0.0,Shanxi2007,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2007,8,K127,0.0,Shanxi2007,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2007,14,Q127,0.0,Shanxi2007,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2008,8,K157,0.0,Shanxi2008,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2008,14,Q157,0.0,Shanxi2008,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2009,8,K187,0.0,Shanxi2009,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2009,14,Q187,0.0,Shanxi2009,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2010,6,I217,0.0,Shanxi2010,H3,62.92,62.919999999999995,0,13,0,112.37512000000001,"Coal Mining and Dressing=1.7297814 | Food Processing=0.1449193 | Beverage Production=0.030063046 | Petroleum Processing and Coking=3.07491 | Raw Chemical Materials and Chemical Products=1.3223886 | Nonmetal Mineral Products=6.6994341 | Smelting and Pressing of Ferrous Metals=25.932846 | Smelting and Pressing of Nonferrous Metals=13.751145 | Ordinary Machinery=0.38156942 | Equipment for Special Purpose=8.8986615 | Electric Equipment and Machinery=0.011948134 | Electronic and Telecommunications Equipment=0.012333557 | Wholesale, Retail Trade and Catering Service=0.93",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+山西,2010,8,K217,0.0,Shanxi2010,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2010,14,Q217,0.0,Shanxi2010,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2011,8,K247,0.0,Shanxi2011,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2011,14,Q247,0.0,Shanxi2011,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2012,8,K277,0.0,Shanxi2012,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2012,14,Q277,0.0,Shanxi2012,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2013,8,K307,0.0,Shanxi2013,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2013,14,Q307,0.0,Shanxi2013,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2014,8,K337,0.0,Shanxi2014,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2014,14,Q337,0.0,Shanxi2014,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2015,8,K367,0.0,Shanxi2015,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2015,14,Q367,0.0,Shanxi2015,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2016,1,D397,0.0,Shanxi2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2016,8,K397,0.0,Shanxi2016,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2016,14,Q397,0.0,Shanxi2016,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2017,1,D427,0.0,Shanxi2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2017,8,K427,0.0,Shanxi2017,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2017,14,Q427,0.0,Shanxi2017,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2018,1,D457,0.0,Shanxi2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2018,8,K457,0.0,Shanxi2018,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2018,14,Q457,0.0,Shanxi2018,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2019,1,D487,0.0,Shanxi2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2019,8,K487,0.0,Shanxi2019,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2019,14,Q487,0.0,Shanxi2019,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2020,1,D517,0.0,Shanxi2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2020,8,K517,0.0,Shanxi2020,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2020,14,Q517,0.0,Shanxi2020,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2021,1,D547,0.0,Shanxi2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2021,8,K547,0.0,Shanxi2021,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2021,14,Q547,0.0,Shanxi2021,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2022,1,D577,0.0,Shanxi2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2022,8,K577,0.0,Shanxi2022,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+山西,2022,14,Q577,0.0,Shanxi2022,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广东,2003,19,V22,0.0,Guangdong2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+广东,2016,1,D412,0.0,Guangdong2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广东,2017,1,D442,0.0,Guangdong2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广东,2018,1,D472,0.0,Guangdong2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广东,2019,1,D502,0.0,Guangdong2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广东,2020,1,D532,0.0,Guangdong2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广东,2021,1,D562,0.0,Guangdong2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广东,2022,1,D592,0.0,Guangdong2022,C3,2.51,2.51,0,1,0,2.259,Urban=2.51,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,零与正值冲突,同名仍需考虑版本
+广西,2003,12,O23,0.0,Guangxi2003,N3,0.0,0.0,0,0,0,0.0,,Fuel_Oil,燃料油,燃料油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2003,16,S23,0.0,Guangxi2003,R3,0.0,0.0,0,0,0,0.0,,Natural_Gas,天然气,天然气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+广西,2005,19,V83,0.0,Guangxi2005,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+广西,2006,7,J113,0.0,Guangxi2006,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2006,8,K113,0.0,Guangxi2006,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2006,10,M113,0.0,Guangxi2006,L3,0.0,0.0,0,0,0,0.0,,Kerosene,煤油,煤油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2007,7,J143,0.0,Guangxi2007,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2008,8,K173,0.0,Guangxi2008,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2009,8,K203,0.0,Guangxi2009,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2010,8,K233,0.0,Guangxi2010,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2011,8,K263,0.0,Guangxi2011,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2013,8,K323,0.0,Guangxi2013,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2014,8,K353,0.0,Guangxi2014,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2015,8,K383,0.0,Guangxi2015,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2016,1,D413,0.0,Guangxi2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2017,1,D443,0.0,Guangxi2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2018,1,D473,0.0,Guangxi2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2019,1,D503,0.0,Guangxi2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2021,1,D563,0.0,Guangxi2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+广西,2022,1,D593,0.0,Guangxi2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+新疆,2003,1,D33,0.0,Xinjiang2003,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+新疆,2003,2,E33,0.0,Xinjiang2003,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+新疆,2003,3,F33,0.0,Xinjiang2003,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+新疆,2003,6,I33,0.0,Xinjiang2003,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+新疆,2003,7,J33,0.0,Xinjiang2003,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+新疆,2004,3,F63,0.0,Xinjiang2004,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+新疆,2005,19,V93,0.0,Xinjiang2005,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+新疆,2006,3,F123,0.0,Xinjiang2006,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+新疆,2007,1,D153,0.0,Xinjiang2007,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+新疆,2007,3,F153,0.0,Xinjiang2007,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+新疆,2007,19,V153,0.0,Xinjiang2007,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+新疆,2008,3,F183,0.0,Xinjiang2008,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+新疆,2008,19,V183,0.0,Xinjiang2008,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+新疆,2009,3,F213,0.0,Xinjiang2009,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+新疆,2009,19,V213,0.0,Xinjiang2009,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+新疆,2010,3,F243,0.0,Xinjiang2010,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+新疆,2010,19,V243,0.0,Xinjiang2010,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+新疆,2011,3,F273,0.0,Xinjiang2011,E3,8.95,8.95,0,6,0,4.475,Food Processing=3.9198536 | Rubber Products=1.1145659 | Plastic Products=0.17163603 | Nonmetal Mineral Products=2.6080131 | Smelting and Pressing of Nonferrous Metals=1.1202634 | Metal Products=0.015668019,Briquettes,型煤,煤制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+新疆,2012,3,F303,0.0,Xinjiang2012,E3,29.369999999999997,29.37,0,6,0,14.684999999999999,Food Processing=12.863251 | Rubber Products=3.6575197 | Plastic Products=0.56323466 | Nonmetal Mineral Products=8.5583624 | Smelting and Pressing of Nonferrous Metals=3.6762163 | Metal Products=0.051415612,Briquettes,型煤,煤制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+新疆,2012,6,I303,0.0,Xinjiang2012,H3,0.04,0.04,0,2,0,0.07144,Raw Chemical Materials and Chemical Products=0.024570878 | Smelting and Pressing of Ferrous Metals=0.015429122,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+新疆,2014,3,F363,0.0,Xinjiang2014,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+新疆,2014,19,V363,0.0,Xinjiang2014,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+新疆,2015,3,F393,0.0,Xinjiang2015,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+新疆,2015,19,V393,0.0,Xinjiang2015,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+新疆,2016,1,D423,0.0,Xinjiang2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+新疆,2018,1,D483,0.0,Xinjiang2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+新疆,2019,1,D513,0.0,Xinjiang2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+新疆,2020,1,D543,0.0,Xinjiang2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+新疆,2021,1,D573,0.0,Xinjiang2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+新疆,2022,1,D603,0.0,Xinjiang2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江苏,2008,19,V163,0.0,Jiangsu2008,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+江苏,2016,1,D403,0.0,Jiangsu2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江苏,2017,1,D433,0.0,Jiangsu2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江苏,2018,1,D463,0.0,Jiangsu2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江苏,2018,6,I463,0.0,Jiangsu2018,H3,879.9200000000001,879.9200000000001,0,14,0,1571.5371200000002,"Food Production=13.139474 | Raw Chemical Materials and Chemical Products=38.098011 | Chemical Fiber=25.355583 | Nonmetal Mineral Products=24.616892 | Smelting and Pressing of Ferrous Metals=733.41902 | Smelting and Pressing of Nonferrous Metals=0.74792507 | Metal Products=0.27700929 | Ordinary Machinery=0.84949515 | Equipment for Special Purpose=0.11080371 | Transportation Equipment=0.258542 | Electric Equipment and Machinery=0.092336429 | Instruments, Meters Cultural and Office Machinery=0.0092336429 | Electric Power, Steam and Hot Water Production and Supply=18.624258 | Gas Production and Supply=24.321415",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+江苏,2019,1,D493,0.0,Jiangsu2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江苏,2019,6,I493,0.0,Jiangsu2019,H3,1048.78,1048.78,0,14,0,1873.12108,"Food Production=15.660989 | Raw Chemical Materials and Chemical Products=45.409164 | Chemical Fiber=30.221416 | Nonmetal Mineral Products=29.340967 | Smelting and Pressing of Ferrous Metals=874.16493 | Smelting and Pressing of Nonferrous Metals=0.89145475 | Metal Products=0.33016842 | Ordinary Machinery=1.0125165 | Equipment for Special Purpose=0.13206737 | Transportation Equipment=0.3081572 | Electric Equipment and Machinery=0.11005614 | Instruments, Meters Cultural and Office Machinery=0.011005614 | Electric Power, Steam and Hot Water Production and Supply=22.198324 | Gas Production and Supply=28.988788",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+江苏,2020,1,D523,0.0,Jiangsu2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江苏,2020,6,I523,0.0,Jiangsu2020,H3,1018.8000000000002,1018.8000000000002,0,30,0,1819.5768000000003,"Ferrous Metals Mining and Dressing=2.11638 | Food Processing=0.04128826 | Food Production=0.002161689 | Beverage Production=0.011067848 | Textile Industry=0.43229456 | Garments and Other Fiber Products=0.34751312 | Leather, Furs, Down and Related Products=0.0032425335 | Timber Processing, Bamboo, Cane, Palm & Straw Products=0.016904408 | Furniture Manufacturing=0.064072462 | Papermaking and Paper Products=0.068525541 | Cultural, Educational and Sports Articles=1.1641128 | Petroleum Processing and Coking=0.11629887 | Raw Chemical Materials and Chemical Products=16.31885 | Medical and Pharmaceutical Products=0.48577475 | Chemical Fiber=0.069692853 | Rubber Products=0.0078685479 | Plastic Products=0.33281364 | Nonmetal Mineral Products=6.4676005 | Smelting and Pressing of Ferrous Metals=930.37101 | Smelting and Pressing of Nonferrous Metals=3.07323 | Metal Products=2.1269723 | Ordinary Machinery=37.563194 | Equipment for Special Purpose=4.6104935 | Transportation Equipment=2.4094618 | Electric Equipment and Machinery=1.5386038 | Electronic and Telecommunications Equipment=0.13778606 | Instruments, Meters Cultural and Office Machinery=0.49148161 | Other Manufacturing Industry=0.23627261 | Scrap and waste=0.2422821 | Gas Production and Supply=7.9327501",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+江苏,2021,1,D553,0.0,Jiangsu2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江苏,2021,6,I553,0.0,Jiangsu2021,H3,1102.2900000000004,1102.2900000000004,0,30,0,1968.689940000001,"Ferrous Metals Mining and Dressing=2.289816 | Food Processing=0.044671806 | Food Production=0.002338838 | Beverage Production=0.011974851 | Textile Industry=0.46772082 | Garments and Other Fiber Products=0.3759916 | Leather, Furs, Down and Related Products=0.003508257 | Timber Processing, Bamboo, Cane, Palm & Straw Products=0.018289713 | Furniture Manufacturing=0.069323158 | Papermaking and Paper Products=0.074141165 | Cultural, Educational and Sports Articles=1.259511 | Petroleum Processing and Coking=0.12582948 | Raw Chemical Materials and Chemical Products=17.656169 | Medical and Pharmaceutical Products=0.52558368 | Chemical Fiber=0.075404137 | Rubber Products=0.0085133703 | Plastic Products=0.3600875 | Nonmetal Mineral Products=6.9976162 | Smelting and Pressing of Ferrous Metals=1006.6143 | Smelting and Pressing of Nonferrous Metals=3.3250792 | Metal Products=2.3012763 | Ordinary Machinery=40.641473 | Equipment for Special Purpose=4.9883205 | Transportation Equipment=2.6069156 | Electric Equipment and Machinery=1.6646913 | Electronic and Telecommunications Equipment=0.14907753 | Instruments, Meters Cultural and Office Machinery=0.53175821 | Other Manufacturing Industry=0.25563499 | Scrap and waste=0.26213696 | Gas Production and Supply=8.5828338",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+江苏,2022,1,D583,0.0,Jiangsu2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江苏,2022,6,I583,0.0,Jiangsu2022,H3,1039.3599999999997,1039.3599999999997,0,14,0,1856.2969599999994,"Food Production=15.520324 | Raw Chemical Materials and Chemical Products=45.001305 | Chemical Fiber=29.949972 | Nonmetal Mineral Products=29.077431 | Smelting and Pressing of Ferrous Metals=866.31329 | Smelting and Pressing of Nonferrous Metals=0.88344782 | Metal Products=0.3272029 | Ordinary Machinery=1.0034222 | Equipment for Special Purpose=0.13088116 | Transportation Equipment=0.30538937 | Electric Equipment and Machinery=0.10906763 | Instruments, Meters Cultural and Office Machinery=0.010906763 | Electric Power, Steam and Hot Water Production and Supply=21.998941 | Gas Production and Supply=28.728414",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+江西,2003,8,K17,0.0,Jiangxi2003,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2003,16,S17,0.0,Jiangxi2003,R3,0.0,0.0,0,0,0,0.0,,Natural_Gas,天然气,天然气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+江西,2004,8,K47,0.0,Jiangxi2004,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2004,16,S47,0.0,Jiangxi2004,R3,0.0,0.0,0,0,0,0.0,,Natural_Gas,天然气,天然气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+江西,2005,8,K77,0.0,Jiangxi2005,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2006,8,K107,0.0,Jiangxi2006,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2007,8,K137,0.0,Jiangxi2007,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2008,8,K167,0.0,Jiangxi2008,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2009,8,K197,0.0,Jiangxi2009,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2010,8,K227,0.0,Jiangxi2010,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2011,8,K257,0.0,Jiangxi2011,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2012,8,K287,0.0,Jiangxi2012,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2013,6,I317,0.0,Jiangxi2013,H3,299.9600000000001,299.96000000000004,0,5,0,535.7285600000001,Petroleum Processing and Coking=76.070012 | Medical and Pharmaceutical Products=0.07608692 | Nonmetal Mineral Products=2.2572453 | Smelting and Pressing of Ferrous Metals=218.59772 | Gas Production and Supply=2.9589358,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+江西,2013,8,K317,0.0,Jiangxi2013,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2014,6,I347,0.0,Jiangxi2014,H3,293.42,293.42,0,5,0,524.04812,Petroleum Processing and Coking=74.411464 | Medical and Pharmaceutical Products=0.074428004 | Nonmetal Mineral Products=2.2080308 | Smelting and Pressing of Ferrous Metals=213.83165 | Gas Production and Supply=2.8944224,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+江西,2015,6,I377,0.0,Jiangxi2015,H3,284.99,284.99,0,5,0,508.99214,Petroleum Processing and Coking=72.273612 | Medical and Pharmaceutical Products=0.072289676 | Nonmetal Mineral Products=2.1445937 | Smelting and Pressing of Ferrous Metals=207.68824 | Gas Production and Supply=2.8112652,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+江西,2015,8,K377,0.0,Jiangxi2015,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2016,1,D407,0.0,Jiangxi2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2016,6,I407,0.0,Jiangxi2016,H3,281.63000000000005,281.63,0,5,0,502.9911800000001,Petroleum Processing and Coking=71.421514 | Medical and Pharmaceutical Products=0.071437389 | Nonmetal Mineral Products=2.1193092 | Smelting and Pressing of Ferrous Metals=205.23962 | Gas Production and Supply=2.7781207,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+江西,2016,8,K407,0.0,Jiangxi2016,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2017,1,D437,0.0,Jiangxi2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2017,6,I437,0.0,Jiangxi2017,H3,306.07,306.07,0,5,0,546.64102,Petroleum Processing and Coking=77.619511 | Medical and Pharmaceutical Products=0.077636763 | Nonmetal Mineral Products=2.303224 | Smelting and Pressing of Ferrous Metals=223.05042 | Gas Production and Supply=3.0192075,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+江西,2017,8,K437,0.0,Jiangxi2017,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2018,1,D467,0.0,Jiangxi2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2018,6,I467,0.0,Jiangxi2018,H3,277.26,277.26,0,5,0,495.18636,Petroleum Processing and Coking=70.31328 | Medical and Pharmaceutical Products=0.070328908 | Nonmetal Mineral Products=2.0864243 | Smelting and Pressing of Ferrous Metals=202.05495 | Gas Production and Supply=2.7350131,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+江西,2019,1,D497,0.0,Jiangxi2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2019,6,I497,0.0,Jiangxi2019,H3,270.89,270.89,0,12,0,483.80953999999997,Coal Mining and Dressing=7.5589689 | Food Processing=0.6332826 | Beverage Production=0.13137245 | Petroleum Processing and Coking=13.437044 | Raw Chemical Materials and Chemical Products=5.7787037 | Nonmetal Mineral Products=29.275846 | Smelting and Pressing of Ferrous Metals=113.3239 | Smelting and Pressing of Nonferrous Metals=60.091108 | Ordinary Machinery=1.6674196 | Equipment for Special Purpose=38.886246 | Electric Equipment and Machinery=0.052212129 | Electronic and Telecommunications Equipment=0.053896391,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+江西,2020,1,D527,0.0,Jiangxi2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2021,1,D557,0.0,Jiangxi2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2021,8,K557,0.0,Jiangxi2021,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+江西,2022,1,D587,0.0,Jiangxi2022,C3,18.0,18.0,0,1,0,16.2,Urban=18,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,零与正值冲突,同名仍需考虑版本
+江西,2022,8,K587,0.0,Jiangxi2022,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河北,2003,19,V6,0.0,Hebei2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+河北,2016,1,D396,0.0,Hebei2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河北,2017,1,D426,0.0,Hebei2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河北,2017,6,I426,0.0,Hebei2017,H3,1399.538406,1399.5384059999997,0,8,0,2499.5755931159997,Textile Industry=2.7357192 | Petroleum Processing and Coking=8.653257 | Raw Chemical Materials and Chemical Products=5.4875624 | Nonmetal Mineral Products=1.5694106 | Smelting and Pressing of Ferrous Metals=1370.2352 | Ordinary Machinery=1.3221747 | Transportation Equipment=0.57509224 | Urban=8.96,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+河北,2018,1,D456,0.0,Hebei2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河北,2018,6,I456,0.0,Hebei2018,H3,2072.6099999999997,2072.6099999999997,0,7,0,3701.6814599999993,Textile Industry=4.0774967 | Petroleum Processing and Coking=12.897386 | Raw Chemical Materials and Chemical Products=8.1790258 | Nonmetal Mineral Products=2.3391533 | Smelting and Pressing of Ferrous Metals=2042.2891 | Ordinary Machinery=1.9706566 | Transportation Equipment=0.8571555,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+河北,2019,1,D486,0.0,Hebei2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河北,2020,1,D516,0.0,Hebei2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河北,2021,1,D546,0.0,Hebei2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河北,2022,1,D576,0.0,Hebei2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河南,2016,1,D409,0.0,Henan2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河南,2017,1,D439,0.0,Henan2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河南,2018,1,D469,0.0,Henan2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河南,2019,1,D499,0.0,Henan2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河南,2020,1,D529,0.0,Henan2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河南,2021,1,D559,0.0,Henan2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+河南,2022,1,D589,0.0,Henan2022,C3,118.03,118.03,0,1,0,106.227,Urban=118.03,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,零与正值冲突,同名仍需考虑版本
+浙江,2003,2,E14,0.0,Zhejiang2003,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2003,8,K14,0.0,Zhejiang2003,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2003,16,S14,0.0,Zhejiang2003,R3,0.0,0.0,0,0,0,0.0,,Natural_Gas,天然气,天然气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+浙江,2004,2,E44,0.0,Zhejiang2004,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2004,8,K44,0.0,Zhejiang2004,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2005,2,E74,0.0,Zhejiang2005,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2014,8,K344,0.0,Zhejiang2014,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2015,8,K374,0.0,Zhejiang2015,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2016,1,D404,0.0,Zhejiang2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2016,8,K404,0.0,Zhejiang2016,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2017,1,D434,0.0,Zhejiang2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2017,8,K434,0.0,Zhejiang2017,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2018,1,D464,0.0,Zhejiang2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2018,8,K464,0.0,Zhejiang2018,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2019,1,D494,0.0,Zhejiang2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2019,8,K494,0.0,Zhejiang2019,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2020,1,D524,0.0,Zhejiang2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2020,8,K524,0.0,Zhejiang2020,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2021,1,D554,0.0,Zhejiang2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2021,8,K554,0.0,Zhejiang2021,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2022,1,D584,0.0,Zhejiang2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+浙江,2022,8,K584,0.0,Zhejiang2022,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2003,1,D24,0.0,Hainan2003,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2003,2,E24,0.0,Hainan2003,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2003,3,F24,0.0,Hainan2003,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2003,5,H24,0.0,Hainan2003,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2003,6,I24,0.0,Hainan2003,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2003,7,J24,0.0,Hainan2003,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2003,12,O24,0.0,Hainan2003,N3,5.240000000000001,5.24,0,13,0,7.485864000000002,"Ferrous Metals Mining and Dressing=9.2381488e-05 | Nonferrous Metals Mining and Dressing=0.0021247742 | Food Processing=0.023464898 | Food Production=0.0049578065 | Beverage Production=0.0010931809 | Timber Processing, Bamboo, Cane, Palm & Straw Products=0.0014319131 | Furniture Manufacturing=7.6984573e-05 | Papermaking and Paper Products=0.34749297 | Petroleum Processing and Coking=0.65452284 | Raw Chemical Materials and Chemical Products=0.0029562076 | Medical and Pharmaceutical Products=0.0015242946 | Nonmetal Mineral Products=0.00026174755 | Transport, Storage, Postal & Telecommunications Services=4.2",Fuel_Oil,燃料油,燃料油,10^4 ton,零与正值冲突,同名仍需考虑版本
+海南,2003,13,P24,0.0,Hainan2003,O3,7.12,7.12,0,8,0,12.205816,Nonferrous Metals Mining and Dressing=0.41684699 | Food Production=0.20707883 | Beverage Production=0.01748068 | Plastic Products=0.15732612 | Smelting and Pressing of Ferrous Metals=0.026893354 | Ordinary Machinery=0.038995363 | Transportation Equipment=0.0053786708 | Urban=6.25,LPG,液化石油气,液化石油气,10^4 ton,零与正值冲突,同名仍需考虑版本
+海南,2003,14,Q24,0.0,Hainan2003,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2003,15,R24,0.0,Hainan2003,Q3,15.6,15.6,0,1,0,22.286160000000002,"Transport, Storage, Postal & Telecommunications Services=15.6",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+海南,2003,16,S24,0.0,Hainan2003,R3,15.68,15.680000000000001,0,22,0,172.48,"Food Processing=0.033957388 | Food Production=0.013498213 | Beverage Production=0.032202015 | Tobacco Processing=0.014466695 | Textile Industry=0.011198069 | Papermaking and Paper Products=0.57703348 | Petroleum Processing and Coking=0.06416191 | Raw Chemical Materials and Chemical Products=10.444046 | Medical and Pharmaceutical Products=0.013861394 | Rubber Products=0.017130019 | Plastic Products=0.0085952748 | Nonmetal Mineral Products=0.57890991 | Smelting and Pressing of Ferrous Metals=0.01162178 | Smelting and Pressing of Nonferrous Metals=0.0031475654 | Metal Products=0.037589195 | Ordinary Machinery=0.0019369633 | Transportation Equipment=0.019672284 | Electric Equipment and Machinery=0.0013316623 | Electronic and Telecommunications Equipment=0.0033896858 | Electric Power, Steam and Hot Water Production and Supply=3.7122507 | Wholesale, Retail Trade and Catering Service=0.06 | Urban=0.02",Natural_Gas,天然气,天然气,10^8 cu.m,零与正值冲突,同名仍需考虑版本
+海南,2003,17,T24,0.0,Hainan2003,S3,0.0,0.0,0,0,0,0.0,,Heat,热力,热力,10^10 kJ,两表及47部门均记零,同名仍需考虑版本
+海南,2003,19,V24,0.0,Hainan2003,U3,17.4,17.4,0,9,0,17.4,"Food Processing=0.01760076 | Food Production=0.11574704 | Beverage Production=0.056215063 | Timber Processing, Bamboo, Cane, Palm & Straw Products=0.043982727 | Papermaking and Paper Products=17.116816 | Printing and Record Medium Reproduction=3.8345882e-05 | Raw Chemical Materials and Chemical Products=0.03715716 | Nonmetal Mineral Products=0.012098126 | Electric Power, Steam and Hot Water Production and Supply=0.00034511294",Other_Energy,其他能源,其他能源,10^4 tce,零与正值冲突,同名仍需考虑版本
+海南,2004,1,D54,0.0,Hainan2004,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2004,2,E54,0.0,Hainan2004,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2004,5,H54,0.0,Hainan2004,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2004,6,I54,0.0,Hainan2004,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2004,7,J54,0.0,Hainan2004,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2004,14,Q54,0.0,Hainan2004,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2004,17,T54,0.0,Hainan2004,S3,0.0,0.0,0,0,0,0.0,,Heat,热力,热力,10^10 kJ,两表及47部门均记零,同名仍需考虑版本
+海南,2005,1,D84,0.0,Hainan2005,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2005,2,E84,0.0,Hainan2005,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2005,3,F84,0.0,Hainan2005,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2005,5,H84,0.0,Hainan2005,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2005,6,I84,0.0,Hainan2005,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2005,7,J84,0.0,Hainan2005,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2005,12,O84,0.0,Hainan2005,N3,5.239999999999999,5.24,0,13,0,7.485863999999999,"Ferrous Metals Mining and Dressing=2.0430521e-05 | Nonferrous Metals Mining and Dressing=0.00046990199 | Food Processing=0.0051893524 | Food Production=0.001096438 | Beverage Production=0.00024176117 | Timber Processing, Bamboo, Cane, Palm & Straw Products=0.00031667308 | Furniture Manufacturing=1.7025435e-05 | Papermaking and Paper Products=0.076849406 | Petroleum Processing and Coking=0.14475024 | Raw Chemical Materials and Chemical Products=0.00065377669 | Medical and Pharmaceutical Products=0.0003371036 | Nonmetal Mineral Products=5.7886477e-05 | Transport, Storage, Postal & Telecommunications Services=5.01",Fuel_Oil,燃料油,燃料油,10^4 ton,零与正值冲突,同名仍需考虑版本
+海南,2005,13,P84,0.0,Hainan2005,O3,5.27,5.27,0,1,0,9.034360999999999,Urban=5.27,LPG,液化石油气,液化石油气,10^4 ton,零与正值冲突,同名仍需考虑版本
+海南,2005,14,Q84,0.0,Hainan2005,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2005,15,R84,0.0,Hainan2005,Q3,9.54,9.54,0,4,0,13.628843999999999,"Petroleum Processing and Coking=3.473205 | Nonmetal Mineral Products=0.0066038327 | Transportation Equipment=0.00019113843 | Transport, Storage, Postal & Telecommunications Services=6.06",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+海南,2005,16,S84,0.0,Hainan2005,R3,14.62,14.620000000000003,0,22,0,160.82,"Food Processing=0.031432352 | Food Production=0.0124945 | Beverage Production=0.029807507 | Tobacco Processing=0.013390966 | Textile Industry=0.010365392 | Papermaking and Paper Products=0.53412586 | Petroleum Processing and Coking=0.059390896 | Raw Chemical Materials and Chemical Products=9.6674372 | Medical and Pharmaceutical Products=0.012830675 | Rubber Products=0.015856249 | Plastic Products=0.007956139 | Nonmetal Mineral Products=0.53586277 | Smelting and Pressing of Ferrous Metals=0.010757596 | Smelting and Pressing of Nonferrous Metals=0.0029135157 | Metal Products=0.034794101 | Ordinary Machinery=0.0017929327 | Transportation Equipment=0.018209473 | Electric Equipment and Machinery=0.0012326412 | Electronic and Telecommunications Equipment=0.0031376323 | Electric Power, Steam and Hot Water Production and Supply=3.4362116 | Wholesale, Retail Trade and Catering Service=0.13 | Urban=0.05",Natural_Gas,天然气,天然气,10^8 cu.m,零与正值冲突,同名仍需考虑版本
+海南,2005,17,T84,0.0,Hainan2005,S3,0.0,0.0,0,0,0,0.0,,Heat,热力,热力,10^10 kJ,两表及47部门均记零,同名仍需考虑版本
+海南,2005,19,V84,0.0,Hainan2005,U3,14.72,14.720000000000002,0,9,0,14.72,"Food Processing=0.014889838 | Food Production=0.097919339 | Beverage Production=0.047556651 | Timber Processing, Bamboo, Cane, Palm & Straw Products=0.037208376 | Papermaking and Paper Products=14.480433 | Printing and Record Medium Reproduction=3.2439735e-05 | Raw Chemical Materials and Chemical Products=0.031434103 | Nonmetal Mineral Products=0.010234736 | Electric Power, Steam and Hot Water Production and Supply=0.00029195761",Other_Energy,其他能源,其他能源,10^4 tce,零与正值冲突,同名仍需考虑版本
+海南,2006,1,D114,0.0,Hainan2006,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2006,2,E114,0.0,Hainan2006,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2006,5,H114,0.0,Hainan2006,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2006,6,I114,0.0,Hainan2006,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2006,7,J114,0.0,Hainan2006,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2007,1,D144,0.0,Hainan2007,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2007,2,E144,0.0,Hainan2007,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2007,5,H144,0.0,Hainan2007,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2007,6,I144,0.0,Hainan2007,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2007,7,J144,0.0,Hainan2007,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2007,19,V144,0.0,Hainan2007,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+海南,2008,1,D174,0.0,Hainan2008,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2008,5,H174,0.0,Hainan2008,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2008,6,I174,0.0,Hainan2008,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2008,7,J174,0.0,Hainan2008,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2009,1,D204,0.0,Hainan2009,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2009,2,E204,0.0,Hainan2009,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2009,5,H204,0.0,Hainan2009,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2009,6,I204,0.0,Hainan2009,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2009,7,J204,0.0,Hainan2009,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2009,19,V204,0.0,Hainan2009,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+海南,2010,1,D234,0.0,Hainan2010,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2010,2,E234,0.0,Hainan2010,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2010,5,H234,0.0,Hainan2010,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2010,6,I234,0.0,Hainan2010,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2010,7,J234,0.0,Hainan2010,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2011,1,D264,0.0,Hainan2011,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2011,2,E264,0.0,Hainan2011,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2011,5,H264,0.0,Hainan2011,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2011,6,I264,0.0,Hainan2011,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2011,7,J264,0.0,Hainan2011,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2011,8,K264,0.0,Hainan2011,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2012,1,D294,0.0,Hainan2012,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2012,2,E294,0.0,Hainan2012,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2012,3,F294,0.0,Hainan2012,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2012,5,H294,0.0,Hainan2012,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2012,6,I294,0.0,Hainan2012,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2012,7,J294,0.0,Hainan2012,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2013,1,D324,0.0,Hainan2013,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2013,2,E324,0.0,Hainan2013,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2013,3,F324,0.0,Hainan2013,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2013,5,H324,0.0,Hainan2013,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2013,6,I324,0.0,Hainan2013,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2013,7,J324,0.0,Hainan2013,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2014,1,D354,0.0,Hainan2014,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2014,2,E354,0.0,Hainan2014,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2014,3,F354,0.0,Hainan2014,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2014,5,H354,0.0,Hainan2014,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2014,6,I354,0.0,Hainan2014,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2014,7,J354,0.0,Hainan2014,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2015,1,D384,0.0,Hainan2015,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2015,2,E384,0.0,Hainan2015,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2015,3,F384,0.0,Hainan2015,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2015,4,G384,0.0,Hainan2015,F3,0.0,0.0,0,0,0,0.0,,Coke,焦炭,焦炭,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2015,5,H384,0.0,Hainan2015,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2015,6,I384,0.0,Hainan2015,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2015,7,J384,0.0,Hainan2015,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2016,1,D414,0.0,Hainan2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2016,2,E414,0.0,Hainan2016,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2016,3,F414,0.0,Hainan2016,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2016,4,G414,0.0,Hainan2016,F3,0.0,0.0,0,0,0,0.0,,Coke,焦炭,焦炭,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2016,5,H414,0.0,Hainan2016,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2016,6,I414,0.0,Hainan2016,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2016,7,J414,0.0,Hainan2016,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2017,1,D444,0.0,Hainan2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2017,2,E444,0.0,Hainan2017,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2017,3,F444,0.0,Hainan2017,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2017,5,H444,0.0,Hainan2017,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2017,6,I444,0.0,Hainan2017,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2017,7,J444,0.0,Hainan2017,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2018,1,D474,0.0,Hainan2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2018,2,E474,0.0,Hainan2018,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2018,5,H474,0.0,Hainan2018,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2018,6,I474,0.0,Hainan2018,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2018,7,J474,0.0,Hainan2018,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2019,1,D504,0.0,Hainan2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2019,2,E504,0.0,Hainan2019,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2019,3,F504,0.0,Hainan2019,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2019,5,H504,0.0,Hainan2019,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2019,6,I504,0.0,Hainan2019,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2019,7,J504,0.0,Hainan2019,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2020,1,D534,0.0,Hainan2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2020,2,E534,0.0,Hainan2020,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2020,3,F534,0.0,Hainan2020,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2020,5,H534,0.0,Hainan2020,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2020,6,I534,0.0,Hainan2020,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2020,7,J534,0.0,Hainan2020,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2021,1,D564,0.0,Hainan2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2021,2,E564,0.0,Hainan2021,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2021,3,F564,0.0,Hainan2021,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2021,5,H564,0.0,Hainan2021,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2021,6,I564,0.0,Hainan2021,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2021,7,J564,0.0,Hainan2021,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2022,1,D594,0.0,Hainan2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2022,2,E594,0.0,Hainan2022,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+海南,2022,3,F594,0.0,Hainan2022,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2022,5,H594,0.0,Hainan2022,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+海南,2022,6,I594,0.0,Hainan2022,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+海南,2022,7,J594,0.0,Hainan2022,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖北,2003,3,F20,0.0,Hubei2003,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+湖北,2003,19,V20,0.0,Hubei2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+湖北,2004,2,E50,0.0,Hubei2004,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖北,2004,3,F50,0.0,Hubei2004,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+湖北,2004,19,V50,0.0,Hubei2004,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+湖北,2005,3,F80,0.0,Hubei2005,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+湖北,2010,19,V230,0.0,Hubei2010,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+湖北,2011,19,V260,0.0,Hubei2011,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+湖北,2014,6,I350,0.0,Hubei2014,H3,200.65664399420893,200.6566439942089,0,5,0,358.37276617365717,Raw Chemical Materials and Chemical Products=34.988096 | Smelting and Pressing of Ferrous Metals=121.79975 | Ordinary Machinery=43.588965 | Transportation Equipment=0.27537753 | Electric Equipment and Machinery=0.0044559471,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+湖北,2016,1,D410,0.0,Hubei2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖北,2017,1,D440,0.0,Hubei2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖北,2018,1,D470,0.0,Hubei2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖北,2019,1,D500,0.0,Hubei2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖北,2020,1,D530,0.0,Hubei2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖北,2021,1,D560,0.0,Hubei2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖南,2003,3,F21,0.0,Hunan2003,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+湖南,2003,16,S21,0.0,Hunan2003,R3,0.0,0.0,0,0,0,0.0,,Natural_Gas,天然气,天然气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+湖南,2003,19,V21,0.0,Hunan2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+湖南,2014,6,I351,0.0,Hunan2014,H3,52.830000000000005,52.83,0,5,0,94.35438,Food Processing=0.0051683562 | Nonmetal Mineral Products=1.9442674 | Smelting and Pressing of Ferrous Metals=50.635152 | Electric Equipment and Machinery=0.00065314392 | Scrap and waste=0.24475858,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+湖南,2015,6,I381,0.0,Hunan2015,H3,55.480000000000004,55.480000000000004,0,5,0,99.08728,Food Processing=0.0053757519 | Nonmetal Mineral Products=1.8738378 | Smelting and Pressing of Ferrous Metals=53.319664 | Electric Equipment and Machinery=0.00059730577 | Scrap and waste=0.28052466,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+湖南,2016,1,D411,0.0,Hunan2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖南,2016,6,I411,0.0,Hunan2016,H3,149.368811,149.368811,0,34,0,266.772696446,"Nonferrous Metals Mining and Dressing=0.0048843493 | Other Minerals Mining and Dressing=0.21333335 | Food Processing=0.175536 | Food Production=0.20807328 | Beverage Production=0.20146062 | Tobacco Processing=0.037571917 | Textile Industry=0.014277329 | Garments and Other Fiber Products=0.052600684 | Leather, Furs, Down and Related Products=0.00037571917 | Timber Processing, Bamboo, Cane, Palm & Straw Products=0.058161328 | Furniture Manufacturing=0.18898674 | Papermaking and Paper Products=0.077698725 | Printing and Record Medium Reproduction=0.018635671 | Cultural, Educational and Sports Articles=0.012398733 | Petroleum Processing and Coking=0.73242696 | Raw Chemical Materials and Chemical Products=0.21566281 | Chemical Fiber=0.094981807 | Rubber Products=0.094981807 | Plastic Products=7.3596623 | Nonmetal Mineral Products=134.72899 | Smelting and Pressing of Ferrous Metals=2.4632149 | Smelting and Pressing of Nonferrous Metals=0.15472116 | Metal Products=0.20867443 | Ordinary Machinery=0.19071505 | Equipment for Special Purpose=0.54734769 | Transportation Equipment=0.12804509 | Electric Equipment and Machinery=0.062594814 | Electronic and Telecommunications Equipment=0.23903254 | Instruments, Meters Cultural and Office Machinery=0.011121288 | Other Manufacturing Industry=0.0079652465 | Scrap and waste=0.84153581 | Electric Power, Steam and Hot Water Production and Supply=0.0080403903 | Gas Production and Supply=0.013375603 | Tap Water Production and Supply=0.0017283082",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+湖南,2017,1,D441,0.0,Hunan2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖南,2017,6,I441,0.0,Hunan2017,H3,137.0,136.99999999999997,0,5,0,244.68200000000002,Nonmetal Mineral Products=2.4553194 | Smelting and Pressing of Ferrous Metals=134.17685 | Metal Products=0.0054099223 | Electric Equipment and Machinery=0.0016578794 | Scrap and waste=0.36076329,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+湖南,2018,1,D471,0.0,Hunan2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖南,2018,6,I471,0.0,Hunan2018,H3,157.25,157.24999999999997,0,4,0,280.8485,Nonmetal Mineral Products=3.0756641 | Smelting and Pressing of Ferrous Metals=153.72632 | Metal Products=0.0095591737 | Scrap and waste=0.4384568,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+湖南,2019,1,D501,0.0,Hunan2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖南,2020,1,D531,0.0,Hunan2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖南,2021,1,D561,0.0,Hunan2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+湖南,2022,1,D591,0.0,Hunan2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+甘肃,2004,8,K60,0.0,Gansu2004,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+甘肃,2008,2,E180,0.0,Gansu2008,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+甘肃,2009,2,E210,0.0,Gansu2009,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+甘肃,2011,2,E270,0.0,Gansu2011,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+甘肃,2013,19,V330,0.0,Gansu2013,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+甘肃,2015,2,E390,0.0,Gansu2015,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+甘肃,2015,19,V390,0.0,Gansu2015,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+甘肃,2016,1,D420,0.0,Gansu2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+甘肃,2017,1,D450,0.0,Gansu2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+甘肃,2018,1,D480,0.0,Gansu2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+甘肃,2019,1,D510,0.0,Gansu2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+甘肃,2020,1,D540,0.0,Gansu2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+甘肃,2021,1,D570,0.0,Gansu2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+甘肃,2022,1,D600,0.0,Gansu2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2003,2,E16,0.0,Fujian2003,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2003,3,F16,0.0,Fujian2003,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+福建,2003,5,H16,0.0,Fujian2003,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+福建,2003,6,I16,0.0,Fujian2003,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+福建,2003,8,K16,0.0,Fujian2003,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2003,14,Q16,0.0,Fujian2003,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2003,16,S16,0.0,Fujian2003,R3,0.0,0.0,0,0,0,0.0,,Natural_Gas,天然气,天然气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+福建,2003,19,V16,0.0,Fujian2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+福建,2004,1,D46,0.0,Fujian2004,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2004,2,E46,0.0,Fujian2004,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2004,3,F46,0.0,Fujian2004,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+福建,2004,6,I46,0.0,Fujian2004,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+福建,2004,7,J46,0.0,Fujian2004,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2004,8,K46,0.0,Fujian2004,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2004,19,V46,0.0,Fujian2004,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+福建,2005,3,F76,0.0,Fujian2005,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+福建,2005,8,K76,0.0,Fujian2005,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2006,8,K106,0.0,Fujian2006,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2007,8,K136,0.0,Fujian2007,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2008,8,K166,0.0,Fujian2008,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2009,2,E196,0.0,Fujian2009,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2016,1,D406,0.0,Fujian2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2017,1,D436,0.0,Fujian2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2017,8,K436,0.0,Fujian2017,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2018,1,D466,0.0,Fujian2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2019,1,D496,0.0,Fujian2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2020,1,D526,0.0,Fujian2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2021,1,D556,0.0,Fujian2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+福建,2022,1,D586,0.0,Fujian2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2003,6,I27,0.0,Guizhou2003,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+贵州,2003,7,J27,0.0,Guizhou2003,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2003,8,K27,0.0,Guizhou2003,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2003,14,Q27,0.0,Guizhou2003,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2003,15,R27,0.0,Guizhou2003,Q3,0.0,0.0,0,0,0,0.0,,Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+贵州,2003,19,V27,0.0,Guizhou2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2004,6,I57,0.0,Guizhou2004,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+贵州,2004,7,J57,0.0,Guizhou2004,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2004,8,K57,0.0,Guizhou2004,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2004,14,Q57,0.0,Guizhou2004,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2004,15,R57,0.0,Guizhou2004,Q3,0.0,0.0,0,0,0,0.0,,Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+贵州,2004,19,V57,0.0,Guizhou2004,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2005,6,I87,0.0,Guizhou2005,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+贵州,2005,7,J87,0.0,Guizhou2005,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2005,8,K87,0.0,Guizhou2005,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2005,14,Q87,0.0,Guizhou2005,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2005,15,R87,0.0,Guizhou2005,Q3,0.0,0.0,0,0,0,0.0,,Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+贵州,2005,19,V87,0.0,Guizhou2005,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2006,6,I117,0.0,Guizhou2006,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+贵州,2006,7,J117,0.0,Guizhou2006,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2006,8,K117,0.0,Guizhou2006,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2006,14,Q117,0.0,Guizhou2006,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2006,15,R117,0.0,Guizhou2006,Q3,0.0,0.0,0,0,0,0.0,,Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+贵州,2006,19,V117,0.0,Guizhou2006,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2007,6,I147,0.0,Guizhou2007,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+贵州,2007,8,K147,0.0,Guizhou2007,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2007,14,Q147,0.0,Guizhou2007,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2007,19,V147,0.0,Guizhou2007,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2008,8,K177,0.0,Guizhou2008,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2008,14,Q177,0.0,Guizhou2008,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2008,19,V177,0.0,Guizhou2008,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2009,8,K207,0.0,Guizhou2009,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2009,14,Q207,0.0,Guizhou2009,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2009,19,V207,0.0,Guizhou2009,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2010,8,K237,0.0,Guizhou2010,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2010,14,Q237,0.0,Guizhou2010,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2010,19,V237,0.0,Guizhou2010,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2011,8,K267,0.0,Guizhou2011,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2011,14,Q267,0.0,Guizhou2011,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2011,19,V267,0.0,Guizhou2011,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2012,8,K297,0.0,Guizhou2012,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2012,14,Q297,0.0,Guizhou2012,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2012,19,V297,0.0,Guizhou2012,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2013,8,K327,0.0,Guizhou2013,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2013,14,Q327,0.0,Guizhou2013,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2013,19,V327,0.0,Guizhou2013,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2014,8,K357,0.0,Guizhou2014,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2014,14,Q357,0.0,Guizhou2014,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2014,19,V357,0.0,Guizhou2014,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2015,14,Q387,0.0,Guizhou2015,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2015,15,R387,0.0,Guizhou2015,Q3,48.419999999999995,48.42,0,12,0,69.172812,"Coal Mining and Dressing=0.0061930434 | Food Processing=0.0027868695 | Papermaking and Paper Products=0.00015482608 | Raw Chemical Materials and Chemical Products=0.00030965217 | Nonmetal Mineral Products=10.124697 | Smelting and Pressing of Ferrous Metals=0.50225582 | Smelting and Pressing of Nonferrous Metals=37.741335 | Ordinary Machinery=0.0047996086 | Equipment for Special Purpose=0.00030965217 | Transportation Equipment=0.013315043 | Electric Equipment and Machinery=0.017650174 | Electric Power, Steam and Hot Water Production and Supply=0.0061930434",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+贵州,2015,19,V387,0.0,Guizhou2015,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2016,1,D417,0.0,Guizhou2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2016,14,Q417,0.0,Guizhou2016,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2016,19,V417,0.0,Guizhou2016,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2017,1,D447,0.0,Guizhou2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2017,6,I447,0.0,Guizhou2017,H3,39.25,39.25,0,3,0,70.1005,Food Production=0.28062546 | Medical and Pharmaceutical Products=0.028725441 | Smelting and Pressing of Ferrous Metals=38.940649,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+贵州,2017,8,K447,0.0,Guizhou2017,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2017,14,Q447,0.0,Guizhou2017,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2017,19,V447,0.0,Guizhou2017,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2018,1,D477,0.0,Guizhou2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2018,6,I477,0.0,Guizhou2018,H3,42.61,42.61,0,3,0,76.10146,Food Production=0.30464843 | Medical and Pharmaceutical Products=0.031184485 | Smelting and Pressing of Ferrous Metals=42.274167,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+贵州,2018,7,J477,0.0,Guizhou2018,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2018,8,K477,0.0,Guizhou2018,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2018,14,Q477,0.0,Guizhou2018,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2018,15,R477,0.0,Guizhou2018,Q3,48.490000000000016,48.49,0,12,0,69.27281400000003,"Coal Mining and Dressing=0.0062019966 | Food Processing=0.0027908985 | Papermaking and Paper Products=0.00015504991 | Raw Chemical Materials and Chemical Products=0.00031009983 | Nonmetal Mineral Products=10.139334 | Smelting and Pressing of Ferrous Metals=0.50298192 | Smelting and Pressing of Nonferrous Metals=37.795897 | Ordinary Machinery=0.0048065473 | Equipment for Special Purpose=0.00031009983 | Transportation Equipment=0.013334293 | Electric Equipment and Machinery=0.01767569 | Electric Power, Steam and Hot Water Production and Supply=0.0062019966",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+贵州,2018,19,V477,0.0,Guizhou2018,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+贵州,2019,1,D507,0.0,Guizhou2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2019,6,I507,0.0,Guizhou2019,H3,42.019999999999996,42.019999999999996,0,3,0,75.04772,Food Production=0.30043011 | Medical and Pharmaceutical Products=0.030752688 | Smelting and Pressing of Ferrous Metals=41.688817,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+贵州,2019,8,K507,0.0,Guizhou2019,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2019,14,Q507,0.0,Guizhou2019,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2019,15,R507,0.0,Guizhou2019,Q3,41.24000000000001,41.24000000000001,0,12,0,58.915464000000014,"Coal Mining and Dressing=0.0052747028 | Food Processing=0.0023736163 | Papermaking and Paper Products=0.00013186757 | Raw Chemical Materials and Chemical Products=0.00026373514 | Nonmetal Mineral Products=8.6233479 | Smelting and Pressing of Ferrous Metals=0.4277784 | Smelting and Pressing of Nonferrous Metals=32.14483 | Ordinary Machinery=0.0040878947 | Equipment for Special Purpose=0.00026373514 | Transportation Equipment=0.011340611 | Electric Equipment and Machinery=0.015032903 | Electric Power, Steam and Hot Water Production and Supply=0.0052747028",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+贵州,2020,1,D537,0.0,Guizhou2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2020,6,I537,0.0,Guizhou2020,H3,43.53,43.53,0,3,0,77.74458,Food Production=0.31122614 | Medical and Pharmaceutical Products=0.031857794 | Smelting and Pressing of Ferrous Metals=43.186916,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+贵州,2020,8,K537,0.0,Guizhou2020,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2020,14,Q537,0.0,Guizhou2020,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2020,15,R537,0.0,Guizhou2020,Q3,70.03,70.03000000000002,0,36,0,100.044858,"Coal Mining and Dressing=8.881098 | Ferrous Metals Mining and Dressing=0.18225114 | Nonferrous Metals Mining and Dressing=0.5285283 | Nonmetal Minerals Mining and Dressing=0.68344177 | Food Processing=0.89303058 | Food Production=0.8638704 | Beverage Production=2.0831305 | Tobacco Processing=1.4416065 | Textile Industry=0.041917762 | Garments and Other Fiber Products=0.058320364 | Leather, Furs, Down and Related Products=0.027337671 | Timber Processing, Bamboo, Cane, Palm & Straw Products=0.35538972 | Furniture Manufacturing=0.025515159 | Papermaking and Paper Products=0.44104776 | Printing and Record Medium Reproduction=0.39548497 | Cultural, Educational and Sports Articles=0.016402602 | Petroleum Processing and Coking=0.38819493 | Raw Chemical Materials and Chemical Products=6.9437684 | Medical and Pharmaceutical Products=1.9938275 | Rubber Products=2.8066675 | Plastic Products=0.53399584 | Nonmetal Mineral Products=3.8874168 | Smelting and Pressing of Ferrous Metals=13.419151 | Smelting and Pressing of Nonferrous Metals=1.2538878 | Metal Products=0.89849811 | Ordinary Machinery=1.0771042 | Equipment for Special Purpose=1.5126845 | Transportation Equipment=3.0855118 | Electric Equipment and Machinery=0.61236383 | Electronic and Telecommunications Equipment=0.4483378 | Instruments, Meters Cultural and Office Machinery=0.22052388 | Other Manufacturing Industry=0.30982694 | Scrap and waste=0.0072900455 | Electric Power, Steam and Hot Water Production and Supply=12.648229 | Gas Production and Supply=0.26061913 | Tap Water Production and Supply=0.80372752",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+贵州,2021,1,D567,0.0,Guizhou2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2021,8,K567,0.0,Guizhou2021,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2021,14,Q567,0.0,Guizhou2021,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2021,15,R567,0.0,Guizhou2021,Q3,69.2576696430548,69.2576696430548,0,12,0,98.94150685206809,"Coal Mining and Dressing=7.7955318 | Food Processing=0.0035379775 | Papermaking and Paper Products=0.0001965543 | Raw Chemical Materials and Chemical Products=0.00039310861 | Nonmetal Mineral Products=12.853472 | Smelting and Pressing of Ferrous Metals=0.63762216 | Smelting and Pressing of Nonferrous Metals=47.913257 | Ordinary Machinery=0.0060931834 | Equipment for Special Purpose=0.00039310861 | Transportation Equipment=0.01690367 | Electric Equipment and Machinery=0.022407191 | Electric Power, Steam and Hot Water Production and Supply=0.0078621722",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+贵州,2022,1,D597,0.0,Guizhou2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2022,8,K597,0.0,Guizhou2022,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+贵州,2022,14,Q597,0.0,Guizhou2022,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+辽宁,2003,3,F9,0.0,Liaoning2003,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+辽宁,2016,1,D399,0.0,Liaoning2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+辽宁,2017,1,D429,0.0,Liaoning2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+辽宁,2018,1,D459,0.0,Liaoning2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+辽宁,2019,1,D489,0.0,Liaoning2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+辽宁,2020,1,D519,0.0,Liaoning2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+辽宁,2021,1,D549,0.0,Liaoning2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+辽宁,2022,1,D579,0.0,Liaoning2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2003,3,F25,0.0,Chongqing2003,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+重庆,2003,14,Q25,0.0,Chongqing2003,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2004,14,Q55,0.0,Chongqing2004,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2005,14,Q85,0.0,Chongqing2005,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2006,14,Q115,0.0,Chongqing2006,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2007,14,Q145,0.0,Chongqing2007,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2008,14,Q175,0.0,Chongqing2008,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2009,14,Q205,0.0,Chongqing2009,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2010,8,K235,0.0,Chongqing2010,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2010,14,Q235,0.0,Chongqing2010,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2011,5,H265,0.0,Chongqing2011,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+重庆,2011,6,I265,0.0,Chongqing2011,H3,0.0,0.0,0,0,0,0.0,,Other_Gas,其他煤气,其他煤气,10^8 cu.m,两表及47部门均记零,型煤或残余分类可能不等宽
+重庆,2011,8,K265,0.0,Chongqing2011,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2011,14,Q265,0.0,Chongqing2011,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2012,6,I295,0.0,Chongqing2012,H3,34.25,34.25,0,10,0,61.170500000000004,Coal Mining and Dressing=3.5178688 | Ferrous Metals Mining and Dressing=3.8794378 | Raw Chemical Materials and Chemical Products=2.1372198 | Nonmetal Mineral Products=0.99183839 | Smelting and Pressing of Ferrous Metals=22.396231 | Smelting and Pressing of Nonferrous Metals=0.18078453 | Metal Products=0.074295011 | Ordinary Machinery=0.3529013 | Transportation Equipment=0.15354302 | Electric Equipment and Machinery=0.56588033,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2012,8,K295,0.0,Chongqing2012,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2012,14,Q295,0.0,Chongqing2012,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2013,6,I325,0.0,Chongqing2013,H3,10.36,10.36,0,10,0,18.502959999999998,Coal Mining and Dressing=1.0640911 | Ferrous Metals Mining and Dressing=1.1734591 | Raw Chemical Materials and Chemical Products=0.64646999 | Nonmetal Mineral Products=0.30001302 | Smelting and Pressing of Ferrous Metals=6.7744512 | Smelting and Pressing of Nonferrous Metals=0.05468402 | Metal Products=0.022472885 | Ordinary Machinery=0.1067462 | Transportation Equipment=0.046443962 | Electric Equipment and Machinery=0.17116847,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2013,8,K325,0.0,Chongqing2013,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2013,14,Q325,0.0,Chongqing2013,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2013,15,R325,0.0,Chongqing2013,Q3,0.91,0.9099999999999999,0,16,0,1.3000260000000001,"Coal Mining and Dressing=0.010562652 | Nonmetal Minerals Mining and Dressing=8.4840574e-05 | Food Production=0.0010605072 | Raw Chemical Materials and Chemical Products=0.01773168 | Rubber Products=0.019428492 | Plastic Products=0.0009756666 | Nonmetal Mineral Products=0.0019937535 | Smelting and Pressing of Ferrous Metals=0.075253589 | Smelting and Pressing of Nonferrous Metals=0.45338803 | Metal Products=0.029227578 | Ordinary Machinery=0.048910591 | Equipment for Special Purpose=0.054085866 | Transportation Equipment=0.19330925 | Electric Equipment and Machinery=0.00029694201 | Instruments, Meters Cultural and Office Machinery=0.0014847101 | Electric Power, Steam and Hot Water Production and Supply=0.0022058549",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2014,6,I355,0.0,Chongqing2014,H3,43.269999999999996,43.27,0,10,0,77.28022,Coal Mining and Dressing=4.4443265 | Ferrous Metals Mining and Dressing=4.9011175 | Raw Chemical Materials and Chemical Products=2.700073 | Nonmetal Mineral Products=1.2530466 | Smelting and Pressing of Ferrous Metals=28.29445 | Smelting and Pressing of Nonferrous Metals=0.22839552 | Metal Products=0.093861171 | Ordinary Machinery=0.44584056 | Transportation Equipment=0.19397975 | Electric Equipment and Machinery=0.71490926,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2014,8,K355,0.0,Chongqing2014,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2014,14,Q355,0.0,Chongqing2014,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2014,15,R355,0.0,Chongqing2014,Q3,0.67,0.67,0,16,0,0.9571620000000001,"Coal Mining and Dressing=0.0077768973 | Nonmetal Minerals Mining and Dressing=6.2465038e-05 | Food Production=0.00078081298 | Raw Chemical Materials and Chemical Products=0.013055193 | Rubber Products=0.014304494 | Plastic Products=0.00071834794 | Nonmetal Mineral Products=0.0014679284 | Smelting and Pressing of Ferrous Metals=0.055406489 | Smelting and Pressing of Nonferrous Metals=0.33381316 | Metal Products=0.021519206 | Ordinary Machinery=0.036011095 | Equipment for Special Purpose=0.039821462 | Transportation Equipment=0.14232659 | Electric Equipment and Machinery=0.00021862763 | Instruments, Meters Cultural and Office Machinery=0.0010931382 | Electric Power, Steam and Hot Water Production and Supply=0.001624091",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2015,6,I385,0.0,Chongqing2015,H3,38.370000000000005,38.370000000000005,0,10,0,68.52882000000001,Coal Mining and Dressing=3.9410401 | Ferrous Metals Mining and Dressing=4.346103 | Raw Chemical Materials and Chemical Products=2.3943102 | Nonmetal Mineral Products=1.1111486 | Smelting and Pressing of Ferrous Metals=25.090318 | Smelting and Pressing of Nonferrous Metals=0.20253145 | Metal Products=0.083232104 | Ordinary Machinery=0.39535249 | Transportation Equipment=0.17201302 | Electric Equipment and Machinery=0.63395119,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2015,8,K385,0.0,Chongqing2015,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2015,14,Q385,0.0,Chongqing2015,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2015,15,R385,0.0,Chongqing2015,Q3,1.1600000000000001,1.16,0,16,0,1.6571760000000002,"Coal Mining and Dressing=0.013464479 | Nonmetal Minerals Mining and Dressing=0.00010814842 | Food Production=0.0013518553 | Raw Chemical Materials and Chemical Products=0.022603021 | Rubber Products=0.024765989 | Plastic Products=0.0012437069 | Nonmetal Mineral Products=0.002541488 | Smelting and Pressing of Ferrous Metals=0.095927652 | Smelting and Pressing of Nonferrous Metals=0.57794518 | Metal Products=0.037257132 | Ordinary Machinery=0.062347567 | Equipment for Special Purpose=0.068944621 | Transportation Equipment=0.24641618 | Electric Equipment and Machinery=0.00037851949 | Instruments, Meters Cultural and Office Machinery=0.0018925974 | Electric Power, Steam and Hot Water Production and Supply=0.002811859",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2016,1,D415,0.0,Chongqing2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2016,6,I415,0.0,Chongqing2016,H3,24.229999999999997,24.23,0,10,0,43.27477999999999,Coal Mining and Dressing=2.4886996 | Ferrous Metals Mining and Dressing=2.7444899 | Raw Chemical Materials and Chemical Products=1.511966 | Nonmetal Mineral Products=0.70167137 | Smelting and Pressing of Ferrous Metals=15.844107 | Smelting and Pressing of Nonferrous Metals=0.12789516 | Metal Products=0.052559653 | Ordinary Machinery=0.24965835 | Transportation Equipment=0.10862328 | Electric Equipment and Machinery=0.40032936,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2016,8,K415,0.0,Chongqing2016,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2016,14,Q415,0.0,Chongqing2016,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2016,15,R415,0.0,Chongqing2016,Q3,14.709999999999999,14.71,0,16,0,21.014706,"Coal Mining and Dressing=0.17074352 | Nonmetal Minerals Mining and Dressing=0.0013714339 | Food Production=0.017142924 | Raw Chemical Materials and Chemical Products=0.28662968 | Rubber Products=0.31405836 | Plastic Products=0.01577149 | Nonmetal Mineral Products=0.032228697 | Smelting and Pressing of Ferrous Metals=1.2164619 | Smelting and Pressing of Nonferrous Metals=7.3289428 | Metal Products=0.47245898 | Ordinary Machinery=0.79063164 | Equipment for Special Purpose=0.87428911 | Transportation Equipment=3.1248121 | Electric Equipment and Machinery=0.0048000186 | Instruments, Meters Cultural and Office Machinery=0.024000093 | Electric Power, Steam and Hot Water Production and Supply=0.035657281",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2017,6,I445,0.0,Chongqing2017,H3,46.160000000000004,46.160000000000004,0,10,0,82.44176,Coal Mining and Dressing=4.7411627 | Ferrous Metals Mining and Dressing=5.2284628 | Raw Chemical Materials and Chemical Products=2.8804107 | Nonmetal Mineral Products=1.3367375 | Smelting and Pressing of Ferrous Metals=30.184234 | Smelting and Pressing of Nonferrous Metals=0.24365004 | Metal Products=0.10013015 | Ordinary Machinery=0.47561822 | Transportation Equipment=0.20693565 | Electric Equipment and Machinery=0.76265799,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2017,8,K445,0.0,Chongqing2017,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2017,14,Q445,0.0,Chongqing2017,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2017,15,R445,0.0,Chongqing2017,Q3,12.529999999999998,12.53,0,16,0,17.900357999999997,"Coal Mining and Dressing=0.14543959 | Nonmetal Minerals Mining and Dressing=0.0011681894 | Food Production=0.014602368 | Raw Chemical Materials and Chemical Products=0.24415159 | Rubber Products=0.26751538 | Plastic Products=0.013434179 | Nonmetal Mineral Products=0.027452452 | Smelting and Pressing of Ferrous Metals=1.036184 | Smelting and Pressing of Nonferrous Metals=6.2428044 | Metal Products=0.40244126 | Ordinary Machinery=0.67346122 | Equipment for Special Purpose=0.74472077 | Transportation Equipment=2.6617197 | Electric Equipment and Machinery=0.0040886631 | Instruments, Meters Cultural and Office Machinery=0.020443315 | Electric Power, Steam and Hot Water Production and Supply=0.030372926",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2018,6,I475,0.0,Chongqing2018,H3,54.5,54.50000000000001,0,10,0,97.337,Coal Mining and Dressing=5.5977766 | Ferrous Metals Mining and Dressing=6.17312 | Raw Chemical Materials and Chemical Products=3.4008315 | Nonmetal Mineral Products=1.5782538 | Smelting and Pressing of Ferrous Metals=35.637798 | Smelting and Pressing of Nonferrous Metals=0.28767173 | Metal Products=0.11822126 | Ordinary Machinery=0.56155098 | Transportation Equipment=0.24432393 | Electric Equipment and Machinery=0.90045192,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2018,8,K475,0.0,Chongqing2018,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2018,14,Q475,0.0,Chongqing2018,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2018,15,R475,0.0,Chongqing2018,Q3,11.399999999999999,11.399999999999995,0,16,0,16.28604,"Coal Mining and Dressing=0.13232333 | Nonmetal Minerals Mining and Dressing=0.001062838 | Food Production=0.013285475 | Raw Chemical Materials and Chemical Products=0.22213313 | Rubber Products=0.24338989 | Plastic Products=0.012222637 | Nonmetal Mineral Products=0.024976692 | Smelting and Pressing of Ferrous Metals=0.94273727 | Smelting and Pressing of Nonferrous Metals=5.6798061 | Metal Products=0.36614768 | Ordinary Machinery=0.61272609 | Equipment for Special Purpose=0.6775592 | Transportation Equipment=2.4216763 | Electric Equipment and Machinery=0.0037199329 | Instruments, Meters Cultural and Office Machinery=0.018599664 | Electric Power, Steam and Hot Water Production and Supply=0.027633787",Other_Petroleum_Products,其他石油制品,其他石油制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2018,19,V475,0.0,Chongqing2018,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+重庆,2019,1,D505,0.0,Chongqing2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2019,6,I505,0.0,Chongqing2019,H3,56.04,56.04,0,10,0,100.08744,Coal Mining and Dressing=5.7559523 | Ferrous Metals Mining and Dressing=6.3475531 | Raw Chemical Materials and Chemical Products=3.4969284 | Nonmetal Mineral Products=1.6228503 | Smelting and Pressing of Ferrous Metals=36.644811 | Smelting and Pressing of Nonferrous Metals=0.29580043 | Metal Products=0.12156182 | Ordinary Machinery=0.57741866 | Transportation Equipment=0.25122777 | Electric Equipment and Machinery=0.92589588,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+重庆,2019,8,K505,0.0,Chongqing2019,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2019,14,Q505,0.0,Chongqing2019,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2020,1,D535,0.0,Chongqing2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2020,8,K535,0.0,Chongqing2020,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2020,14,Q535,0.0,Chongqing2020,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2021,1,D565,0.0,Chongqing2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2021,8,K565,0.0,Chongqing2021,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2021,14,Q565,0.0,Chongqing2021,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2022,1,D595,0.0,Chongqing2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2022,8,K595,0.0,Chongqing2022,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+重庆,2022,14,Q595,0.0,Chongqing2022,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2003,19,V29,0.0,Shaanxi2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+陕西,2004,19,V59,0.0,Shaanxi2004,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+陕西,2010,6,I239,0.0,Shaanxi2010,H3,23.3,23.3,0,3,0,41.613800000000005,"Cultural, Educational and Sports Articles=0.010882765 | Raw Chemical Materials and Chemical Products=0.54413825 | Electric Power, Steam and Hot Water Production and Supply=22.744979",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+陕西,2011,6,I269,0.0,Shaanxi2011,H3,22.700000000000003,22.700000000000003,0,3,0,40.54220000000001,"Cultural, Educational and Sports Articles=0.010602522 | Raw Chemical Materials and Chemical Products=0.53012611 | Electric Power, Steam and Hot Water Production and Supply=22.159271",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+陕西,2012,6,I299,0.0,Shaanxi2012,H3,38.34964800000001,38.34964800000001,0,3,0,68.49247132800002,"Cultural, Educational and Sports Articles=0.017912026 | Raw Chemical Materials and Chemical Products=0.89560131 | Electric Power, Steam and Hot Water Production and Supply=37.436135",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+陕西,2012,14,Q299,0.0,Shaanxi2012,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2013,6,I329,0.0,Shaanxi2013,H3,61.61,61.61,0,3,0,110.03546,"Cultural, Educational and Sports Articles=0.028776273 | Raw Chemical Materials and Chemical Products=1.4388136 | Electric Power, Steam and Hot Water Production and Supply=60.14241",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+陕西,2013,14,Q329,0.0,Shaanxi2013,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2014,6,I359,0.0,Shaanxi2014,H3,51.930884,51.930884,0,3,0,92.748558824,"Cultural, Educational and Sports Articles=0.024255434 | Raw Chemical Materials and Chemical Products=1.2127717 | Electric Power, Steam and Hot Water Production and Supply=50.693857",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+陕西,2014,14,Q359,0.0,Shaanxi2014,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2015,6,I389,0.0,Shaanxi2015,H3,44.98000000000001,44.98000000000001,0,3,0,80.33428000000002,"Cultural, Educational and Sports Articles=0.021008874 | Raw Chemical Materials and Chemical Products=1.0504437 | Electric Power, Steam and Hot Water Production and Supply=43.908547",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+陕西,2015,14,Q389,0.0,Shaanxi2015,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2016,1,D419,0.0,Shaanxi2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2016,6,I419,0.0,Shaanxi2016,H3,44.911016000000004,44.911016000000004,0,3,0,80.211074576,"Cultural, Educational and Sports Articles=0.020976654 | Raw Chemical Materials and Chemical Products=1.0488327 | Electric Power, Steam and Hot Water Production and Supply=43.841207",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+陕西,2016,14,Q419,0.0,Shaanxi2016,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2017,1,D449,0.0,Shaanxi2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2017,6,I449,0.0,Shaanxi2017,H3,58.17207300000001,58.17207300000001,0,3,0,103.89532237800002,"Cultural, Educational and Sports Articles=0.027170515 | Raw Chemical Materials and Chemical Products=1.3585258 | Electric Power, Steam and Hot Water Production and Supply=56.786377",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+陕西,2017,14,Q449,0.0,Shaanxi2017,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2018,1,D479,0.0,Shaanxi2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2018,6,I479,0.0,Shaanxi2018,H3,55.550000000000004,55.550000000000004,0,3,0,99.21230000000001,"Cultural, Educational and Sports Articles=0.02594582 | Raw Chemical Materials and Chemical Products=1.297291 | Electric Power, Steam and Hot Water Production and Supply=54.226763",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+陕西,2018,14,Q479,0.0,Shaanxi2018,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2019,1,D509,0.0,Shaanxi2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2019,6,I509,0.0,Shaanxi2019,H3,55.25,55.25,0,3,0,98.6765,"Cultural, Educational and Sports Articles=0.025805698 | Raw Chemical Materials and Chemical Products=1.2902849 | Electric Power, Steam and Hot Water Production and Supply=53.933909",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+陕西,2019,14,Q509,0.0,Shaanxi2019,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2020,1,D539,0.0,Shaanxi2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2020,14,Q539,0.0,Shaanxi2020,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2021,1,D569,0.0,Shaanxi2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2021,14,Q569,0.0,Shaanxi2021,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+陕西,2022,1,D599,0.0,Shaanxi2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2003,5,H31,0.0,Qinghai2003,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+青海,2003,7,J31,0.0,Qinghai2003,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2003,8,K31,0.0,Qinghai2003,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2003,10,M31,0.0,Qinghai2003,L3,0.0,0.0,0,0,0,0.0,,Kerosene,煤油,煤油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2003,13,P31,0.0,Qinghai2003,O3,0.0,0.0,0,0,0,0.0,,LPG,液化石油气,液化石油气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2003,14,Q31,0.0,Qinghai2003,P3,0.0,0.0,0,0,0,0.0,,Refinery_Gas,炼厂干气,炼厂干气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2003,19,V31,0.0,Qinghai2003,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2004,5,H61,0.0,Qinghai2004,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+青海,2004,8,K61,0.0,Qinghai2004,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2004,10,M61,0.0,Qinghai2004,L3,0.0,0.0,0,0,0,0.0,,Kerosene,煤油,煤油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2005,2,E91,0.0,Qinghai2005,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2005,5,H91,0.0,Qinghai2005,G3,0.0,0.0,0,0,0,0.0,,Coke_Oven_Gas,焦炉煤气,焦炉煤气,10^8 cu.m,两表及47部门均记零,同名仍需考虑版本
+青海,2005,8,K91,0.0,Qinghai2005,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2005,10,M91,0.0,Qinghai2005,L3,0.0,0.0,0,0,0,0.0,,Kerosene,煤油,煤油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2005,13,P91,0.0,Qinghai2005,O3,0.0,0.0,0,0,0,0.0,,LPG,液化石油气,液化石油气,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2006,10,M121,0.0,Qinghai2006,L3,0.0,0.0,0,0,0,0.0,,Kerosene,煤油,煤油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2007,6,I151,0.0,Qinghai2007,H3,2.1e-05,2.1e-05,0,10,0,3.7505999999999996e-05,"Nonferrous Metals Mining and Dressing=1.2294718e-09 | Nonmetal Minerals Mining and Dressing=2.8291824e-09 | Raw Chemical Materials and Chemical Products=1.4681151e-06 | Smelting and Pressing of Ferrous Metals=8.1971751e-06 | Smelting and Pressing of Nonferrous Metals=3.2973596e-07 | Metal Products=1.0478453e-10 | Ordinary Machinery=2.6545415e-10 | Equipment for Special Purpose=5.4487956e-10 | Wholesale, Retail Trade and Catering Service=1e-05 | Urban=1e-06",Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2009,19,V211,0.0,Qinghai2009,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2010,6,I241,0.0,Qinghai2010,H3,11.922999999999998,11.923,0,8,0,21.294477999999998,Nonferrous Metals Mining and Dressing=0.0014658993 | Nonmetal Minerals Mining and Dressing=0.0033732341 | Raw Chemical Materials and Chemical Products=1.7504337 | Smelting and Pressing of Ferrous Metals=9.7734919 | Smelting and Pressing of Nonferrous Metals=0.39314419 | Metal Products=0.0001249346 | Ordinary Machinery=0.00031650098 | Equipment for Special Purpose=0.0006496599,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2010,19,V241,0.0,Qinghai2010,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2011,2,E271,0.0,Qinghai2011,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2011,6,I271,0.0,Qinghai2011,H3,10.75,10.75,0,8,0,19.1995,Nonferrous Metals Mining and Dressing=0.0013216822 | Nonmetal Minerals Mining and Dressing=0.003041371 | Raw Chemical Materials and Chemical Products=1.5782237 | Smelting and Pressing of Ferrous Metals=8.8119633 | Smelting and Pressing of Nonferrous Metals=0.35446616 | Metal Products=0.00011264337 | Ordinary Machinery=0.00028536321 | Equipment for Special Purpose=0.00058574553,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2011,19,V271,0.0,Qinghai2011,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2012,2,E301,0.0,Qinghai2012,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2012,6,I301,0.0,Qinghai2012,H3,14.0907,14.090699999999998,0,8,0,25.1659902,Nonferrous Metals Mining and Dressing=0.0017324119 | Nonmetal Minerals Mining and Dressing=0.003986516 | Raw Chemical Materials and Chemical Products=2.068677 | Smelting and Pressing of Ferrous Metals=11.550394 | Smelting and Pressing of Nonferrous Metals=0.46462105 | Metal Products=0.00014764874 | Ordinary Machinery=0.00037404347 | Equipment for Special Purpose=0.00076777345,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2012,7,J301,0.0,Qinghai2012,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2012,10,M301,0.0,Qinghai2012,L3,0.0,0.0,0,0,0,0.0,,Kerosene,煤油,煤油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2012,19,V301,0.0,Qinghai2012,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2013,2,E331,0.0,Qinghai2013,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2013,6,I331,0.0,Qinghai2013,H3,16.39,16.39,0,8,0,29.272540000000003,Nonferrous Metals Mining and Dressing=0.0020151043 | Nonmetal Minerals Mining and Dressing=0.0046370299 | Raw Chemical Materials and Chemical Products=2.4062407 | Smelting and Pressing of Ferrous Metals=13.43517 | Smelting and Pressing of Nonferrous Metals=0.54043724 | Metal Products=0.00017174185 | Ordinary Machinery=0.00043507935 | Equipment for Special Purpose=0.00089305761,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2013,10,M331,0.0,Qinghai2013,L3,0.0,0.0,0,0,0,0.0,,Kerosene,煤油,煤油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2013,19,V331,0.0,Qinghai2013,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2014,2,E361,0.0,Qinghai2014,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2014,6,I361,0.0,Qinghai2014,H3,15.0083,15.0083,0,8,0,26.8048238,Nonferrous Metals Mining and Dressing=0.0018452282 | Nonmetal Minerals Mining and Dressing=0.0042461217 | Raw Chemical Materials and Chemical Products=2.2033912 | Smelting and Pressing of Ferrous Metals=12.302566 | Smelting and Pressing of Nonferrous Metals=0.49487763 | Metal Products=0.00015726377 | Ordinary Machinery=0.00039840155 | Equipment for Special Purpose=0.0008177716,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2014,7,J361,0.0,Qinghai2014,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2014,10,M361,0.0,Qinghai2014,L3,0.0,0.0,0,0,0,0.0,,Kerosene,煤油,煤油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2014,12,O361,0.0,Qinghai2014,N3,0.0,0.0,0,0,0,0.0,,Fuel_Oil,燃料油,燃料油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2014,19,V361,0.0,Qinghai2014,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2015,2,E391,0.0,Qinghai2015,D3,0.0,0.0,0,0,0,0.0,,Other_Washed_Coal,其他洗煤,其他洗煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2015,6,I391,0.0,Qinghai2015,H3,13.91,13.91,0,2,0,24.84326,Petroleum Processing and Coking=8.0510202 | Smelting and Pressing of Ferrous Metals=5.8589798,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2015,7,J391,0.0,Qinghai2015,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2015,12,O391,0.0,Qinghai2015,N3,0.0,0.0,0,0,0,0.0,,Fuel_Oil,燃料油,燃料油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2015,19,V391,0.0,Qinghai2015,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2016,1,D421,0.0,Qinghai2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2016,3,F421,0.0,Qinghai2016,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+青海,2016,6,I421,0.0,Qinghai2016,H3,12.201399999999998,12.2014,0,8,0,21.791700399999996,Nonferrous Metals Mining and Dressing=0.0015001278 | Nonmetal Minerals Mining and Dressing=0.0034519986 | Raw Chemical Materials and Chemical Products=1.791306 | Smelting and Pressing of Ferrous Metals=10.001701 | Smelting and Pressing of Nonferrous Metals=0.40232404 | Metal Products=0.0001278518 | Ordinary Machinery=0.00032389122 | Equipment for Special Purpose=0.00066482935,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2016,19,V421,0.0,Qinghai2016,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2017,1,D451,0.0,Qinghai2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2017,3,F451,0.0,Qinghai2017,E3,0.9102000000000001,0.9102000000000001,0,18,0,0.45510000000000006,"Coal Mining and Dressing=0.0052693268 | Petroleum and Naturl Gas Extraction=0.00015241854 | Ferrous Metals Mining and Dressing=0.00013064447 | Nonferrous Metals Mining and Dressing=0.0035927228 | Nonmetal Minerals Mining and Dressing=0.0031136931 | Food Processing=0.0016112818 | Food Production=0.0021120855 | Beverage Production=0.0010451557 | Textile Industry=0.00017419262 | Petroleum Processing and Coking=0.00023951486 | Raw Chemical Materials and Chemical Products=0.52492947 | Medical and Pharmaceutical Products=0.00050080379 | Rubber Products=1.0887039e-05 | Plastic Products=1.0887039e-05 | Nonmetal Mineral Products=0.31892492 | Smelting and Pressing of Ferrous Metals=0.02525793 | Smelting and Pressing of Nonferrous Metals=0.01014672 | Electric Power, Steam and Hot Water Production and Supply=0.01297735",Briquettes,型煤,煤制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+青海,2017,6,I451,0.0,Qinghai2017,H3,13.154899999999998,13.154899999999998,0,8,0,23.494651399999995,Nonferrous Metals Mining and Dressing=0.0016173579 | Nonmetal Minerals Mining and Dressing=0.0037217611 | Raw Chemical Materials and Chemical Products=1.9312908 | Smelting and Pressing of Ferrous Metals=10.783302 | Smelting and Pressing of Nonferrous Metals=0.43376436 | Metal Products=0.000137843 | Ordinary Machinery=0.00034920228 | Equipment for Special Purpose=0.00071678362,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2017,19,V451,0.0,Qinghai2017,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2018,1,D481,0.0,Qinghai2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2018,3,F481,0.0,Qinghai2018,E3,1.01,1.01,0,18,0,0.505,"Coal Mining and Dressing=0.0058470887 | Petroleum and Naturl Gas Extraction=0.00016913066 | Ferrous Metals Mining and Dressing=0.00014496914 | Nonferrous Metals Mining and Dressing=0.0039866514 | Nonmetal Minerals Mining and Dressing=0.0034550978 | Food Processing=0.0017879527 | Food Production=0.0023436678 | Beverage Production=0.0011597531 | Textile Industry=0.00019329219 | Petroleum Processing and Coking=0.00026577676 | Raw Chemical Materials and Chemical Products=0.58248601 | Medical and Pharmaceutical Products=0.00055571504 | Rubber Products=1.2080762e-05 | Plastic Products=1.2080762e-05 | Nonmetal Mineral Products=0.35389383 | Smelting and Pressing of Ferrous Metals=0.028027367 | Smelting and Pressing of Nonferrous Metals=0.01125927 | Electric Power, Steam and Hot Water Production and Supply=0.014400268",Briquettes,型煤,煤制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+青海,2018,7,J481,0.0,Qinghai2018,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2018,19,V481,0.0,Qinghai2018,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2019,1,D511,0.0,Qinghai2019,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2019,3,F511,0.0,Qinghai2019,E3,2.27,2.2699999999999996,0,14,0,1.135,"Coal Mining and Dressing=0.0089541629 | Ferrous Metals Mining and Dressing=0.00033518257 | Nonferrous Metals Mining and Dressing=0.0037827747 | Nonmetal Minerals Mining and Dressing=0.0023941612 | Other Minerals Mining and Dressing=0.0036870082 | Food Processing=0.003208176 | Food Production=0.00014364967 | Beverage Production=0.00086189803 | Raw Chemical Materials and Chemical Products=1.2615314 | Medical and Pharmaceutical Products=0.0011970806 | Nonmetal Mineral Products=0.77925159 | Smelting and Pressing of Ferrous Metals=0.14432004 | Smelting and Pressing of Nonferrous Metals=0.02480351 | Electric Power, Steam and Hot Water Production and Supply=0.035529352",Briquettes,型煤,煤制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+青海,2019,6,I511,0.0,Qinghai2019,H3,15.829999999999997,15.829999999999998,0,8,0,28.272379999999995,Nonferrous Metals Mining and Dressing=0.0019462539 | Nonmetal Minerals Mining and Dressing=0.0044785957 | Raw Chemical Materials and Chemical Products=2.3240262 | Smelting and Pressing of Ferrous Metals=12.976128 | Smelting and Pressing of Nonferrous Metals=0.52197203 | Metal Products=0.00016587391 | Ordinary Machinery=0.00042021391 | Equipment for Special Purpose=0.00086254435,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2019,19,V511,0.0,Qinghai2019,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2020,1,D541,0.0,Qinghai2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2020,3,F541,0.0,Qinghai2020,E3,1.69,1.69,0,21,0,0.845,"Coal Mining and Dressing=0.0038533684 | Ferrous Metals Mining and Dressing=0.00011917634 | Nonferrous Metals Mining and Dressing=0.0010725871 | Nonmetal Minerals Mining and Dressing=0.00099313619 | Food Processing=0.002304076 | Food Production=0.00035752903 | Beverage Production=0.00055615627 | Cultural, Educational and Sports Articles=0.00019862724 | Petroleum Processing and Coking=0.012513516 | Raw Chemical Materials and Chemical Products=0.89549104 | Medical and Pharmaceutical Products=0.00031780358 | Nonmetal Mineral Products=0.59016125 | Smelting and Pressing of Ferrous Metals=0.1066231 | Smelting and Pressing of Nonferrous Metals=0.047392459 | Metal Products=0.00075478351 | Ordinary Machinery=0.0025424287 | Equipment for Special Purpose=0.0029396831 | Electric Equipment and Machinery=0.00011917634 | Other Manufacturing Industry=0.0032972122 | Electric Power, Steam and Hot Water Production and Supply=0.016088806 | Tap Water Production and Supply=0.002304076",Briquettes,型煤,煤制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+青海,2020,6,I541,0.0,Qinghai2020,H3,17.919999999999995,17.919999999999995,0,8,0,32.00511999999999,Nonferrous Metals Mining and Dressing=0.0022032135 | Nonmetal Minerals Mining and Dressing=0.0050698948 | Raw Chemical Materials and Chemical Products=2.6308623 | Smelting and Pressing of Ferrous Metals=14.689338 | Smelting and Pressing of Nonferrous Metals=0.59088685 | Metal Products=0.00018777388 | Ordinary Machinery=0.00047569383 | Equipment for Special Purpose=0.00097642418,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2020,10,M541,0.0,Qinghai2020,L3,0.0,0.0,0,0,0,0.0,,Kerosene,煤油,煤油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2021,1,D571,0.0,Qinghai2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2021,3,F571,0.0,Qinghai2021,E3,2.27,2.27,0,18,0,1.135,"Coal Mining and Dressing=0.0061921785 | Nonferrous Metals Mining and Dressing=0.0013021494 | Nonmetal Minerals Mining and Dressing=0.0088110785 | Food Processing=0.00026481021 | Food Production=0.00035241659 | Beverage Production=0.00084110978 | Raw Chemical Materials and Chemical Products=1.2855131 | Medical and Pharmaceutical Products=0.035396519 | Rubber Products=0.34613371 | Plastic Products=0.34613371 | Nonmetal Mineral Products=0.14056843 | Smelting and Pressing of Ferrous Metals=0.049687864 | Smelting and Pressing of Nonferrous Metals=0.0017698259 | Metal Products=0.0042918279 | Ordinary Machinery=0.0039821084 | Other Manufacturing Industry=0.022122824 | Electric Power, Steam and Hot Water Production and Supply=0.013140958 | Tap Water Production and Supply=0.0034954062",Briquettes,型煤,煤制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+青海,2021,6,I571,0.0,Qinghai2021,H3,16.549999999999997,16.549999999999994,0,8,0,29.558299999999996,Nonferrous Metals Mining and Dressing=0.0020347759 | Nonmetal Minerals Mining and Dressing=0.0046822968 | Raw Chemical Materials and Chemical Products=2.4297305 | Smelting and Pressing of Ferrous Metals=13.566325 | Smelting and Pressing of Nonferrous Metals=0.54571302 | Metal Products=0.0001734184 | Ordinary Machinery=0.00043932661 | Equipment for Special Purpose=0.00090177568,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2021,7,J571,0.0,Qinghai2021,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2021,19,V571,0.0,Qinghai2021,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+青海,2022,1,D601,0.0,Qinghai2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+青海,2022,3,F601,0.0,Qinghai2022,E3,1.2600000000000002,1.2600000000000002,0,14,0,0.6300000000000001,"Coal Mining and Dressing=0.0049786861 | Ferrous Metals Mining and Dressing=0.0055672993 | Nonferrous Metals Mining and Dressing=0.0010791241 | Nonmetal Minerals Mining and Dressing=0.0070633577 | Food Processing=0.00014715328 | Food Production=0.00029430657 | Beverage Production=0.0004659854 | Raw Chemical Materials and Chemical Products=0.74920642 | Chemical Fiber=0.022784234 | Nonmetal Mineral Products=0.32356555 | Smelting and Pressing of Ferrous Metals=0.11330803 | Smelting and Pressing of Nonferrous Metals=0.025604672 | Electric Power, Steam and Hot Water Production and Supply=0.0037524088 | Tap Water Production and Supply=0.0021827737",Briquettes,型煤,煤制品,10^4 ton,零与正值冲突,型煤或残余分类可能不等宽
+青海,2022,6,I601,0.0,Qinghai2022,H3,10.579999999999997,10.579999999999997,0,8,0,18.895879999999995,Nonferrous Metals Mining and Dressing=0.0013007812 | Nonmetal Minerals Mining and Dressing=0.0029932749 | Raw Chemical Materials and Chemical Products=1.5532658 | Smelting and Pressing of Ferrous Metals=8.6726113 | Smelting and Pressing of Nonferrous Metals=0.34886065 | Metal Products=0.00011086203 | Ordinary Machinery=0.00028085049 | Equipment for Special Purpose=0.00057648258,Other_Gas,其他煤气,其他煤气,10^8 cu.m,零与正值冲突,型煤或残余分类可能不等宽
+青海,2022,7,J601,0.0,Qinghai2022,I3,0.0,0.0,0,0,0,0.0,,Other_Coking_Products,其他焦化产品,其他焦化产品,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+黑龙江,2004,3,F41,0.0,Heilongjiang2004,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+黑龙江,2005,3,F71,0.0,Heilongjiang2005,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+黑龙江,2006,3,F101,0.0,Heilongjiang2006,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+黑龙江,2012,19,V281,0.0,Heilongjiang2012,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+黑龙江,2016,1,D401,0.0,Heilongjiang2016,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+黑龙江,2016,19,V401,0.0,Heilongjiang2016,U3,0.0,0.0,0,0,0,0.0,,Other_Energy,其他能源,其他能源,10^4 tce,两表及47部门均记零,同名仍需考虑版本
+黑龙江,2017,1,D431,0.0,Heilongjiang2017,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+黑龙江,2017,3,F431,0.0,Heilongjiang2017,E3,0.0,0.0,0,0,0,0.0,,Briquettes,型煤,煤制品,10^4 ton,两表及47部门均记零,型煤或残余分类可能不等宽
+黑龙江,2018,1,D461,0.0,Heilongjiang2018,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+黑龙江,2020,1,D521,0.0,Heilongjiang2020,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+黑龙江,2021,1,D551,0.0,Heilongjiang2021,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+黑龙江,2021,8,K551,0.0,Heilongjiang2021,J3,0.0,0.0,0,0,0,0.0,,Crude_Oil,原油,原油,10^4 ton,两表及47部门均记零,同名仍需考虑版本
+黑龙江,2022,1,D581,0.0,Heilongjiang2022,C3,0.0,0.0,0,0,0,0.0,,Cleaned_Coal,洗精煤,洗精煤,10^4 ton,两表及47部门均记零,同名仍需考虑版本

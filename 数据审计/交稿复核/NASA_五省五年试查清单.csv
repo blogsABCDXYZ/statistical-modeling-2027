@@ -1,0 +1,16 @@
+﻿year,tile,试查省份及分块,CMR_ID,CMR_size_MB,url
+2016,h28v05,宁夏、陕西（西部）,G3987936040-LAADS,105.015292167664,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2016001.h28v05.002.2025102110136.h5
+2016,h29v05,河南、陕西（东部）、江苏（西部）,G3987936059-LAADS,118.755066871643,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2016001.h29v05.002.2025102110048.h5
+2016,h30v05,上海、江苏（东部）,G3987934885-LAADS,94.6605434417725,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2016001.h30v05.002.2025102105547.h5
+2017,h28v05,宁夏、陕西（西部）,G3987938527-LAADS,100.975505828857,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2017001.h28v05.002.2025105151505.h5
+2017,h29v05,河南、陕西（东部）、江苏（西部）,G3987938424-LAADS,115.007187843323,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2017001.h29v05.002.2025105161059.h5
+2017,h30v05,上海、江苏（东部）,G3987938393-LAADS,94.9175510406494,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2017001.h30v05.002.2025105183131.h5
+2021,h28v05,宁夏、陕西（西部）,G3988094421-LAADS,105.542371749878,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2021001.h28v05.002.2025149214350.h5
+2021,h29v05,河南、陕西（东部）、江苏（西部）,G3988094459-LAADS,129.485134124756,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2021001.h29v05.002.2025149214612.h5
+2021,h30v05,上海、江苏（东部）,G3988094432-LAADS,96.1271905899048,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2021001.h30v05.002.2025149214824.h5
+2022,h28v05,宁夏、陕西（西部）,G3988106149-LAADS,115.612300872803,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2022001.h28v05.002.2025156213850.h5
+2022,h29v05,河南、陕西（东部）、江苏（西部）,G3988106073-LAADS,141.388475418091,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2022001.h29v05.002.2025156215210.h5
+2022,h30v05,上海、江苏（东部）,G3988106103-LAADS,101.545592308044,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2022001.h30v05.002.2025156215133.h5
+2023,h28v05,宁夏、陕西（西部）,G3988120448-LAADS,124.774443626404,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2023001.h28v05.002.2025162082257.h5
+2023,h29v05,河南、陕西（东部）、江苏（西部）,G3988120354-LAADS,174.18383026123,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2023001.h29v05.002.2025162082712.h5
+2023,h30v05,上海、江苏（东部）,G3988120355-LAADS,107.523746490479,https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP46A4/VNP46A4.A2023001.h30v05.002.2025162083154.h5
